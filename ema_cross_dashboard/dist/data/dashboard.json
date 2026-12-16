@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-15T16:05:57.465841+00:00",
+  "generated_at": "2026-12-16T09:54:40.311838+00:00",
   "as_of": "2026-12-15",
   "source": "Yahoo Finance Chart API",
   "market": {
-    "regime": "STRESS",
+    "regime": "RISK ON",
     "qqq_spy_ratio": 0.9109,
     "qqq_vs_spy_20d_pct": 1.74,
-    "vix": 25.06,
-    "vix_percentile252": 90.5,
-    "vix_state": "STRESS",
+    "vix": 24.19,
+    "vix_percentile252": 88.1,
+    "vix_state": "NORMAL",
     "operational_gate": {
       "status": "BLOCKED",
       "eligible_for_new_entries": false,
@@ -59153,9 +59153,9 @@
       "sector_etf": "SMH",
       "date": "2026-12-15",
       "close": 352.23,
-      "score": 46.58,
+      "score": 46.57,
       "legacy_score": 80,
-      "opportunity_score": 46.58,
+      "opportunity_score": 46.57,
       "presentation_penalty": 0,
       "state": "NEUTRAL",
       "ema9": 335.48,
@@ -81268,9 +81268,9 @@
       "sector_etf": "XLC",
       "date": "2026-12-15",
       "close": 7.84,
-      "score": 49.81,
+      "score": 49.8,
       "legacy_score": 65,
-      "opportunity_score": 34.81,
+      "opportunity_score": 34.8,
       "presentation_penalty": 15,
       "state": "NEUTRAL",
       "ema9": 7.08,
@@ -82395,7 +82395,7 @@
       "relative_strength20_pct": 14.89,
       "rs_composite_raw": -0.003438,
       "rs_change_5d_pct": 8.48,
-      "rs_score": 35.5,
+      "rs_score": 35.7,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -2.82,
       "setup_event": "EMA9/21 CROSS",
@@ -86807,9 +86807,9 @@
       "sector_etf": "SMH",
       "date": "2026-12-15",
       "close": 767.56,
-      "score": 32.67,
+      "score": 32.66,
       "legacy_score": 65,
-      "opportunity_score": 32.67,
+      "opportunity_score": 32.66,
       "presentation_penalty": 0,
       "state": "NEUTRAL",
       "ema9": 729.98,
@@ -86831,7 +86831,7 @@
       "setup_age_sessions": 0,
       "fresh_setup": true,
       "volume_ratio50": 0.46,
-      "volume_deviation_pct": -54.08,
+      "volume_deviation_pct": -54.09,
       "volume_direction": "ACCUMULATION",
       "up_sessions_10": 4,
       "volume_ratio10_50": 1.08,
@@ -86848,7 +86848,7 @@
       "pillars": {
         "trend": 4.43,
         "relative_strength": 12,
-        "contraction": 6.44,
+        "contraction": 6.43,
         "setup": 9.8
       },
       "trend_60": [
@@ -137789,7 +137789,7 @@
       "relative_strength20_pct": 2.7,
       "rs_composite_raw": -0.004866,
       "rs_change_5d_pct": 4.44,
-      "rs_score": 35.0,
+      "rs_score": 35.2,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -2.03,
       "setup_event": "SMA50 RECLAIM",
@@ -152239,7 +152239,7 @@
       "relative_strength20_pct": -1.31,
       "rs_composite_raw": -0.006191,
       "rs_change_5d_pct": 1.25,
-      "rs_score": 34.8,
+      "rs_score": 35.0,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -1.69,
       "setup_event": "20D BREAKOUT",
@@ -152792,7 +152792,7 @@
       "relative_strength20_pct": 11.15,
       "rs_composite_raw": -0.016221,
       "rs_change_5d_pct": 0.73,
-      "rs_score": 32.1,
+      "rs_score": 32.2,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -3.22,
       "setup_event": "20D BREAKOUT",
@@ -156647,559 +156647,6 @@
       "selective_setup_candidate": false,
       "fundamentals": {
         "ticker": "NUE",
-        "status": "DATA UNAVAILABLE",
-        "source": "Finviz CSV export",
-        "reason": "Aún no se importó el CSV Finviz"
-      },
-      "valuation": {},
-      "fundamental_peers": {
-        "peer_group": null,
-        "peer_count": 0,
-        "averages": {},
-        "counts": {}
-      }
-    },
-    {
-      "ticker": "HUBB",
-      "sector_etf": "XLI",
-      "date": "2026-12-15",
-      "close": 419.41,
-      "score": 24.93,
-      "legacy_score": 30,
-      "opportunity_score": 12.93,
-      "presentation_penalty": 12,
-      "state": "NEUTRAL",
-      "ema9": 429.52,
-      "ema21": 433.2,
-      "sma50": 443.11,
-      "ema200": 461.73,
-      "atr14": 12.74,
-      "atr14_pct": 3.04,
-      "daily_return_pct": -1.03,
-      "distance_sma50_pct": -5.35,
-      "distance_ema200_pct": -9.17,
-      "relative_strength20_pct": 5.0,
-      "rs_composite_raw": -0.001834,
-      "rs_change_5d_pct": 0.6,
-      "rs_score": 35.9,
-      "technical_stage": "STAGE 4",
-      "ema200_slope20_pct": -1.42,
-      "setup_event": "SMA50 RECLAIM",
-      "setup_age_sessions": 8,
-      "fresh_setup": false,
-      "volume_ratio50": 0.11,
-      "volume_deviation_pct": -88.77,
-      "volume_direction": "DISTRIBUTION",
-      "up_sessions_10": 3,
-      "volume_ratio10_50": 0.75,
-      "sessions_volume_score": 2.24,
-      "wma8": 427.16,
-      "wma21": 432.72,
-      "sma30": 432.98,
-      "d1_d2_spread_pct": -0.85,
-      "unusual_volume": false,
-      "alerts": [
-        "SMA50 RISK",
-        "WEAKENING"
-      ],
-      "detectors": [],
-      "pillars": {
-        "trend": 0,
-        "relative_strength": 7.5,
-        "contraction": 15.79,
-        "setup": 1.65
-      },
-      "trend_60": [
-        {
-          "date": "2026-09-22",
-          "close": 458.83,
-          "ema9": 451.73,
-          "ema21": 457.82,
-          "sma50": 475.44,
-          "ema200": 475.82
-        },
-        {
-          "date": "2026-09-23",
-          "close": 463.7,
-          "ema9": 454.12,
-          "ema21": 458.35,
-          "sma50": 475.04,
-          "ema200": 475.7
-        },
-        {
-          "date": "2026-09-24",
-          "close": 465.88,
-          "ema9": 456.48,
-          "ema21": 459.04,
-          "sma50": 474.76,
-          "ema200": 475.6
-        },
-        {
-          "date": "2026-09-25",
-          "close": 466.62,
-          "ema9": 458.5,
-          "ema21": 459.73,
-          "sma50": 474.45,
-          "ema200": 475.51
-        },
-        {
-          "date": "2026-09-28",
-          "close": 465.72,
-          "ema9": 459.95,
-          "ema21": 460.27,
-          "sma50": 473.99,
-          "ema200": 475.41
-        },
-        {
-          "date": "2026-09-29",
-          "close": 459.09,
-          "ema9": 459.78,
-          "ema21": 460.16,
-          "sma50": 473.47,
-          "ema200": 475.25
-        },
-        {
-          "date": "2026-09-30",
-          "close": 453.6,
-          "ema9": 458.54,
-          "ema21": 459.57,
-          "sma50": 472.95,
-          "ema200": 475.04
-        },
-        {
-          "date": "2026-10-01",
-          "close": 466.98,
-          "ema9": 460.23,
-          "ema21": 460.24,
-          "sma50": 472.75,
-          "ema200": 474.96
-        },
-        {
-          "date": "2026-10-02",
-          "close": 475.52,
-          "ema9": 463.29,
-          "ema21": 461.63,
-          "sma50": 472.49,
-          "ema200": 474.96
-        },
-        {
-          "date": "2026-10-05",
-          "close": 480.65,
-          "ema9": 466.76,
-          "ema21": 463.36,
-          "sma50": 472.39,
-          "ema200": 475.02
-        },
-        {
-          "date": "2026-10-06",
-          "close": 485.41,
-          "ema9": 470.49,
-          "ema21": 465.36,
-          "sma50": 472.13,
-          "ema200": 475.12
-        },
-        {
-          "date": "2026-10-07",
-          "close": 475.41,
-          "ema9": 471.47,
-          "ema21": 466.28,
-          "sma50": 471.97,
-          "ema200": 475.13
-        },
-        {
-          "date": "2026-10-08",
-          "close": 475.4,
-          "ema9": 472.26,
-          "ema21": 467.11,
-          "sma50": 472.26,
-          "ema200": 475.13
-        },
-        {
-          "date": "2026-10-09",
-          "close": 474.11,
-          "ema9": 472.63,
-          "ema21": 467.74,
-          "sma50": 472.27,
-          "ema200": 475.12
-        },
-        {
-          "date": "2026-10-12",
-          "close": 474.05,
-          "ema9": 472.91,
-          "ema21": 468.32,
-          "sma50": 472.3,
-          "ema200": 475.11
-        },
-        {
-          "date": "2026-10-13",
-          "close": 477.93,
-          "ema9": 473.92,
-          "ema21": 469.19,
-          "sma50": 472.33,
-          "ema200": 475.14
-        },
-        {
-          "date": "2026-10-14",
-          "close": 473.37,
-          "ema9": 473.81,
-          "ema21": 469.57,
-          "sma50": 471.76,
-          "ema200": 475.12
-        },
-        {
-          "date": "2026-10-15",
-          "close": 464.71,
-          "ema9": 471.99,
-          "ema21": 469.13,
-          "sma50": 470.78,
-          "ema200": 475.01
-        },
-        {
-          "date": "2026-10-16",
-          "close": 461.1,
-          "ema9": 469.81,
-          "ema21": 468.4,
-          "sma50": 469.85,
-          "ema200": 474.88
-        },
-        {
-          "date": "2026-10-19",
-          "close": 464.92,
-          "ema9": 468.83,
-          "ema21": 468.08,
-          "sma50": 468.87,
-          "ema200": 474.78
-        },
-        {
-          "date": "2026-10-20",
-          "close": 459.32,
-          "ema9": 466.93,
-          "ema21": 467.29,
-          "sma50": 467.95,
-          "ema200": 474.62
-        },
-        {
-          "date": "2026-10-21",
-          "close": 460.76,
-          "ema9": 465.7,
-          "ema21": 466.69,
-          "sma50": 466.78,
-          "ema200": 474.48
-        },
-        {
-          "date": "2026-10-22",
-          "close": 445.8,
-          "ema9": 461.72,
-          "ema21": 464.79,
-          "sma50": 465.43,
-          "ema200": 474.2
-        },
-        {
-          "date": "2026-10-23",
-          "close": 448.1,
-          "ema9": 458.99,
-          "ema21": 463.28,
-          "sma50": 464.25,
-          "ema200": 473.94
-        },
-        {
-          "date": "2026-10-26",
-          "close": 459.4,
-          "ema9": 459.07,
-          "ema21": 462.92,
-          "sma50": 463.21,
-          "ema200": 473.79
-        },
-        {
-          "date": "2026-10-27",
-          "close": 434.28,
-          "ema9": 454.12,
-          "ema21": 460.32,
-          "sma50": 461.81,
-          "ema200": 473.4
-        },
-        {
-          "date": "2026-10-28",
-          "close": 437.33,
-          "ema9": 450.76,
-          "ema21": 458.23,
-          "sma50": 460.88,
-          "ema200": 473.04
-        },
-        {
-          "date": "2026-10-29",
-          "close": 438.23,
-          "ema9": 448.25,
-          "ema21": 456.41,
-          "sma50": 460.14,
-          "ema200": 472.7
-        },
-        {
-          "date": "2026-10-30",
-          "close": 422.44,
-          "ema9": 443.09,
-          "ema21": 453.32,
-          "sma50": 459.19,
-          "ema200": 472.2
-        },
-        {
-          "date": "2026-11-02",
-          "close": 433.74,
-          "ema9": 441.22,
-          "ema21": 451.54,
-          "sma50": 458.46,
-          "ema200": 471.81
-        },
-        {
-          "date": "2026-11-03",
-          "close": 449.27,
-          "ema9": 442.83,
-          "ema21": 451.34,
-          "sma50": 458.11,
-          "ema200": 471.59
-        },
-        {
-          "date": "2026-11-04",
-          "close": 438.26,
-          "ema9": 441.92,
-          "ema21": 450.15,
-          "sma50": 457.59,
-          "ema200": 471.26
-        },
-        {
-          "date": "2026-11-05",
-          "close": 418.79,
-          "ema9": 437.29,
-          "ema21": 447.3,
-          "sma50": 456.52,
-          "ema200": 470.74
-        },
-        {
-          "date": "2026-11-06",
-          "close": 429.45,
-          "ema9": 435.72,
-          "ema21": 445.67,
-          "sma50": 455.7,
-          "ema200": 470.32
-        },
-        {
-          "date": "2026-11-09",
-          "close": 441.57,
-          "ema9": 436.89,
-          "ema21": 445.3,
-          "sma50": 455.34,
-          "ema200": 470.04
-        },
-        {
-          "date": "2026-11-10",
-          "close": 437.79,
-          "ema9": 437.07,
-          "ema21": 444.62,
-          "sma50": 455.04,
-          "ema200": 469.72
-        },
-        {
-          "date": "2026-11-11",
-          "close": 443.48,
-          "ema9": 438.35,
-          "ema21": 444.51,
-          "sma50": 455.04,
-          "ema200": 469.46
-        },
-        {
-          "date": "2026-11-12",
-          "close": 437.98,
-          "ema9": 438.28,
-          "ema21": 443.92,
-          "sma50": 454.8,
-          "ema200": 469.14
-        },
-        {
-          "date": "2026-11-13",
-          "close": 436.98,
-          "ema9": 438.02,
-          "ema21": 443.29,
-          "sma50": 454.34,
-          "ema200": 468.82
-        },
-        {
-          "date": "2026-11-16",
-          "close": 424.43,
-          "ema9": 435.3,
-          "ema21": 441.58,
-          "sma50": 453.61,
-          "ema200": 468.38
-        },
-        {
-          "date": "2026-11-17",
-          "close": 424.82,
-          "ema9": 433.2,
-          "ema21": 440.05,
-          "sma50": 452.81,
-          "ema200": 467.95
-        },
-        {
-          "date": "2026-11-18",
-          "close": 426.47,
-          "ema9": 431.86,
-          "ema21": 438.82,
-          "sma50": 452.24,
-          "ema200": 467.54
-        },
-        {
-          "date": "2026-11-19",
-          "close": 418.74,
-          "ema9": 429.23,
-          "ema21": 436.99,
-          "sma50": 451.57,
-          "ema200": 467.05
-        },
-        {
-          "date": "2026-11-20",
-          "close": 403.66,
-          "ema9": 424.12,
-          "ema21": 433.96,
-          "sma50": 450.43,
-          "ema200": 466.42
-        },
-        {
-          "date": "2026-11-23",
-          "close": 434.72,
-          "ema9": 426.24,
-          "ema21": 434.03,
-          "sma50": 450.28,
-          "ema200": 466.1
-        },
-        {
-          "date": "2026-11-24",
-          "close": 422.1,
-          "ema9": 425.41,
-          "ema21": 432.95,
-          "sma50": 449.95,
-          "ema200": 465.67
-        },
-        {
-          "date": "2026-11-25",
-          "close": 428.74,
-          "ema9": 426.08,
-          "ema21": 432.56,
-          "sma50": 449.75,
-          "ema200": 465.3
-        },
-        {
-          "date": "2026-11-27",
-          "close": 434.01,
-          "ema9": 427.66,
-          "ema21": 432.7,
-          "sma50": 449.56,
-          "ema200": 464.99
-        },
-        {
-          "date": "2026-11-30",
-          "close": 438.21,
-          "ema9": 429.77,
-          "ema21": 433.2,
-          "sma50": 449.39,
-          "ema200": 464.72
-        },
-        {
-          "date": "2026-12-01",
-          "close": 449.47,
-          "ema9": 433.71,
-          "ema21": 434.68,
-          "sma50": 449.23,
-          "ema200": 464.57
-        },
-        {
-          "date": "2026-12-02",
-          "close": 448.74,
-          "ema9": 436.72,
-          "ema21": 435.95,
-          "sma50": 449.03,
-          "ema200": 464.41
-        },
-        {
-          "date": "2026-12-03",
-          "close": 454.92,
-          "ema9": 440.36,
-          "ema21": 437.68,
-          "sma50": 448.85,
-          "ema200": 464.32
-        },
-        {
-          "date": "2026-12-04",
-          "close": 442.85,
-          "ema9": 440.86,
-          "ema21": 438.15,
-          "sma50": 448.39,
-          "ema200": 464.1
-        },
-        {
-          "date": "2026-12-07",
-          "close": 437.33,
-          "ema9": 440.15,
-          "ema21": 438.07,
-          "sma50": 447.8,
-          "ema200": 463.84
-        },
-        {
-          "date": "2026-12-08",
-          "close": 433.18,
-          "ema9": 438.76,
-          "ema21": 437.63,
-          "sma50": 447.15,
-          "ema200": 463.53
-        },
-        {
-          "date": "2026-12-09",
-          "close": 442.48,
-          "ema9": 439.5,
-          "ema21": 438.07,
-          "sma50": 446.82,
-          "ema200": 463.32
-        },
-        {
-          "date": "2026-12-10",
-          "close": 418.48,
-          "ema9": 435.3,
-          "ema21": 436.29,
-          "sma50": 446.12,
-          "ema200": 462.88
-        },
-        {
-          "date": "2026-12-11",
-          "close": 429.44,
-          "ema9": 434.13,
-          "ema21": 435.67,
-          "sma50": 445.37,
-          "ema200": 462.54
-        },
-        {
-          "date": "2026-12-14",
-          "close": 423.76,
-          "ema9": 432.05,
-          "ema21": 434.58,
-          "sma50": 444.33,
-          "ema200": 462.16
-        },
-        {
-          "date": "2026-12-15",
-          "close": 419.41,
-          "ema9": 429.52,
-          "ema21": 433.2,
-          "sma50": 443.11,
-          "ema200": 461.73
-        }
-      ],
-      "score_cross_65": false,
-      "selective_score_25_30_30_15": 40,
-      "selective_setup": false,
-      "selective_setup_reason": null,
-      "selective_setup_reason_unavailable": null,
-      "eligible_for_new_entry": false,
-      "selective_setup_candidate": false,
-      "fundamentals": {
-        "ticker": "HUBB",
         "status": "DATA UNAVAILABLE",
         "source": "Finviz CSV export",
         "reason": "Aún no se importó el CSV Finviz"
@@ -171660,7 +171107,7 @@
       "relative_strength20_pct": 3.89,
       "rs_composite_raw": -0.01648,
       "rs_change_5d_pct": -1.47,
-      "rs_score": 31.9,
+      "rs_score": 32.1,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -1.33,
       "setup_event": null,
@@ -180022,7 +179469,7 @@
       "pillars": {
         "trend": 0,
         "relative_strength": 10.49,
-        "contraction": 9.64,
+        "contraction": 9.63,
         "setup": 1.57
       },
       "trend_60": [
@@ -185539,7 +184986,7 @@
       "relative_strength20_pct": 2.5,
       "rs_composite_raw": -0.017669,
       "rs_change_5d_pct": -0.2,
-      "rs_score": 31.7,
+      "rs_score": 31.9,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -1.58,
       "setup_event": "EMA9/21 CROSS",
@@ -186058,6 +185505,559 @@
       "selective_setup_candidate": false,
       "fundamentals": {
         "ticker": "TT",
+        "status": "DATA UNAVAILABLE",
+        "source": "Finviz CSV export",
+        "reason": "Aún no se importó el CSV Finviz"
+      },
+      "valuation": {},
+      "fundamental_peers": {
+        "peer_group": null,
+        "peer_count": 0,
+        "averages": {},
+        "counts": {}
+      }
+    },
+    {
+      "ticker": "HUBB",
+      "sector_etf": "XLI",
+      "date": "2026-12-15",
+      "close": 411.92,
+      "score": 20.08,
+      "legacy_score": 30,
+      "opportunity_score": 8.08,
+      "presentation_penalty": 12,
+      "state": "NEUTRAL",
+      "ema9": 428.03,
+      "ema21": 432.52,
+      "sma50": 442.96,
+      "ema200": 461.66,
+      "atr14": 13.28,
+      "atr14_pct": 3.22,
+      "daily_return_pct": -2.79,
+      "distance_sma50_pct": -7.01,
+      "distance_ema200_pct": -10.77,
+      "relative_strength20_pct": 3.23,
+      "rs_composite_raw": -0.018364,
+      "rs_change_5d_pct": -1.06,
+      "rs_score": 31.7,
+      "technical_stage": "STAGE 4",
+      "ema200_slope20_pct": -1.44,
+      "setup_event": "SMA50 RECLAIM",
+      "setup_age_sessions": 8,
+      "fresh_setup": false,
+      "volume_ratio50": 0.58,
+      "volume_deviation_pct": -41.73,
+      "volume_direction": "DISTRIBUTION",
+      "up_sessions_10": 3,
+      "volume_ratio10_50": 0.79,
+      "sessions_volume_score": 2.37,
+      "wma8": 425.49,
+      "wma21": 432.04,
+      "sma30": 432.73,
+      "d1_d2_spread_pct": -1.04,
+      "unusual_volume": false,
+      "alerts": [
+        "SMA50 RISK",
+        "WEAKENING"
+      ],
+      "detectors": [],
+      "pillars": {
+        "trend": 0,
+        "relative_strength": 5.08,
+        "contraction": 14.67,
+        "setup": 0.33
+      },
+      "trend_60": [
+        {
+          "date": "2026-09-22",
+          "close": 458.83,
+          "ema9": 451.73,
+          "ema21": 457.82,
+          "sma50": 475.44,
+          "ema200": 475.82
+        },
+        {
+          "date": "2026-09-23",
+          "close": 463.7,
+          "ema9": 454.12,
+          "ema21": 458.35,
+          "sma50": 475.04,
+          "ema200": 475.7
+        },
+        {
+          "date": "2026-09-24",
+          "close": 465.88,
+          "ema9": 456.48,
+          "ema21": 459.04,
+          "sma50": 474.76,
+          "ema200": 475.6
+        },
+        {
+          "date": "2026-09-25",
+          "close": 466.62,
+          "ema9": 458.5,
+          "ema21": 459.73,
+          "sma50": 474.45,
+          "ema200": 475.51
+        },
+        {
+          "date": "2026-09-28",
+          "close": 465.72,
+          "ema9": 459.95,
+          "ema21": 460.27,
+          "sma50": 473.99,
+          "ema200": 475.41
+        },
+        {
+          "date": "2026-09-29",
+          "close": 459.09,
+          "ema9": 459.78,
+          "ema21": 460.16,
+          "sma50": 473.47,
+          "ema200": 475.25
+        },
+        {
+          "date": "2026-09-30",
+          "close": 453.6,
+          "ema9": 458.54,
+          "ema21": 459.57,
+          "sma50": 472.95,
+          "ema200": 475.04
+        },
+        {
+          "date": "2026-10-01",
+          "close": 466.98,
+          "ema9": 460.23,
+          "ema21": 460.24,
+          "sma50": 472.75,
+          "ema200": 474.96
+        },
+        {
+          "date": "2026-10-02",
+          "close": 475.52,
+          "ema9": 463.29,
+          "ema21": 461.63,
+          "sma50": 472.49,
+          "ema200": 474.96
+        },
+        {
+          "date": "2026-10-05",
+          "close": 480.65,
+          "ema9": 466.76,
+          "ema21": 463.36,
+          "sma50": 472.39,
+          "ema200": 475.02
+        },
+        {
+          "date": "2026-10-06",
+          "close": 485.41,
+          "ema9": 470.49,
+          "ema21": 465.36,
+          "sma50": 472.13,
+          "ema200": 475.12
+        },
+        {
+          "date": "2026-10-07",
+          "close": 475.41,
+          "ema9": 471.47,
+          "ema21": 466.28,
+          "sma50": 471.97,
+          "ema200": 475.13
+        },
+        {
+          "date": "2026-10-08",
+          "close": 475.4,
+          "ema9": 472.26,
+          "ema21": 467.11,
+          "sma50": 472.26,
+          "ema200": 475.13
+        },
+        {
+          "date": "2026-10-09",
+          "close": 474.11,
+          "ema9": 472.63,
+          "ema21": 467.74,
+          "sma50": 472.27,
+          "ema200": 475.12
+        },
+        {
+          "date": "2026-10-12",
+          "close": 474.05,
+          "ema9": 472.91,
+          "ema21": 468.32,
+          "sma50": 472.3,
+          "ema200": 475.11
+        },
+        {
+          "date": "2026-10-13",
+          "close": 477.93,
+          "ema9": 473.92,
+          "ema21": 469.19,
+          "sma50": 472.33,
+          "ema200": 475.14
+        },
+        {
+          "date": "2026-10-14",
+          "close": 473.37,
+          "ema9": 473.81,
+          "ema21": 469.57,
+          "sma50": 471.76,
+          "ema200": 475.12
+        },
+        {
+          "date": "2026-10-15",
+          "close": 464.71,
+          "ema9": 471.99,
+          "ema21": 469.13,
+          "sma50": 470.78,
+          "ema200": 475.01
+        },
+        {
+          "date": "2026-10-16",
+          "close": 461.1,
+          "ema9": 469.81,
+          "ema21": 468.4,
+          "sma50": 469.85,
+          "ema200": 474.88
+        },
+        {
+          "date": "2026-10-19",
+          "close": 464.92,
+          "ema9": 468.83,
+          "ema21": 468.08,
+          "sma50": 468.87,
+          "ema200": 474.78
+        },
+        {
+          "date": "2026-10-20",
+          "close": 459.32,
+          "ema9": 466.93,
+          "ema21": 467.29,
+          "sma50": 467.95,
+          "ema200": 474.62
+        },
+        {
+          "date": "2026-10-21",
+          "close": 460.76,
+          "ema9": 465.7,
+          "ema21": 466.69,
+          "sma50": 466.78,
+          "ema200": 474.48
+        },
+        {
+          "date": "2026-10-22",
+          "close": 445.8,
+          "ema9": 461.72,
+          "ema21": 464.79,
+          "sma50": 465.43,
+          "ema200": 474.2
+        },
+        {
+          "date": "2026-10-23",
+          "close": 448.1,
+          "ema9": 458.99,
+          "ema21": 463.28,
+          "sma50": 464.25,
+          "ema200": 473.94
+        },
+        {
+          "date": "2026-10-26",
+          "close": 459.4,
+          "ema9": 459.07,
+          "ema21": 462.92,
+          "sma50": 463.21,
+          "ema200": 473.79
+        },
+        {
+          "date": "2026-10-27",
+          "close": 434.28,
+          "ema9": 454.12,
+          "ema21": 460.32,
+          "sma50": 461.81,
+          "ema200": 473.4
+        },
+        {
+          "date": "2026-10-28",
+          "close": 437.33,
+          "ema9": 450.76,
+          "ema21": 458.23,
+          "sma50": 460.88,
+          "ema200": 473.04
+        },
+        {
+          "date": "2026-10-29",
+          "close": 438.23,
+          "ema9": 448.25,
+          "ema21": 456.41,
+          "sma50": 460.14,
+          "ema200": 472.7
+        },
+        {
+          "date": "2026-10-30",
+          "close": 422.44,
+          "ema9": 443.09,
+          "ema21": 453.32,
+          "sma50": 459.19,
+          "ema200": 472.2
+        },
+        {
+          "date": "2026-11-02",
+          "close": 433.74,
+          "ema9": 441.22,
+          "ema21": 451.54,
+          "sma50": 458.46,
+          "ema200": 471.81
+        },
+        {
+          "date": "2026-11-03",
+          "close": 449.27,
+          "ema9": 442.83,
+          "ema21": 451.34,
+          "sma50": 458.11,
+          "ema200": 471.59
+        },
+        {
+          "date": "2026-11-04",
+          "close": 438.26,
+          "ema9": 441.92,
+          "ema21": 450.15,
+          "sma50": 457.59,
+          "ema200": 471.26
+        },
+        {
+          "date": "2026-11-05",
+          "close": 418.79,
+          "ema9": 437.29,
+          "ema21": 447.3,
+          "sma50": 456.52,
+          "ema200": 470.74
+        },
+        {
+          "date": "2026-11-06",
+          "close": 429.45,
+          "ema9": 435.72,
+          "ema21": 445.67,
+          "sma50": 455.7,
+          "ema200": 470.32
+        },
+        {
+          "date": "2026-11-09",
+          "close": 441.57,
+          "ema9": 436.89,
+          "ema21": 445.3,
+          "sma50": 455.34,
+          "ema200": 470.04
+        },
+        {
+          "date": "2026-11-10",
+          "close": 437.79,
+          "ema9": 437.07,
+          "ema21": 444.62,
+          "sma50": 455.04,
+          "ema200": 469.72
+        },
+        {
+          "date": "2026-11-11",
+          "close": 443.48,
+          "ema9": 438.35,
+          "ema21": 444.51,
+          "sma50": 455.04,
+          "ema200": 469.46
+        },
+        {
+          "date": "2026-11-12",
+          "close": 437.98,
+          "ema9": 438.28,
+          "ema21": 443.92,
+          "sma50": 454.8,
+          "ema200": 469.14
+        },
+        {
+          "date": "2026-11-13",
+          "close": 436.98,
+          "ema9": 438.02,
+          "ema21": 443.29,
+          "sma50": 454.34,
+          "ema200": 468.82
+        },
+        {
+          "date": "2026-11-16",
+          "close": 424.43,
+          "ema9": 435.3,
+          "ema21": 441.58,
+          "sma50": 453.61,
+          "ema200": 468.38
+        },
+        {
+          "date": "2026-11-17",
+          "close": 424.82,
+          "ema9": 433.2,
+          "ema21": 440.05,
+          "sma50": 452.81,
+          "ema200": 467.95
+        },
+        {
+          "date": "2026-11-18",
+          "close": 426.47,
+          "ema9": 431.86,
+          "ema21": 438.82,
+          "sma50": 452.24,
+          "ema200": 467.54
+        },
+        {
+          "date": "2026-11-19",
+          "close": 418.74,
+          "ema9": 429.23,
+          "ema21": 436.99,
+          "sma50": 451.57,
+          "ema200": 467.05
+        },
+        {
+          "date": "2026-11-20",
+          "close": 403.66,
+          "ema9": 424.12,
+          "ema21": 433.96,
+          "sma50": 450.43,
+          "ema200": 466.42
+        },
+        {
+          "date": "2026-11-23",
+          "close": 434.72,
+          "ema9": 426.24,
+          "ema21": 434.03,
+          "sma50": 450.28,
+          "ema200": 466.1
+        },
+        {
+          "date": "2026-11-24",
+          "close": 422.1,
+          "ema9": 425.41,
+          "ema21": 432.95,
+          "sma50": 449.95,
+          "ema200": 465.67
+        },
+        {
+          "date": "2026-11-25",
+          "close": 428.74,
+          "ema9": 426.08,
+          "ema21": 432.56,
+          "sma50": 449.75,
+          "ema200": 465.3
+        },
+        {
+          "date": "2026-11-27",
+          "close": 434.01,
+          "ema9": 427.66,
+          "ema21": 432.7,
+          "sma50": 449.56,
+          "ema200": 464.99
+        },
+        {
+          "date": "2026-11-30",
+          "close": 438.21,
+          "ema9": 429.77,
+          "ema21": 433.2,
+          "sma50": 449.39,
+          "ema200": 464.72
+        },
+        {
+          "date": "2026-12-01",
+          "close": 449.47,
+          "ema9": 433.71,
+          "ema21": 434.68,
+          "sma50": 449.23,
+          "ema200": 464.57
+        },
+        {
+          "date": "2026-12-02",
+          "close": 448.74,
+          "ema9": 436.72,
+          "ema21": 435.95,
+          "sma50": 449.03,
+          "ema200": 464.41
+        },
+        {
+          "date": "2026-12-03",
+          "close": 454.92,
+          "ema9": 440.36,
+          "ema21": 437.68,
+          "sma50": 448.85,
+          "ema200": 464.32
+        },
+        {
+          "date": "2026-12-04",
+          "close": 442.85,
+          "ema9": 440.86,
+          "ema21": 438.15,
+          "sma50": 448.39,
+          "ema200": 464.1
+        },
+        {
+          "date": "2026-12-07",
+          "close": 437.33,
+          "ema9": 440.15,
+          "ema21": 438.07,
+          "sma50": 447.8,
+          "ema200": 463.84
+        },
+        {
+          "date": "2026-12-08",
+          "close": 433.18,
+          "ema9": 438.76,
+          "ema21": 437.63,
+          "sma50": 447.15,
+          "ema200": 463.53
+        },
+        {
+          "date": "2026-12-09",
+          "close": 442.48,
+          "ema9": 439.5,
+          "ema21": 438.07,
+          "sma50": 446.82,
+          "ema200": 463.32
+        },
+        {
+          "date": "2026-12-10",
+          "close": 418.48,
+          "ema9": 435.3,
+          "ema21": 436.29,
+          "sma50": 446.12,
+          "ema200": 462.88
+        },
+        {
+          "date": "2026-12-11",
+          "close": 429.44,
+          "ema9": 434.13,
+          "ema21": 435.67,
+          "sma50": 445.37,
+          "ema200": 462.54
+        },
+        {
+          "date": "2026-12-14",
+          "close": 423.76,
+          "ema9": 432.05,
+          "ema21": 434.58,
+          "sma50": 444.33,
+          "ema200": 462.16
+        },
+        {
+          "date": "2026-12-15",
+          "close": 411.92,
+          "ema9": 428.03,
+          "ema21": 432.52,
+          "sma50": 442.96,
+          "ema200": 461.66
+        }
+      ],
+      "score_cross_65": false,
+      "selective_score_25_30_30_15": 15,
+      "selective_setup": false,
+      "selective_setup_reason": null,
+      "selective_setup_reason_unavailable": null,
+      "eligible_for_new_entry": false,
+      "selective_setup_candidate": false,
+      "fundamentals": {
+        "ticker": "HUBB",
         "status": "DATA UNAVAILABLE",
         "source": "Finviz CSV export",
         "reason": "Aún no se importó el CSV Finviz"
@@ -193302,559 +193302,6 @@
       }
     },
     {
-      "ticker": "ORCL",
-      "sector_etf": "XLK",
-      "date": "2026-12-15",
-      "close": 107.62,
-      "score": 19.04,
-      "legacy_score": 10,
-      "opportunity_score": 7.04,
-      "presentation_penalty": 12,
-      "state": "NEUTRAL",
-      "ema9": 101.56,
-      "ema21": 106.26,
-      "sma50": 119.77,
-      "ema200": 146.63,
-      "atr14": 6.14,
-      "atr14_pct": 5.71,
-      "daily_return_pct": 9.15,
-      "distance_sma50_pct": -10.15,
-      "distance_ema200_pct": -26.61,
-      "relative_strength20_pct": -3.45,
-      "rs_composite_raw": -0.117087,
-      "rs_change_5d_pct": 13.23,
-      "rs_score": 11.1,
-      "technical_stage": "STAGE 4",
-      "ema200_slope20_pct": -5.96,
-      "setup_event": null,
-      "setup_age_sessions": null,
-      "fresh_setup": false,
-      "volume_ratio50": 1.28,
-      "volume_deviation_pct": 28.14,
-      "volume_direction": "ACCUMULATION",
-      "up_sessions_10": 6,
-      "volume_ratio10_50": 1.07,
-      "sessions_volume_score": 6.41,
-      "wma8": 99.84,
-      "wma21": 102.71,
-      "sma30": 110.58,
-      "d1_d2_spread_pct": -4.42,
-      "unusual_volume": false,
-      "alerts": [
-        "SMA50 RISK",
-        "WEAKENING"
-      ],
-      "detectors": [],
-      "pillars": {
-        "trend": 0,
-        "relative_strength": 0,
-        "contraction": 11.19,
-        "setup": 7.84
-      },
-      "trend_60": [
-        {
-          "date": "2026-09-22",
-          "close": 149.2,
-          "ema9": 148.6,
-          "ema21": 148.45,
-          "sma50": 141.51,
-          "ema200": 167.76
-        },
-        {
-          "date": "2026-09-23",
-          "close": 144.56,
-          "ema9": 147.79,
-          "ema21": 148.1,
-          "sma50": 141.85,
-          "ema200": 167.53
-        },
-        {
-          "date": "2026-09-24",
-          "close": 139.54,
-          "ema9": 146.14,
-          "ema21": 147.32,
-          "sma50": 141.99,
-          "ema200": 167.25
-        },
-        {
-          "date": "2026-09-25",
-          "close": 137.1,
-          "ema9": 144.33,
-          "ema21": 146.39,
-          "sma50": 142.25,
-          "ema200": 166.95
-        },
-        {
-          "date": "2026-09-28",
-          "close": 132.6,
-          "ema9": 141.99,
-          "ema21": 145.14,
-          "sma50": 142.37,
-          "ema200": 166.61
-        },
-        {
-          "date": "2026-09-29",
-          "close": 137.79,
-          "ema9": 141.15,
-          "ema21": 144.47,
-          "sma50": 142.7,
-          "ema200": 166.33
-        },
-        {
-          "date": "2026-09-30",
-          "close": 137.3,
-          "ema9": 140.38,
-          "ema21": 143.82,
-          "sma50": 142.9,
-          "ema200": 166.04
-        },
-        {
-          "date": "2026-10-01",
-          "close": 138.07,
-          "ema9": 139.92,
-          "ema21": 143.29,
-          "sma50": 143.15,
-          "ema200": 165.76
-        },
-        {
-          "date": "2026-10-02",
-          "close": 142.3,
-          "ema9": 140.39,
-          "ema21": 143.2,
-          "sma50": 143.59,
-          "ema200": 165.53
-        },
-        {
-          "date": "2026-10-05",
-          "close": 142.48,
-          "ema9": 140.81,
-          "ema21": 143.14,
-          "sma50": 144.14,
-          "ema200": 165.3
-        },
-        {
-          "date": "2026-10-06",
-          "close": 144.77,
-          "ema9": 141.6,
-          "ema21": 143.29,
-          "sma50": 144.64,
-          "ema200": 165.09
-        },
-        {
-          "date": "2026-10-07",
-          "close": 143.56,
-          "ema9": 141.99,
-          "ema21": 143.31,
-          "sma50": 145.11,
-          "ema200": 164.88
-        },
-        {
-          "date": "2026-10-08",
-          "close": 135.69,
-          "ema9": 140.73,
-          "ema21": 142.62,
-          "sma50": 145.47,
-          "ema200": 164.59
-        },
-        {
-          "date": "2026-10-09",
-          "close": 141.4,
-          "ema9": 140.87,
-          "ema21": 142.51,
-          "sma50": 145.75,
-          "ema200": 164.36
-        },
-        {
-          "date": "2026-10-12",
-          "close": 137.39,
-          "ema9": 140.17,
-          "ema21": 142.04,
-          "sma50": 145.9,
-          "ema200": 164.09
-        },
-        {
-          "date": "2026-10-13",
-          "close": 143.2,
-          "ema9": 140.78,
-          "ema21": 142.15,
-          "sma50": 145.92,
-          "ema200": 163.88
-        },
-        {
-          "date": "2026-10-14",
-          "close": 130.55,
-          "ema9": 138.73,
-          "ema21": 141.09,
-          "sma50": 145.62,
-          "ema200": 163.55
-        },
-        {
-          "date": "2026-10-15",
-          "close": 134.47,
-          "ema9": 137.88,
-          "ema21": 140.49,
-          "sma50": 145.42,
-          "ema200": 163.26
-        },
-        {
-          "date": "2026-10-16",
-          "close": 128.23,
-          "ema9": 135.95,
-          "ema21": 139.38,
-          "sma50": 145.12,
-          "ema200": 162.91
-        },
-        {
-          "date": "2026-10-19",
-          "close": 129.59,
-          "ema9": 134.68,
-          "ema21": 138.49,
-          "sma50": 144.77,
-          "ema200": 162.58
-        },
-        {
-          "date": "2026-10-20",
-          "close": 131.14,
-          "ema9": 133.97,
-          "ema21": 137.82,
-          "sma50": 144.37,
-          "ema200": 162.27
-        },
-        {
-          "date": "2026-10-21",
-          "close": 129.13,
-          "ema9": 133.0,
-          "ema21": 137.03,
-          "sma50": 144.04,
-          "ema200": 161.94
-        },
-        {
-          "date": "2026-10-22",
-          "close": 125.54,
-          "ema9": 131.51,
-          "ema21": 135.98,
-          "sma50": 143.49,
-          "ema200": 161.57
-        },
-        {
-          "date": "2026-10-23",
-          "close": 126.16,
-          "ema9": 130.44,
-          "ema21": 135.09,
-          "sma50": 142.89,
-          "ema200": 161.22
-        },
-        {
-          "date": "2026-10-26",
-          "close": 126.06,
-          "ema9": 129.56,
-          "ema21": 134.27,
-          "sma50": 142.4,
-          "ema200": 160.87
-        },
-        {
-          "date": "2026-10-27",
-          "close": 130.53,
-          "ema9": 129.76,
-          "ema21": 133.93,
-          "sma50": 142.08,
-          "ema200": 160.57
-        },
-        {
-          "date": "2026-10-28",
-          "close": 144.54,
-          "ema9": 132.71,
-          "ema21": 134.89,
-          "sma50": 142.11,
-          "ema200": 160.41
-        },
-        {
-          "date": "2026-10-29",
-          "close": 139.56,
-          "ema9": 134.08,
-          "ema21": 135.32,
-          "sma50": 142.03,
-          "ema200": 160.2
-        },
-        {
-          "date": "2026-10-30",
-          "close": 130.67,
-          "ema9": 133.4,
-          "ema21": 134.9,
-          "sma50": 141.8,
-          "ema200": 159.91
-        },
-        {
-          "date": "2026-11-02",
-          "close": 119.22,
-          "ema9": 130.56,
-          "ema21": 133.47,
-          "sma50": 141.25,
-          "ema200": 159.5
-        },
-        {
-          "date": "2026-11-03",
-          "close": 126.19,
-          "ema9": 129.69,
-          "ema21": 132.81,
-          "sma50": 140.93,
-          "ema200": 159.17
-        },
-        {
-          "date": "2026-11-04",
-          "close": 123.73,
-          "ema9": 128.5,
-          "ema21": 131.98,
-          "sma50": 140.51,
-          "ema200": 158.82
-        },
-        {
-          "date": "2026-11-05",
-          "close": 115.16,
-          "ema9": 125.83,
-          "ema21": 130.45,
-          "sma50": 139.83,
-          "ema200": 158.39
-        },
-        {
-          "date": "2026-11-06",
-          "close": 116.1,
-          "ema9": 123.88,
-          "ema21": 129.15,
-          "sma50": 139.12,
-          "ema200": 157.97
-        },
-        {
-          "date": "2026-11-09",
-          "close": 119.79,
-          "ema9": 123.07,
-          "ema21": 128.3,
-          "sma50": 138.5,
-          "ema200": 157.59
-        },
-        {
-          "date": "2026-11-10",
-          "close": 117.98,
-          "ema9": 122.05,
-          "ema21": 127.36,
-          "sma50": 137.87,
-          "ema200": 157.19
-        },
-        {
-          "date": "2026-11-11",
-          "close": 128.38,
-          "ema9": 123.31,
-          "ema21": 127.45,
-          "sma50": 137.61,
-          "ema200": 156.9
-        },
-        {
-          "date": "2026-11-12",
-          "close": 127.11,
-          "ema9": 124.07,
-          "ema21": 127.42,
-          "sma50": 137.24,
-          "ema200": 156.61
-        },
-        {
-          "date": "2026-11-13",
-          "close": 125.35,
-          "ema9": 124.33,
-          "ema21": 127.23,
-          "sma50": 136.67,
-          "ema200": 156.3
-        },
-        {
-          "date": "2026-11-16",
-          "close": 119.09,
-          "ema9": 123.28,
-          "ema21": 126.49,
-          "sma50": 135.87,
-          "ema200": 155.93
-        },
-        {
-          "date": "2026-11-17",
-          "close": 115.0,
-          "ema9": 121.62,
-          "ema21": 125.45,
-          "sma50": 134.92,
-          "ema200": 155.52
-        },
-        {
-          "date": "2026-11-18",
-          "close": 113.89,
-          "ema9": 120.08,
-          "ema21": 124.4,
-          "sma50": 133.97,
-          "ema200": 155.11
-        },
-        {
-          "date": "2026-11-19",
-          "close": 110.57,
-          "ema9": 118.18,
-          "ema21": 123.14,
-          "sma50": 133.12,
-          "ema200": 154.66
-        },
-        {
-          "date": "2026-11-20",
-          "close": 101.19,
-          "ema9": 114.78,
-          "ema21": 121.15,
-          "sma50": 132.14,
-          "ema200": 154.13
-        },
-        {
-          "date": "2026-11-23",
-          "close": 113.68,
-          "ema9": 114.56,
-          "ema21": 120.47,
-          "sma50": 131.52,
-          "ema200": 153.73
-        },
-        {
-          "date": "2026-11-24",
-          "close": 109.5,
-          "ema9": 113.55,
-          "ema21": 119.47,
-          "sma50": 130.9,
-          "ema200": 153.29
-        },
-        {
-          "date": "2026-11-25",
-          "close": 103.88,
-          "ema9": 111.61,
-          "ema21": 118.05,
-          "sma50": 130.11,
-          "ema200": 152.8
-        },
-        {
-          "date": "2026-11-27",
-          "close": 107.13,
-          "ema9": 110.72,
-          "ema21": 117.06,
-          "sma50": 129.24,
-          "ema200": 152.34
-        },
-        {
-          "date": "2026-11-30",
-          "close": 110.44,
-          "ema9": 110.66,
-          "ema21": 116.46,
-          "sma50": 128.5,
-          "ema200": 151.92
-        },
-        {
-          "date": "2026-12-01",
-          "close": 109.23,
-          "ema9": 110.38,
-          "ema21": 115.8,
-          "sma50": 127.71,
-          "ema200": 151.5
-        },
-        {
-          "date": "2026-12-02",
-          "close": 107.19,
-          "ema9": 109.74,
-          "ema21": 115.02,
-          "sma50": 126.87,
-          "ema200": 151.06
-        },
-        {
-          "date": "2026-12-03",
-          "close": 107.69,
-          "ema9": 109.33,
-          "ema21": 114.35,
-          "sma50": 126.14,
-          "ema200": 150.63
-        },
-        {
-          "date": "2026-12-04",
-          "close": 97.52,
-          "ema9": 106.97,
-          "ema21": 112.82,
-          "sma50": 125.3,
-          "ema200": 150.1
-        },
-        {
-          "date": "2026-12-07",
-          "close": 94.8,
-          "ema9": 104.53,
-          "ema21": 111.18,
-          "sma50": 124.45,
-          "ema200": 149.55
-        },
-        {
-          "date": "2026-12-08",
-          "close": 97.18,
-          "ema9": 103.06,
-          "ema21": 109.91,
-          "sma50": 123.74,
-          "ema200": 149.03
-        },
-        {
-          "date": "2026-12-09",
-          "close": 99.35,
-          "ema9": 102.32,
-          "ema21": 108.95,
-          "sma50": 122.97,
-          "ema200": 148.53
-        },
-        {
-          "date": "2026-12-10",
-          "close": 96.76,
-          "ema9": 101.21,
-          "ema21": 107.84,
-          "sma50": 122.16,
-          "ema200": 148.02
-        },
-        {
-          "date": "2026-12-11",
-          "close": 97.18,
-          "ema9": 100.4,
-          "ema21": 106.87,
-          "sma50": 121.34,
-          "ema200": 147.51
-        },
-        {
-          "date": "2026-12-14",
-          "close": 98.6,
-          "ema9": 100.04,
-          "ema21": 106.12,
-          "sma50": 120.47,
-          "ema200": 147.03
-        },
-        {
-          "date": "2026-12-15",
-          "close": 107.62,
-          "ema9": 101.56,
-          "ema21": 106.26,
-          "sma50": 119.77,
-          "ema200": 146.63
-        }
-      ],
-      "score_cross_65": false,
-      "selective_score_25_30_30_15": 35,
-      "selective_setup": false,
-      "selective_setup_reason": null,
-      "selective_setup_reason_unavailable": null,
-      "eligible_for_new_entry": false,
-      "selective_setup_candidate": false,
-      "fundamentals": {
-        "ticker": "ORCL",
-        "status": "DATA UNAVAILABLE",
-        "source": "Finviz CSV export",
-        "reason": "Aún no se importó el CSV Finviz"
-      },
-      "valuation": {},
-      "fundamental_peers": {
-        "peer_group": null,
-        "peer_count": 0,
-        "averages": {},
-        "counts": {}
-      }
-    },
-    {
       "ticker": "PFE",
       "sector_etf": "XLV",
       "date": "2026-12-15",
@@ -194401,6 +193848,559 @@
       "selective_setup_candidate": false,
       "fundamentals": {
         "ticker": "PFE",
+        "status": "DATA UNAVAILABLE",
+        "source": "Finviz CSV export",
+        "reason": "Aún no se importó el CSV Finviz"
+      },
+      "valuation": {},
+      "fundamental_peers": {
+        "peer_group": null,
+        "peer_count": 0,
+        "averages": {},
+        "counts": {}
+      }
+    },
+    {
+      "ticker": "ORCL",
+      "sector_etf": "XLK",
+      "date": "2026-12-15",
+      "close": 107.62,
+      "score": 19.01,
+      "legacy_score": 10,
+      "opportunity_score": 7.01,
+      "presentation_penalty": 12,
+      "state": "NEUTRAL",
+      "ema9": 101.56,
+      "ema21": 106.26,
+      "sma50": 119.77,
+      "ema200": 146.63,
+      "atr14": 6.14,
+      "atr14_pct": 5.71,
+      "daily_return_pct": 9.15,
+      "distance_sma50_pct": -10.15,
+      "distance_ema200_pct": -26.61,
+      "relative_strength20_pct": -3.45,
+      "rs_composite_raw": -0.117087,
+      "rs_change_5d_pct": 13.23,
+      "rs_score": 11.1,
+      "technical_stage": "STAGE 4",
+      "ema200_slope20_pct": -5.96,
+      "setup_event": null,
+      "setup_age_sessions": null,
+      "fresh_setup": false,
+      "volume_ratio50": 1.28,
+      "volume_deviation_pct": 28.05,
+      "volume_direction": "ACCUMULATION",
+      "up_sessions_10": 6,
+      "volume_ratio10_50": 1.07,
+      "sessions_volume_score": 6.43,
+      "wma8": 99.84,
+      "wma21": 102.71,
+      "sma30": 110.58,
+      "d1_d2_spread_pct": -4.42,
+      "unusual_volume": false,
+      "alerts": [
+        "SMA50 RISK",
+        "WEAKENING"
+      ],
+      "detectors": [],
+      "pillars": {
+        "trend": 0,
+        "relative_strength": 0,
+        "contraction": 11.17,
+        "setup": 7.84
+      },
+      "trend_60": [
+        {
+          "date": "2026-09-22",
+          "close": 149.2,
+          "ema9": 148.6,
+          "ema21": 148.45,
+          "sma50": 141.51,
+          "ema200": 167.76
+        },
+        {
+          "date": "2026-09-23",
+          "close": 144.56,
+          "ema9": 147.79,
+          "ema21": 148.1,
+          "sma50": 141.85,
+          "ema200": 167.53
+        },
+        {
+          "date": "2026-09-24",
+          "close": 139.54,
+          "ema9": 146.14,
+          "ema21": 147.32,
+          "sma50": 141.99,
+          "ema200": 167.25
+        },
+        {
+          "date": "2026-09-25",
+          "close": 137.1,
+          "ema9": 144.33,
+          "ema21": 146.39,
+          "sma50": 142.25,
+          "ema200": 166.95
+        },
+        {
+          "date": "2026-09-28",
+          "close": 132.6,
+          "ema9": 141.99,
+          "ema21": 145.14,
+          "sma50": 142.37,
+          "ema200": 166.61
+        },
+        {
+          "date": "2026-09-29",
+          "close": 137.79,
+          "ema9": 141.15,
+          "ema21": 144.47,
+          "sma50": 142.7,
+          "ema200": 166.33
+        },
+        {
+          "date": "2026-09-30",
+          "close": 137.3,
+          "ema9": 140.38,
+          "ema21": 143.82,
+          "sma50": 142.9,
+          "ema200": 166.04
+        },
+        {
+          "date": "2026-10-01",
+          "close": 138.07,
+          "ema9": 139.92,
+          "ema21": 143.29,
+          "sma50": 143.15,
+          "ema200": 165.76
+        },
+        {
+          "date": "2026-10-02",
+          "close": 142.3,
+          "ema9": 140.39,
+          "ema21": 143.2,
+          "sma50": 143.59,
+          "ema200": 165.53
+        },
+        {
+          "date": "2026-10-05",
+          "close": 142.48,
+          "ema9": 140.81,
+          "ema21": 143.14,
+          "sma50": 144.14,
+          "ema200": 165.3
+        },
+        {
+          "date": "2026-10-06",
+          "close": 144.77,
+          "ema9": 141.6,
+          "ema21": 143.29,
+          "sma50": 144.64,
+          "ema200": 165.09
+        },
+        {
+          "date": "2026-10-07",
+          "close": 143.56,
+          "ema9": 141.99,
+          "ema21": 143.31,
+          "sma50": 145.11,
+          "ema200": 164.88
+        },
+        {
+          "date": "2026-10-08",
+          "close": 135.69,
+          "ema9": 140.73,
+          "ema21": 142.62,
+          "sma50": 145.47,
+          "ema200": 164.59
+        },
+        {
+          "date": "2026-10-09",
+          "close": 141.4,
+          "ema9": 140.87,
+          "ema21": 142.51,
+          "sma50": 145.75,
+          "ema200": 164.36
+        },
+        {
+          "date": "2026-10-12",
+          "close": 137.39,
+          "ema9": 140.17,
+          "ema21": 142.04,
+          "sma50": 145.9,
+          "ema200": 164.09
+        },
+        {
+          "date": "2026-10-13",
+          "close": 143.2,
+          "ema9": 140.78,
+          "ema21": 142.15,
+          "sma50": 145.92,
+          "ema200": 163.88
+        },
+        {
+          "date": "2026-10-14",
+          "close": 130.55,
+          "ema9": 138.73,
+          "ema21": 141.09,
+          "sma50": 145.62,
+          "ema200": 163.55
+        },
+        {
+          "date": "2026-10-15",
+          "close": 134.47,
+          "ema9": 137.88,
+          "ema21": 140.49,
+          "sma50": 145.42,
+          "ema200": 163.26
+        },
+        {
+          "date": "2026-10-16",
+          "close": 128.23,
+          "ema9": 135.95,
+          "ema21": 139.38,
+          "sma50": 145.12,
+          "ema200": 162.91
+        },
+        {
+          "date": "2026-10-19",
+          "close": 129.59,
+          "ema9": 134.68,
+          "ema21": 138.49,
+          "sma50": 144.77,
+          "ema200": 162.58
+        },
+        {
+          "date": "2026-10-20",
+          "close": 131.14,
+          "ema9": 133.97,
+          "ema21": 137.82,
+          "sma50": 144.37,
+          "ema200": 162.27
+        },
+        {
+          "date": "2026-10-21",
+          "close": 129.13,
+          "ema9": 133.0,
+          "ema21": 137.03,
+          "sma50": 144.04,
+          "ema200": 161.94
+        },
+        {
+          "date": "2026-10-22",
+          "close": 125.54,
+          "ema9": 131.51,
+          "ema21": 135.98,
+          "sma50": 143.49,
+          "ema200": 161.57
+        },
+        {
+          "date": "2026-10-23",
+          "close": 126.16,
+          "ema9": 130.44,
+          "ema21": 135.09,
+          "sma50": 142.89,
+          "ema200": 161.22
+        },
+        {
+          "date": "2026-10-26",
+          "close": 126.06,
+          "ema9": 129.56,
+          "ema21": 134.27,
+          "sma50": 142.4,
+          "ema200": 160.87
+        },
+        {
+          "date": "2026-10-27",
+          "close": 130.53,
+          "ema9": 129.76,
+          "ema21": 133.93,
+          "sma50": 142.08,
+          "ema200": 160.57
+        },
+        {
+          "date": "2026-10-28",
+          "close": 144.54,
+          "ema9": 132.71,
+          "ema21": 134.89,
+          "sma50": 142.11,
+          "ema200": 160.41
+        },
+        {
+          "date": "2026-10-29",
+          "close": 139.56,
+          "ema9": 134.08,
+          "ema21": 135.32,
+          "sma50": 142.03,
+          "ema200": 160.2
+        },
+        {
+          "date": "2026-10-30",
+          "close": 130.67,
+          "ema9": 133.4,
+          "ema21": 134.9,
+          "sma50": 141.8,
+          "ema200": 159.91
+        },
+        {
+          "date": "2026-11-02",
+          "close": 119.22,
+          "ema9": 130.56,
+          "ema21": 133.47,
+          "sma50": 141.25,
+          "ema200": 159.5
+        },
+        {
+          "date": "2026-11-03",
+          "close": 126.19,
+          "ema9": 129.69,
+          "ema21": 132.81,
+          "sma50": 140.93,
+          "ema200": 159.17
+        },
+        {
+          "date": "2026-11-04",
+          "close": 123.73,
+          "ema9": 128.5,
+          "ema21": 131.98,
+          "sma50": 140.51,
+          "ema200": 158.82
+        },
+        {
+          "date": "2026-11-05",
+          "close": 115.16,
+          "ema9": 125.83,
+          "ema21": 130.45,
+          "sma50": 139.83,
+          "ema200": 158.39
+        },
+        {
+          "date": "2026-11-06",
+          "close": 116.1,
+          "ema9": 123.88,
+          "ema21": 129.15,
+          "sma50": 139.12,
+          "ema200": 157.97
+        },
+        {
+          "date": "2026-11-09",
+          "close": 119.79,
+          "ema9": 123.07,
+          "ema21": 128.3,
+          "sma50": 138.5,
+          "ema200": 157.59
+        },
+        {
+          "date": "2026-11-10",
+          "close": 117.98,
+          "ema9": 122.05,
+          "ema21": 127.36,
+          "sma50": 137.87,
+          "ema200": 157.19
+        },
+        {
+          "date": "2026-11-11",
+          "close": 128.38,
+          "ema9": 123.31,
+          "ema21": 127.45,
+          "sma50": 137.61,
+          "ema200": 156.9
+        },
+        {
+          "date": "2026-11-12",
+          "close": 127.11,
+          "ema9": 124.07,
+          "ema21": 127.42,
+          "sma50": 137.24,
+          "ema200": 156.61
+        },
+        {
+          "date": "2026-11-13",
+          "close": 125.35,
+          "ema9": 124.33,
+          "ema21": 127.23,
+          "sma50": 136.67,
+          "ema200": 156.3
+        },
+        {
+          "date": "2026-11-16",
+          "close": 119.09,
+          "ema9": 123.28,
+          "ema21": 126.49,
+          "sma50": 135.87,
+          "ema200": 155.93
+        },
+        {
+          "date": "2026-11-17",
+          "close": 115.0,
+          "ema9": 121.62,
+          "ema21": 125.45,
+          "sma50": 134.92,
+          "ema200": 155.52
+        },
+        {
+          "date": "2026-11-18",
+          "close": 113.89,
+          "ema9": 120.08,
+          "ema21": 124.4,
+          "sma50": 133.97,
+          "ema200": 155.11
+        },
+        {
+          "date": "2026-11-19",
+          "close": 110.57,
+          "ema9": 118.18,
+          "ema21": 123.14,
+          "sma50": 133.12,
+          "ema200": 154.66
+        },
+        {
+          "date": "2026-11-20",
+          "close": 101.19,
+          "ema9": 114.78,
+          "ema21": 121.15,
+          "sma50": 132.14,
+          "ema200": 154.13
+        },
+        {
+          "date": "2026-11-23",
+          "close": 113.68,
+          "ema9": 114.56,
+          "ema21": 120.47,
+          "sma50": 131.52,
+          "ema200": 153.73
+        },
+        {
+          "date": "2026-11-24",
+          "close": 109.5,
+          "ema9": 113.55,
+          "ema21": 119.47,
+          "sma50": 130.9,
+          "ema200": 153.29
+        },
+        {
+          "date": "2026-11-25",
+          "close": 103.88,
+          "ema9": 111.61,
+          "ema21": 118.05,
+          "sma50": 130.11,
+          "ema200": 152.8
+        },
+        {
+          "date": "2026-11-27",
+          "close": 107.13,
+          "ema9": 110.72,
+          "ema21": 117.06,
+          "sma50": 129.24,
+          "ema200": 152.34
+        },
+        {
+          "date": "2026-11-30",
+          "close": 110.44,
+          "ema9": 110.66,
+          "ema21": 116.46,
+          "sma50": 128.5,
+          "ema200": 151.92
+        },
+        {
+          "date": "2026-12-01",
+          "close": 109.23,
+          "ema9": 110.38,
+          "ema21": 115.8,
+          "sma50": 127.71,
+          "ema200": 151.5
+        },
+        {
+          "date": "2026-12-02",
+          "close": 107.19,
+          "ema9": 109.74,
+          "ema21": 115.02,
+          "sma50": 126.87,
+          "ema200": 151.06
+        },
+        {
+          "date": "2026-12-03",
+          "close": 107.69,
+          "ema9": 109.33,
+          "ema21": 114.35,
+          "sma50": 126.14,
+          "ema200": 150.63
+        },
+        {
+          "date": "2026-12-04",
+          "close": 97.52,
+          "ema9": 106.97,
+          "ema21": 112.82,
+          "sma50": 125.3,
+          "ema200": 150.1
+        },
+        {
+          "date": "2026-12-07",
+          "close": 94.8,
+          "ema9": 104.53,
+          "ema21": 111.18,
+          "sma50": 124.45,
+          "ema200": 149.55
+        },
+        {
+          "date": "2026-12-08",
+          "close": 97.18,
+          "ema9": 103.06,
+          "ema21": 109.91,
+          "sma50": 123.74,
+          "ema200": 149.03
+        },
+        {
+          "date": "2026-12-09",
+          "close": 99.35,
+          "ema9": 102.32,
+          "ema21": 108.95,
+          "sma50": 122.97,
+          "ema200": 148.53
+        },
+        {
+          "date": "2026-12-10",
+          "close": 96.76,
+          "ema9": 101.21,
+          "ema21": 107.84,
+          "sma50": 122.16,
+          "ema200": 148.02
+        },
+        {
+          "date": "2026-12-11",
+          "close": 97.18,
+          "ema9": 100.4,
+          "ema21": 106.87,
+          "sma50": 121.34,
+          "ema200": 147.51
+        },
+        {
+          "date": "2026-12-14",
+          "close": 98.6,
+          "ema9": 100.04,
+          "ema21": 106.12,
+          "sma50": 120.47,
+          "ema200": 147.03
+        },
+        {
+          "date": "2026-12-15",
+          "close": 107.62,
+          "ema9": 101.56,
+          "ema21": 106.26,
+          "sma50": 119.77,
+          "ema200": 146.63
+        }
+      ],
+      "score_cross_65": false,
+      "selective_score_25_30_30_15": 35,
+      "selective_setup": false,
+      "selective_setup_reason": null,
+      "selective_setup_reason_unavailable": null,
+      "eligible_for_new_entry": false,
+      "selective_setup_candidate": false,
+      "fundamentals": {
+        "ticker": "ORCL",
         "status": "DATA UNAVAILABLE",
         "source": "Finviz CSV export",
         "reason": "Aún no se importó el CSV Finviz"
@@ -197218,7 +197218,7 @@
       "relative_strength20_pct": 0.12,
       "rs_composite_raw": -0.001908,
       "rs_change_5d_pct": -0.76,
-      "rs_score": 35.7,
+      "rs_score": 35.9,
       "technical_stage": "STAGE 1",
       "ema200_slope20_pct": 0.03,
       "setup_event": "EMA9/21 CROSS",
@@ -213333,7 +213333,7 @@
       "relative_strength20_pct": 1.49,
       "rs_composite_raw": -0.015799,
       "rs_change_5d_pct": -1.16,
-      "rs_score": 32.4,
+      "rs_score": 32.6,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -1.6,
       "setup_event": "EMA9/21 CROSS",
@@ -218329,7 +218329,7 @@
       "setup_age_sessions": null,
       "fresh_setup": false,
       "volume_ratio50": 0.23,
-      "volume_deviation_pct": -77.07,
+      "volume_deviation_pct": -77.08,
       "volume_direction": "ACCUMULATION",
       "up_sessions_10": 6,
       "volume_ratio10_50": 0.69,
@@ -219434,7 +219434,7 @@
       "relative_strength20_pct": 3.6,
       "rs_composite_raw": -0.006425,
       "rs_change_5d_pct": -1.38,
-      "rs_score": 34.6,
+      "rs_score": 34.8,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -1.21,
       "setup_event": "EMA9/21 CROSS",
@@ -220540,7 +220540,7 @@
       "relative_strength20_pct": 5.19,
       "rs_composite_raw": -0.009103,
       "rs_change_5d_pct": 5.82,
-      "rs_score": 33.7,
+      "rs_score": 33.9,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -1.85,
       "setup_event": "SMA50 RECLAIM",
@@ -221652,7 +221652,7 @@
       "relative_strength20_pct": -4.84,
       "rs_composite_raw": -0.009858,
       "rs_change_5d_pct": -1.55,
-      "rs_score": 33.5,
+      "rs_score": 33.7,
       "technical_stage": "STAGE 1",
       "ema200_slope20_pct": 0.86,
       "setup_event": "EMA9/21 CROSS",
@@ -227212,7 +227212,7 @@
       "relative_strength20_pct": 0.21,
       "rs_composite_raw": -0.00461,
       "rs_change_5d_pct": 0.16,
-      "rs_score": 35.2,
+      "rs_score": 35.3,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -1.12,
       "setup_event": "SMA50 RECLAIM",
@@ -232207,7 +232207,7 @@
       "relative_strength20_pct": -1.83,
       "rs_composite_raw": -0.015272,
       "rs_change_5d_pct": 0.37,
-      "rs_score": 32.8,
+      "rs_score": 33.0,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -0.89,
       "setup_event": "SMA50 RECLAIM",
@@ -243832,7 +243832,7 @@
       "relative_strength20_pct": -3.16,
       "rs_composite_raw": -0.00412,
       "rs_change_5d_pct": -4.77,
-      "rs_score": 35.3,
+      "rs_score": 35.5,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -0.34,
       "setup_event": "EMA9/21 CROSS",
@@ -244944,7 +244944,7 @@
       "relative_strength20_pct": -0.24,
       "rs_composite_raw": -0.007854,
       "rs_change_5d_pct": -0.37,
-      "rs_score": 34.2,
+      "rs_score": 34.4,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -1.37,
       "setup_event": "EMA9/21 CROSS",
@@ -246050,7 +246050,7 @@
       "relative_strength20_pct": -5.97,
       "rs_composite_raw": -0.010795,
       "rs_change_5d_pct": 0.45,
-      "rs_score": 33.3,
+      "rs_score": 33.5,
       "technical_stage": "STAGE 1",
       "ema200_slope20_pct": 0.27,
       "setup_event": "SMA50 RECLAIM",
@@ -247721,7 +247721,7 @@
       "relative_strength20_pct": -4.34,
       "rs_composite_raw": -0.015736,
       "rs_change_5d_pct": -2.89,
-      "rs_score": 32.6,
+      "rs_score": 32.8,
       "technical_stage": "STAGE 1",
       "ema200_slope20_pct": 0.19,
       "setup_event": "EMA9/21 CROSS",
@@ -249386,7 +249386,7 @@
       "relative_strength20_pct": -1.59,
       "rs_composite_raw": -0.011981,
       "rs_change_5d_pct": -2.24,
-      "rs_score": 33.2,
+      "rs_score": 33.3,
       "technical_stage": "STAGE 1",
       "ema200_slope20_pct": 0.17,
       "setup_event": "SMA50 RECLAIM",
@@ -250498,7 +250498,7 @@
       "relative_strength20_pct": -4.4,
       "rs_composite_raw": -0.008418,
       "rs_change_5d_pct": -4.67,
-      "rs_score": 34.1,
+      "rs_score": 34.2,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -0.03,
       "setup_event": "20D BREAKOUT",
@@ -251057,7 +251057,7 @@
       "relative_strength20_pct": 2.84,
       "rs_composite_raw": -0.006874,
       "rs_change_5d_pct": -10.16,
-      "rs_score": 34.4,
+      "rs_score": 34.6,
       "technical_stage": "STAGE 1",
       "ema200_slope20_pct": 0.9,
       "setup_event": "20D BREAKOUT",
@@ -252722,7 +252722,7 @@
       "relative_strength20_pct": -0.4,
       "rs_composite_raw": -0.016092,
       "rs_change_5d_pct": -2.13,
-      "rs_score": 32.2,
+      "rs_score": 32.4,
       "technical_stage": "STAGE 4",
       "ema200_slope20_pct": -0.89,
       "setup_event": null,
@@ -261054,7 +261054,7 @@
       "pillars": {
         "trend": 0,
         "relative_strength": 0,
-        "contraction": 12.16,
+        "contraction": 12.15,
         "setup": 0.1
       },
       "trend_60": [
@@ -265472,7 +265472,7 @@
       "setup_age_sessions": null,
       "fresh_setup": false,
       "volume_ratio50": 1.05,
-      "volume_deviation_pct": 4.55,
+      "volume_deviation_pct": 4.62,
       "volume_direction": "DISTRIBUTION",
       "up_sessions_10": 3,
       "volume_ratio10_50": 1.01,
@@ -265497,7 +265497,7 @@
         "trend": 0,
         "relative_strength": 0,
         "contraction": 10.43,
-        "setup": 1.4
+        "setup": 1.41
       },
       "trend_60": [
         {
@@ -267113,7 +267113,7 @@
       "sector_etf": "XLF",
       "date": "2026-12-15",
       "close": 65.0,
-      "score": 11.59,
+      "score": 11.58,
       "legacy_score": 0,
       "opportunity_score": 0,
       "presentation_penalty": 12,
@@ -267155,7 +267155,7 @@
       "pillars": {
         "trend": 0,
         "relative_strength": 0,
-        "contraction": 11.59,
+        "contraction": 11.58,
         "setup": 0
       },
       "trend_60": [
@@ -269355,7 +269355,7 @@
       "setup_age_sessions": null,
       "fresh_setup": false,
       "volume_ratio50": 0.36,
-      "volume_deviation_pct": -64.35,
+      "volume_deviation_pct": -64.36,
       "volume_direction": "DISTRIBUTION",
       "up_sessions_10": 1,
       "volume_ratio10_50": 1.11,
@@ -270986,559 +270986,6 @@
       }
     },
     {
-      "ticker": "AMD",
-      "sector_etf": "SMH",
-      "date": "2026-12-15",
-      "close": 409.02,
-      "score": 11.4,
-      "legacy_score": 0,
-      "opportunity_score": 0,
-      "presentation_penalty": 12,
-      "state": "NEUTRAL",
-      "ema9": 424.53,
-      "ema21": 446.76,
-      "sma50": 502.73,
-      "ema200": 443.71,
-      "atr14": 29.54,
-      "atr14_pct": 7.22,
-      "daily_return_pct": 0.13,
-      "distance_sma50_pct": -18.64,
-      "distance_ema200_pct": -7.82,
-      "relative_strength20_pct": -12.71,
-      "rs_composite_raw": -0.168939,
-      "rs_change_5d_pct": -3.68,
-      "rs_score": 5.6,
-      "technical_stage": "STAGE 4",
-      "ema200_slope20_pct": -0.08,
-      "setup_event": null,
-      "setup_age_sessions": null,
-      "fresh_setup": false,
-      "volume_ratio50": 0.22,
-      "volume_deviation_pct": -77.53,
-      "volume_direction": "ACCUMULATION",
-      "up_sessions_10": 4,
-      "volume_ratio10_50": 0.73,
-      "sessions_volume_score": 2.92,
-      "wma8": 416.87,
-      "wma21": 433.26,
-      "sma30": 463.08,
-      "d1_d2_spread_pct": -4.98,
-      "unusual_volume": false,
-      "alerts": [
-        "SMA50 RISK",
-        "WEAKENING"
-      ],
-      "detectors": [],
-      "pillars": {
-        "trend": 0,
-        "relative_strength": 0,
-        "contraction": 11.4,
-        "setup": 0
-      },
-      "trend_60": [
-        {
-          "date": "2026-09-22",
-          "close": 623.77,
-          "ema9": 555.23,
-          "ema21": 522.38,
-          "sma50": 498.79,
-          "ema200": 391.0
-        },
-        {
-          "date": "2026-09-23",
-          "close": 614.61,
-          "ema9": 567.1,
-          "ema21": 530.77,
-          "sma50": 500.12,
-          "ema200": 393.23
-        },
-        {
-          "date": "2026-09-24",
-          "close": 629.26,
-          "ema9": 579.54,
-          "ema21": 539.72,
-          "sma50": 502.12,
-          "ema200": 395.57
-        },
-        {
-          "date": "2026-09-25",
-          "close": 630.63,
-          "ema9": 589.75,
-          "ema21": 547.98,
-          "sma50": 504.71,
-          "ema200": 397.91
-        },
-        {
-          "date": "2026-09-28",
-          "close": 607.87,
-          "ema9": 593.38,
-          "ema21": 553.43,
-          "sma50": 506.96,
-          "ema200": 400.0
-        },
-        {
-          "date": "2026-09-29",
-          "close": 607.57,
-          "ema9": 596.22,
-          "ema21": 558.35,
-          "sma50": 509.04,
-          "ema200": 402.07
-        },
-        {
-          "date": "2026-09-30",
-          "close": 611.76,
-          "ema9": 599.32,
-          "ema21": 563.21,
-          "sma50": 510.38,
-          "ema200": 404.15
-        },
-        {
-          "date": "2026-10-01",
-          "close": 615.73,
-          "ema9": 602.61,
-          "ema21": 567.98,
-          "sma50": 511.65,
-          "ema200": 406.26
-        },
-        {
-          "date": "2026-10-02",
-          "close": 633.91,
-          "ema9": 608.87,
-          "ema21": 573.97,
-          "sma50": 513.53,
-          "ema200": 408.52
-        },
-        {
-          "date": "2026-10-05",
-          "close": 631.75,
-          "ema9": 613.44,
-          "ema21": 579.23,
-          "sma50": 515.73,
-          "ema200": 410.75
-        },
-        {
-          "date": "2026-10-06",
-          "close": 649.42,
-          "ema9": 620.64,
-          "ema21": 585.61,
-          "sma50": 518.82,
-          "ema200": 413.12
-        },
-        {
-          "date": "2026-10-07",
-          "close": 645.86,
-          "ema9": 625.68,
-          "ema21": 591.09,
-          "sma50": 522.64,
-          "ema200": 415.44
-        },
-        {
-          "date": "2026-10-08",
-          "close": 620.68,
-          "ema9": 624.68,
-          "ema21": 593.78,
-          "sma50": 526.47,
-          "ema200": 417.48
-        },
-        {
-          "date": "2026-10-09",
-          "close": 608.1,
-          "ema9": 621.37,
-          "ema21": 595.08,
-          "sma50": 528.92,
-          "ema200": 419.38
-        },
-        {
-          "date": "2026-10-12",
-          "close": 594.24,
-          "ema9": 615.94,
-          "ema21": 595.0,
-          "sma50": 531.28,
-          "ema200": 421.12
-        },
-        {
-          "date": "2026-10-13",
-          "close": 605.53,
-          "ema9": 613.86,
-          "ema21": 595.96,
-          "sma50": 533.7,
-          "ema200": 422.95
-        },
-        {
-          "date": "2026-10-14",
-          "close": 570.82,
-          "ema9": 605.25,
-          "ema21": 593.67,
-          "sma50": 534.75,
-          "ema200": 424.42
-        },
-        {
-          "date": "2026-10-15",
-          "close": 562.23,
-          "ema9": 596.65,
-          "ema21": 590.82,
-          "sma50": 536.35,
-          "ema200": 425.79
-        },
-        {
-          "date": "2026-10-16",
-          "close": 528.75,
-          "ema9": 583.07,
-          "ema21": 585.17,
-          "sma50": 537.14,
-          "ema200": 426.82
-        },
-        {
-          "date": "2026-10-19",
-          "close": 538.05,
-          "ema9": 574.06,
-          "ema21": 580.89,
-          "sma50": 538.23,
-          "ema200": 427.92
-        },
-        {
-          "date": "2026-10-20",
-          "close": 534.74,
-          "ema9": 566.2,
-          "ema21": 576.69,
-          "sma50": 539.54,
-          "ema200": 428.99
-        },
-        {
-          "date": "2026-10-21",
-          "close": 552.72,
-          "ema9": 563.5,
-          "ema21": 574.51,
-          "sma50": 541.1,
-          "ema200": 430.22
-        },
-        {
-          "date": "2026-10-22",
-          "close": 507.93,
-          "ema9": 552.39,
-          "ema21": 568.46,
-          "sma50": 541.6,
-          "ema200": 430.99
-        },
-        {
-          "date": "2026-10-23",
-          "close": 516.79,
-          "ema9": 545.27,
-          "ema21": 563.76,
-          "sma50": 542.28,
-          "ema200": 431.85
-        },
-        {
-          "date": "2026-10-26",
-          "close": 531.28,
-          "ema9": 542.47,
-          "ema21": 560.81,
-          "sma50": 542.62,
-          "ema200": 432.83
-        },
-        {
-          "date": "2026-10-27",
-          "close": 560.26,
-          "ema9": 546.03,
-          "ema21": 560.76,
-          "sma50": 543.7,
-          "ema200": 434.1
-        },
-        {
-          "date": "2026-10-28",
-          "close": 578.44,
-          "ema9": 552.51,
-          "ema21": 562.37,
-          "sma50": 545.58,
-          "ema200": 435.54
-        },
-        {
-          "date": "2026-10-29",
-          "close": 566.42,
-          "ema9": 555.29,
-          "ema21": 562.74,
-          "sma50": 547.58,
-          "ema200": 436.84
-        },
-        {
-          "date": "2026-10-30",
-          "close": 504.8,
-          "ema9": 545.19,
-          "ema21": 557.47,
-          "sma50": 548.29,
-          "ema200": 437.52
-        },
-        {
-          "date": "2026-11-02",
-          "close": 466.84,
-          "ema9": 529.52,
-          "ema21": 549.23,
-          "sma50": 548.16,
-          "ema200": 437.81
-        },
-        {
-          "date": "2026-11-03",
-          "close": 483.9,
-          "ema9": 520.4,
-          "ema21": 543.29,
-          "sma50": 548.7,
-          "ema200": 438.27
-        },
-        {
-          "date": "2026-11-04",
-          "close": 488.78,
-          "ema9": 514.08,
-          "ema21": 538.34,
-          "sma50": 548.9,
-          "ema200": 438.77
-        },
-        {
-          "date": "2026-11-05",
-          "close": 404.4,
-          "ema9": 492.14,
-          "ema21": 526.16,
-          "sma50": 547.37,
-          "ema200": 438.43
-        },
-        {
-          "date": "2026-11-06",
-          "close": 449.04,
-          "ema9": 483.52,
-          "ema21": 519.15,
-          "sma50": 546.81,
-          "ema200": 438.53
-        },
-        {
-          "date": "2026-11-09",
-          "close": 508.58,
-          "ema9": 488.53,
-          "ema21": 518.19,
-          "sma50": 547.67,
-          "ema200": 439.23
-        },
-        {
-          "date": "2026-11-10",
-          "close": 515.21,
-          "ema9": 493.87,
-          "ema21": 517.92,
-          "sma50": 548.56,
-          "ema200": 439.99
-        },
-        {
-          "date": "2026-11-11",
-          "close": 552.9,
-          "ema9": 505.67,
-          "ema21": 521.1,
-          "sma50": 550.43,
-          "ema200": 441.11
-        },
-        {
-          "date": "2026-11-12",
-          "close": 585.3,
-          "ema9": 521.6,
-          "ema21": 526.93,
-          "sma50": 552.99,
-          "ema200": 442.55
-        },
-        {
-          "date": "2026-11-13",
-          "close": 534.06,
-          "ema9": 524.09,
-          "ema21": 527.58,
-          "sma50": 554.55,
-          "ema200": 443.46
-        },
-        {
-          "date": "2026-11-16",
-          "close": 504.28,
-          "ema9": 520.13,
-          "ema21": 525.46,
-          "sma50": 555.09,
-          "ema200": 444.06
-        },
-        {
-          "date": "2026-11-17",
-          "close": 503.41,
-          "ema9": 516.79,
-          "ema21": 523.46,
-          "sma50": 555.04,
-          "ema200": 444.65
-        },
-        {
-          "date": "2026-11-18",
-          "close": 530.14,
-          "ema9": 519.46,
-          "ema21": 524.07,
-          "sma50": 555.22,
-          "ema200": 445.5
-        },
-        {
-          "date": "2026-11-19",
-          "close": 489.19,
-          "ema9": 513.4,
-          "ema21": 520.9,
-          "sma50": 554.93,
-          "ema200": 445.94
-        },
-        {
-          "date": "2026-11-20",
-          "close": 424.39,
-          "ema9": 495.6,
-          "ema21": 512.12,
-          "sma50": 553.1,
-          "ema200": 445.72
-        },
-        {
-          "date": "2026-11-23",
-          "close": 453.46,
-          "ema9": 487.17,
-          "ema21": 506.79,
-          "sma50": 552.3,
-          "ema200": 445.8
-        },
-        {
-          "date": "2026-11-24",
-          "close": 413.27,
-          "ema9": 472.39,
-          "ema21": 498.29,
-          "sma50": 550.48,
-          "ema200": 445.48
-        },
-        {
-          "date": "2026-11-25",
-          "close": 406.03,
-          "ema9": 459.12,
-          "ema21": 489.9,
-          "sma50": 548.35,
-          "ema200": 445.08
-        },
-        {
-          "date": "2026-11-27",
-          "close": 424.54,
-          "ema9": 452.2,
-          "ema21": 483.96,
-          "sma50": 545.94,
-          "ema200": 444.88
-        },
-        {
-          "date": "2026-11-30",
-          "close": 427.78,
-          "ema9": 447.32,
-          "ema21": 478.85,
-          "sma50": 543.3,
-          "ema200": 444.71
-        },
-        {
-          "date": "2026-12-01",
-          "close": 463.7,
-          "ema9": 450.6,
-          "ema21": 477.47,
-          "sma50": 540.26,
-          "ema200": 444.9
-        },
-        {
-          "date": "2026-12-02",
-          "close": 457.75,
-          "ema9": 452.03,
-          "ema21": 475.68,
-          "sma50": 536.94,
-          "ema200": 445.03
-        },
-        {
-          "date": "2026-12-03",
-          "close": 490.43,
-          "ema9": 459.71,
-          "ema21": 477.02,
-          "sma50": 534.46,
-          "ema200": 445.48
-        },
-        {
-          "date": "2026-12-04",
-          "close": 451.14,
-          "ema9": 457.99,
-          "ema21": 474.67,
-          "sma50": 530.9,
-          "ema200": 445.53
-        },
-        {
-          "date": "2026-12-07",
-          "close": 428.69,
-          "ema9": 452.13,
-          "ema21": 470.49,
-          "sma50": 526.86,
-          "ema200": 445.37
-        },
-        {
-          "date": "2026-12-08",
-          "close": 418.96,
-          "ema9": 445.5,
-          "ema21": 465.8,
-          "sma50": 523.08,
-          "ema200": 445.1
-        },
-        {
-          "date": "2026-12-09",
-          "close": 437.85,
-          "ema9": 443.97,
-          "ema21": 463.26,
-          "sma50": 519.68,
-          "ema200": 445.03
-        },
-        {
-          "date": "2026-12-10",
-          "close": 407.45,
-          "ema9": 436.66,
-          "ema21": 458.19,
-          "sma50": 515.6,
-          "ema200": 444.66
-        },
-        {
-          "date": "2026-12-11",
-          "close": 420.28,
-          "ema9": 433.39,
-          "ema21": 454.74,
-          "sma50": 511.69,
-          "ema200": 444.41
-        },
-        {
-          "date": "2026-12-14",
-          "close": 408.5,
-          "ema9": 428.41,
-          "ema21": 450.54,
-          "sma50": 507.18,
-          "ema200": 444.06
-        },
-        {
-          "date": "2026-12-15",
-          "close": 409.02,
-          "ema9": 424.53,
-          "ema21": 446.76,
-          "sma50": 502.73,
-          "ema200": 443.71
-        }
-      ],
-      "score_cross_65": false,
-      "selective_score_25_30_30_15": 45,
-      "selective_setup": false,
-      "selective_setup_reason": null,
-      "selective_setup_reason_unavailable": null,
-      "eligible_for_new_entry": false,
-      "selective_setup_candidate": false,
-      "fundamentals": {
-        "ticker": "AMD",
-        "status": "DATA UNAVAILABLE",
-        "source": "Finviz CSV export",
-        "reason": "Aún no se importó el CSV Finviz"
-      },
-      "valuation": {},
-      "fundamental_peers": {
-        "peer_group": null,
-        "peer_count": 0,
-        "averages": {},
-        "counts": {}
-      }
-    },
-    {
       "ticker": "INTU",
       "sector_etf": "XLK",
       "date": "2026-12-15",
@@ -272092,6 +271539,559 @@
       }
     },
     {
+      "ticker": "AMD",
+      "sector_etf": "SMH",
+      "date": "2026-12-15",
+      "close": 409.02,
+      "score": 11.39,
+      "legacy_score": 0,
+      "opportunity_score": 0,
+      "presentation_penalty": 12,
+      "state": "NEUTRAL",
+      "ema9": 424.53,
+      "ema21": 446.76,
+      "sma50": 502.73,
+      "ema200": 443.71,
+      "atr14": 29.54,
+      "atr14_pct": 7.22,
+      "daily_return_pct": 0.13,
+      "distance_sma50_pct": -18.64,
+      "distance_ema200_pct": -7.82,
+      "relative_strength20_pct": -12.71,
+      "rs_composite_raw": -0.168939,
+      "rs_change_5d_pct": -3.68,
+      "rs_score": 5.6,
+      "technical_stage": "STAGE 4",
+      "ema200_slope20_pct": -0.08,
+      "setup_event": null,
+      "setup_age_sessions": null,
+      "fresh_setup": false,
+      "volume_ratio50": 0.22,
+      "volume_deviation_pct": -77.53,
+      "volume_direction": "ACCUMULATION",
+      "up_sessions_10": 4,
+      "volume_ratio10_50": 0.73,
+      "sessions_volume_score": 2.92,
+      "wma8": 416.87,
+      "wma21": 433.26,
+      "sma30": 463.08,
+      "d1_d2_spread_pct": -4.98,
+      "unusual_volume": false,
+      "alerts": [
+        "SMA50 RISK",
+        "WEAKENING"
+      ],
+      "detectors": [],
+      "pillars": {
+        "trend": 0,
+        "relative_strength": 0,
+        "contraction": 11.39,
+        "setup": 0
+      },
+      "trend_60": [
+        {
+          "date": "2026-09-22",
+          "close": 623.77,
+          "ema9": 555.23,
+          "ema21": 522.38,
+          "sma50": 498.79,
+          "ema200": 391.0
+        },
+        {
+          "date": "2026-09-23",
+          "close": 614.61,
+          "ema9": 567.1,
+          "ema21": 530.77,
+          "sma50": 500.12,
+          "ema200": 393.23
+        },
+        {
+          "date": "2026-09-24",
+          "close": 629.26,
+          "ema9": 579.54,
+          "ema21": 539.72,
+          "sma50": 502.12,
+          "ema200": 395.57
+        },
+        {
+          "date": "2026-09-25",
+          "close": 630.63,
+          "ema9": 589.75,
+          "ema21": 547.98,
+          "sma50": 504.71,
+          "ema200": 397.91
+        },
+        {
+          "date": "2026-09-28",
+          "close": 607.87,
+          "ema9": 593.38,
+          "ema21": 553.43,
+          "sma50": 506.96,
+          "ema200": 400.0
+        },
+        {
+          "date": "2026-09-29",
+          "close": 607.57,
+          "ema9": 596.22,
+          "ema21": 558.35,
+          "sma50": 509.04,
+          "ema200": 402.07
+        },
+        {
+          "date": "2026-09-30",
+          "close": 611.76,
+          "ema9": 599.32,
+          "ema21": 563.21,
+          "sma50": 510.38,
+          "ema200": 404.15
+        },
+        {
+          "date": "2026-10-01",
+          "close": 615.73,
+          "ema9": 602.61,
+          "ema21": 567.98,
+          "sma50": 511.65,
+          "ema200": 406.26
+        },
+        {
+          "date": "2026-10-02",
+          "close": 633.91,
+          "ema9": 608.87,
+          "ema21": 573.97,
+          "sma50": 513.53,
+          "ema200": 408.52
+        },
+        {
+          "date": "2026-10-05",
+          "close": 631.75,
+          "ema9": 613.44,
+          "ema21": 579.23,
+          "sma50": 515.73,
+          "ema200": 410.75
+        },
+        {
+          "date": "2026-10-06",
+          "close": 649.42,
+          "ema9": 620.64,
+          "ema21": 585.61,
+          "sma50": 518.82,
+          "ema200": 413.12
+        },
+        {
+          "date": "2026-10-07",
+          "close": 645.86,
+          "ema9": 625.68,
+          "ema21": 591.09,
+          "sma50": 522.64,
+          "ema200": 415.44
+        },
+        {
+          "date": "2026-10-08",
+          "close": 620.68,
+          "ema9": 624.68,
+          "ema21": 593.78,
+          "sma50": 526.47,
+          "ema200": 417.48
+        },
+        {
+          "date": "2026-10-09",
+          "close": 608.1,
+          "ema9": 621.37,
+          "ema21": 595.08,
+          "sma50": 528.92,
+          "ema200": 419.38
+        },
+        {
+          "date": "2026-10-12",
+          "close": 594.24,
+          "ema9": 615.94,
+          "ema21": 595.0,
+          "sma50": 531.28,
+          "ema200": 421.12
+        },
+        {
+          "date": "2026-10-13",
+          "close": 605.53,
+          "ema9": 613.86,
+          "ema21": 595.96,
+          "sma50": 533.7,
+          "ema200": 422.95
+        },
+        {
+          "date": "2026-10-14",
+          "close": 570.82,
+          "ema9": 605.25,
+          "ema21": 593.67,
+          "sma50": 534.75,
+          "ema200": 424.42
+        },
+        {
+          "date": "2026-10-15",
+          "close": 562.23,
+          "ema9": 596.65,
+          "ema21": 590.82,
+          "sma50": 536.35,
+          "ema200": 425.79
+        },
+        {
+          "date": "2026-10-16",
+          "close": 528.75,
+          "ema9": 583.07,
+          "ema21": 585.17,
+          "sma50": 537.14,
+          "ema200": 426.82
+        },
+        {
+          "date": "2026-10-19",
+          "close": 538.05,
+          "ema9": 574.06,
+          "ema21": 580.89,
+          "sma50": 538.23,
+          "ema200": 427.92
+        },
+        {
+          "date": "2026-10-20",
+          "close": 534.74,
+          "ema9": 566.2,
+          "ema21": 576.69,
+          "sma50": 539.54,
+          "ema200": 428.99
+        },
+        {
+          "date": "2026-10-21",
+          "close": 552.72,
+          "ema9": 563.5,
+          "ema21": 574.51,
+          "sma50": 541.1,
+          "ema200": 430.22
+        },
+        {
+          "date": "2026-10-22",
+          "close": 507.93,
+          "ema9": 552.39,
+          "ema21": 568.46,
+          "sma50": 541.6,
+          "ema200": 430.99
+        },
+        {
+          "date": "2026-10-23",
+          "close": 516.79,
+          "ema9": 545.27,
+          "ema21": 563.76,
+          "sma50": 542.28,
+          "ema200": 431.85
+        },
+        {
+          "date": "2026-10-26",
+          "close": 531.28,
+          "ema9": 542.47,
+          "ema21": 560.81,
+          "sma50": 542.62,
+          "ema200": 432.83
+        },
+        {
+          "date": "2026-10-27",
+          "close": 560.26,
+          "ema9": 546.03,
+          "ema21": 560.76,
+          "sma50": 543.7,
+          "ema200": 434.1
+        },
+        {
+          "date": "2026-10-28",
+          "close": 578.44,
+          "ema9": 552.51,
+          "ema21": 562.37,
+          "sma50": 545.58,
+          "ema200": 435.54
+        },
+        {
+          "date": "2026-10-29",
+          "close": 566.42,
+          "ema9": 555.29,
+          "ema21": 562.74,
+          "sma50": 547.58,
+          "ema200": 436.84
+        },
+        {
+          "date": "2026-10-30",
+          "close": 504.8,
+          "ema9": 545.19,
+          "ema21": 557.47,
+          "sma50": 548.29,
+          "ema200": 437.52
+        },
+        {
+          "date": "2026-11-02",
+          "close": 466.84,
+          "ema9": 529.52,
+          "ema21": 549.23,
+          "sma50": 548.16,
+          "ema200": 437.81
+        },
+        {
+          "date": "2026-11-03",
+          "close": 483.9,
+          "ema9": 520.4,
+          "ema21": 543.29,
+          "sma50": 548.7,
+          "ema200": 438.27
+        },
+        {
+          "date": "2026-11-04",
+          "close": 488.78,
+          "ema9": 514.08,
+          "ema21": 538.34,
+          "sma50": 548.9,
+          "ema200": 438.77
+        },
+        {
+          "date": "2026-11-05",
+          "close": 404.4,
+          "ema9": 492.14,
+          "ema21": 526.16,
+          "sma50": 547.37,
+          "ema200": 438.43
+        },
+        {
+          "date": "2026-11-06",
+          "close": 449.04,
+          "ema9": 483.52,
+          "ema21": 519.15,
+          "sma50": 546.81,
+          "ema200": 438.53
+        },
+        {
+          "date": "2026-11-09",
+          "close": 508.58,
+          "ema9": 488.53,
+          "ema21": 518.19,
+          "sma50": 547.67,
+          "ema200": 439.23
+        },
+        {
+          "date": "2026-11-10",
+          "close": 515.21,
+          "ema9": 493.87,
+          "ema21": 517.92,
+          "sma50": 548.56,
+          "ema200": 439.99
+        },
+        {
+          "date": "2026-11-11",
+          "close": 552.9,
+          "ema9": 505.67,
+          "ema21": 521.1,
+          "sma50": 550.43,
+          "ema200": 441.11
+        },
+        {
+          "date": "2026-11-12",
+          "close": 585.3,
+          "ema9": 521.6,
+          "ema21": 526.93,
+          "sma50": 552.99,
+          "ema200": 442.55
+        },
+        {
+          "date": "2026-11-13",
+          "close": 534.06,
+          "ema9": 524.09,
+          "ema21": 527.58,
+          "sma50": 554.55,
+          "ema200": 443.46
+        },
+        {
+          "date": "2026-11-16",
+          "close": 504.28,
+          "ema9": 520.13,
+          "ema21": 525.46,
+          "sma50": 555.09,
+          "ema200": 444.06
+        },
+        {
+          "date": "2026-11-17",
+          "close": 503.41,
+          "ema9": 516.79,
+          "ema21": 523.46,
+          "sma50": 555.04,
+          "ema200": 444.65
+        },
+        {
+          "date": "2026-11-18",
+          "close": 530.14,
+          "ema9": 519.46,
+          "ema21": 524.07,
+          "sma50": 555.22,
+          "ema200": 445.5
+        },
+        {
+          "date": "2026-11-19",
+          "close": 489.19,
+          "ema9": 513.4,
+          "ema21": 520.9,
+          "sma50": 554.93,
+          "ema200": 445.94
+        },
+        {
+          "date": "2026-11-20",
+          "close": 424.39,
+          "ema9": 495.6,
+          "ema21": 512.12,
+          "sma50": 553.1,
+          "ema200": 445.72
+        },
+        {
+          "date": "2026-11-23",
+          "close": 453.46,
+          "ema9": 487.17,
+          "ema21": 506.79,
+          "sma50": 552.3,
+          "ema200": 445.8
+        },
+        {
+          "date": "2026-11-24",
+          "close": 413.27,
+          "ema9": 472.39,
+          "ema21": 498.29,
+          "sma50": 550.48,
+          "ema200": 445.48
+        },
+        {
+          "date": "2026-11-25",
+          "close": 406.03,
+          "ema9": 459.12,
+          "ema21": 489.9,
+          "sma50": 548.35,
+          "ema200": 445.08
+        },
+        {
+          "date": "2026-11-27",
+          "close": 424.54,
+          "ema9": 452.2,
+          "ema21": 483.96,
+          "sma50": 545.94,
+          "ema200": 444.88
+        },
+        {
+          "date": "2026-11-30",
+          "close": 427.78,
+          "ema9": 447.32,
+          "ema21": 478.85,
+          "sma50": 543.3,
+          "ema200": 444.71
+        },
+        {
+          "date": "2026-12-01",
+          "close": 463.7,
+          "ema9": 450.6,
+          "ema21": 477.47,
+          "sma50": 540.26,
+          "ema200": 444.9
+        },
+        {
+          "date": "2026-12-02",
+          "close": 457.75,
+          "ema9": 452.03,
+          "ema21": 475.68,
+          "sma50": 536.94,
+          "ema200": 445.03
+        },
+        {
+          "date": "2026-12-03",
+          "close": 490.43,
+          "ema9": 459.71,
+          "ema21": 477.02,
+          "sma50": 534.46,
+          "ema200": 445.48
+        },
+        {
+          "date": "2026-12-04",
+          "close": 451.14,
+          "ema9": 457.99,
+          "ema21": 474.67,
+          "sma50": 530.9,
+          "ema200": 445.53
+        },
+        {
+          "date": "2026-12-07",
+          "close": 428.69,
+          "ema9": 452.13,
+          "ema21": 470.49,
+          "sma50": 526.86,
+          "ema200": 445.37
+        },
+        {
+          "date": "2026-12-08",
+          "close": 418.96,
+          "ema9": 445.5,
+          "ema21": 465.8,
+          "sma50": 523.08,
+          "ema200": 445.1
+        },
+        {
+          "date": "2026-12-09",
+          "close": 437.85,
+          "ema9": 443.97,
+          "ema21": 463.26,
+          "sma50": 519.68,
+          "ema200": 445.03
+        },
+        {
+          "date": "2026-12-10",
+          "close": 407.45,
+          "ema9": 436.66,
+          "ema21": 458.19,
+          "sma50": 515.6,
+          "ema200": 444.66
+        },
+        {
+          "date": "2026-12-11",
+          "close": 420.28,
+          "ema9": 433.39,
+          "ema21": 454.74,
+          "sma50": 511.69,
+          "ema200": 444.41
+        },
+        {
+          "date": "2026-12-14",
+          "close": 408.5,
+          "ema9": 428.41,
+          "ema21": 450.54,
+          "sma50": 507.18,
+          "ema200": 444.06
+        },
+        {
+          "date": "2026-12-15",
+          "close": 409.02,
+          "ema9": 424.53,
+          "ema21": 446.76,
+          "sma50": 502.73,
+          "ema200": 443.71
+        }
+      ],
+      "score_cross_65": false,
+      "selective_score_25_30_30_15": 45,
+      "selective_setup": false,
+      "selective_setup_reason": null,
+      "selective_setup_reason_unavailable": null,
+      "eligible_for_new_entry": false,
+      "selective_setup_candidate": false,
+      "fundamentals": {
+        "ticker": "AMD",
+        "status": "DATA UNAVAILABLE",
+        "source": "Finviz CSV export",
+        "reason": "Aún no se importó el CSV Finviz"
+      },
+      "valuation": {},
+      "fundamental_peers": {
+        "peer_group": null,
+        "peer_count": 0,
+        "averages": {},
+        "counts": {}
+      }
+    },
+    {
       "ticker": "NEM",
       "sector_etf": "XLB",
       "date": "2026-12-15",
@@ -272144,7 +272144,7 @@
       "pillars": {
         "trend": 0,
         "relative_strength": 0.36,
-        "contraction": 10.39,
+        "contraction": 10.38,
         "setup": 0.41
       },
       "trend_60": [
@@ -279880,7 +279880,7 @@
       "setup_age_sessions": null,
       "fresh_setup": false,
       "volume_ratio50": 0.24,
-      "volume_deviation_pct": -75.55,
+      "volume_deviation_pct": -75.56,
       "volume_direction": "ACCUMULATION",
       "up_sessions_10": 4,
       "volume_ratio10_50": 0.92,
@@ -282064,559 +282064,6 @@
       }
     },
     {
-      "ticker": "CRDO",
-      "sector_etf": "SMH",
-      "date": "2026-12-15",
-      "close": 85.93,
-      "score": 9.7,
-      "legacy_score": 0,
-      "opportunity_score": 0,
-      "presentation_penalty": 12,
-      "state": "NEUTRAL",
-      "ema9": 93.14,
-      "ema21": 106.22,
-      "sma50": 140.09,
-      "ema200": 165.15,
-      "atr14": 9.04,
-      "atr14_pct": 10.52,
-      "daily_return_pct": 2.66,
-      "distance_sma50_pct": -38.66,
-      "distance_ema200_pct": -47.97,
-      "relative_strength20_pct": -22.63,
-      "rs_composite_raw": -0.369722,
-      "rs_change_5d_pct": -0.37,
-      "rs_score": 0.7,
-      "technical_stage": "STAGE 4",
-      "ema200_slope20_pct": -7.5,
-      "setup_event": null,
-      "setup_age_sessions": null,
-      "fresh_setup": false,
-      "volume_ratio50": 0.2,
-      "volume_deviation_pct": -80.03,
-      "volume_direction": "ACCUMULATION",
-      "up_sessions_10": 4,
-      "volume_ratio10_50": 0.98,
-      "sessions_volume_score": 3.92,
-      "wma8": 88.31,
-      "wma21": 99.73,
-      "sma30": 114.11,
-      "d1_d2_spread_pct": -12.31,
-      "unusual_volume": false,
-      "alerts": [
-        "SMA50 RISK",
-        "WEAKENING"
-      ],
-      "detectors": [],
-      "pillars": {
-        "trend": 0,
-        "relative_strength": 0,
-        "contraction": 9.7,
-        "setup": 0
-      },
-      "trend_60": [
-        {
-          "date": "2026-09-22",
-          "close": 192.56,
-          "ema9": 176.52,
-          "ema21": 186.42,
-          "sma50": 211.36,
-          "ema200": 183.04
-        },
-        {
-          "date": "2026-09-23",
-          "close": 193.87,
-          "ema9": 179.99,
-          "ema21": 187.1,
-          "sma50": 210.51,
-          "ema200": 183.15
-        },
-        {
-          "date": "2026-09-24",
-          "close": 195.97,
-          "ema9": 183.19,
-          "ema21": 187.91,
-          "sma50": 209.9,
-          "ema200": 183.27
-        },
-        {
-          "date": "2026-09-25",
-          "close": 210.97,
-          "ema9": 188.74,
-          "ema21": 190.0,
-          "sma50": 209.96,
-          "ema200": 183.55
-        },
-        {
-          "date": "2026-09-28",
-          "close": 192.67,
-          "ema9": 189.53,
-          "ema21": 190.25,
-          "sma50": 209.76,
-          "ema200": 183.64
-        },
-        {
-          "date": "2026-09-29",
-          "close": 192.35,
-          "ema9": 190.09,
-          "ema21": 190.44,
-          "sma50": 209.36,
-          "ema200": 183.73
-        },
-        {
-          "date": "2026-09-30",
-          "close": 194.79,
-          "ema9": 191.03,
-          "ema21": 190.83,
-          "sma50": 208.78,
-          "ema200": 183.84
-        },
-        {
-          "date": "2026-10-01",
-          "close": 210.17,
-          "ema9": 194.86,
-          "ema21": 192.59,
-          "sma50": 208.42,
-          "ema200": 184.1
-        },
-        {
-          "date": "2026-10-02",
-          "close": 218.64,
-          "ema9": 199.62,
-          "ema21": 194.96,
-          "sma50": 208.06,
-          "ema200": 184.44
-        },
-        {
-          "date": "2026-10-05",
-          "close": 212.48,
-          "ema9": 202.19,
-          "ema21": 196.55,
-          "sma50": 208.05,
-          "ema200": 184.72
-        },
-        {
-          "date": "2026-10-06",
-          "close": 220.83,
-          "ema9": 205.92,
-          "ema21": 198.76,
-          "sma50": 208.3,
-          "ema200": 185.08
-        },
-        {
-          "date": "2026-10-07",
-          "close": 220.01,
-          "ema9": 208.74,
-          "ema21": 200.69,
-          "sma50": 208.86,
-          "ema200": 185.43
-        },
-        {
-          "date": "2026-10-08",
-          "close": 211.86,
-          "ema9": 209.36,
-          "ema21": 201.71,
-          "sma50": 209.55,
-          "ema200": 185.69
-        },
-        {
-          "date": "2026-10-09",
-          "close": 216.55,
-          "ema9": 210.8,
-          "ema21": 203.06,
-          "sma50": 209.86,
-          "ema200": 186.0
-        },
-        {
-          "date": "2026-10-12",
-          "close": 200.84,
-          "ema9": 208.81,
-          "ema21": 202.85,
-          "sma50": 209.73,
-          "ema200": 186.15
-        },
-        {
-          "date": "2026-10-13",
-          "close": 198.31,
-          "ema9": 206.71,
-          "ema21": 202.44,
-          "sma50": 209.33,
-          "ema200": 186.27
-        },
-        {
-          "date": "2026-10-14",
-          "close": 179.23,
-          "ema9": 201.21,
-          "ema21": 200.33,
-          "sma50": 208.16,
-          "ema200": 186.2
-        },
-        {
-          "date": "2026-10-15",
-          "close": 178.5,
-          "ema9": 196.67,
-          "ema21": 198.35,
-          "sma50": 207.24,
-          "ema200": 186.12
-        },
-        {
-          "date": "2026-10-16",
-          "close": 169.7,
-          "ema9": 191.27,
-          "ema21": 195.74,
-          "sma50": 206.02,
-          "ema200": 185.96
-        },
-        {
-          "date": "2026-10-19",
-          "close": 172.81,
-          "ema9": 187.58,
-          "ema21": 193.66,
-          "sma50": 204.48,
-          "ema200": 185.83
-        },
-        {
-          "date": "2026-10-20",
-          "close": 171.51,
-          "ema9": 184.37,
-          "ema21": 191.64,
-          "sma50": 203.11,
-          "ema200": 185.68
-        },
-        {
-          "date": "2026-10-21",
-          "close": 182.28,
-          "ema9": 183.95,
-          "ema21": 190.79,
-          "sma50": 201.8,
-          "ema200": 185.65
-        },
-        {
-          "date": "2026-10-22",
-          "close": 162.77,
-          "ema9": 179.71,
-          "ema21": 188.25,
-          "sma50": 199.7,
-          "ema200": 185.42
-        },
-        {
-          "date": "2026-10-23",
-          "close": 147.29,
-          "ema9": 173.23,
-          "ema21": 184.52,
-          "sma50": 197.32,
-          "ema200": 185.04
-        },
-        {
-          "date": "2026-10-26",
-          "close": 151.15,
-          "ema9": 168.81,
-          "ema21": 181.49,
-          "sma50": 195.15,
-          "ema200": 184.71
-        },
-        {
-          "date": "2026-10-27",
-          "close": 167.43,
-          "ema9": 168.54,
-          "ema21": 180.21,
-          "sma50": 192.84,
-          "ema200": 184.53
-        },
-        {
-          "date": "2026-10-28",
-          "close": 173.69,
-          "ema9": 169.57,
-          "ema21": 179.62,
-          "sma50": 191.39,
-          "ema200": 184.43
-        },
-        {
-          "date": "2026-10-29",
-          "close": 165.29,
-          "ema9": 168.71,
-          "ema21": 178.31,
-          "sma50": 190.0,
-          "ema200": 184.24
-        },
-        {
-          "date": "2026-10-30",
-          "close": 150.99,
-          "ema9": 165.17,
-          "ema21": 175.83,
-          "sma50": 188.4,
-          "ema200": 183.9
-        },
-        {
-          "date": "2026-11-02",
-          "close": 140.02,
-          "ema9": 160.14,
-          "ema21": 172.58,
-          "sma50": 186.58,
-          "ema200": 183.47
-        },
-        {
-          "date": "2026-11-03",
-          "close": 150.91,
-          "ema9": 158.29,
-          "ema21": 170.61,
-          "sma50": 185.15,
-          "ema200": 183.14
-        },
-        {
-          "date": "2026-11-04",
-          "close": 136.5,
-          "ema9": 153.93,
-          "ema21": 167.51,
-          "sma50": 183.35,
-          "ema200": 182.68
-        },
-        {
-          "date": "2026-11-05",
-          "close": 112.33,
-          "ema9": 145.61,
-          "ema21": 162.49,
-          "sma50": 181.07,
-          "ema200": 181.98
-        },
-        {
-          "date": "2026-11-06",
-          "close": 120.51,
-          "ema9": 140.59,
-          "ema21": 158.67,
-          "sma50": 178.67,
-          "ema200": 181.37
-        },
-        {
-          "date": "2026-11-09",
-          "close": 132.89,
-          "ema9": 139.05,
-          "ema21": 156.33,
-          "sma50": 176.68,
-          "ema200": 180.89
-        },
-        {
-          "date": "2026-11-10",
-          "close": 129.8,
-          "ema9": 137.2,
-          "ema21": 153.92,
-          "sma50": 174.75,
-          "ema200": 180.38
-        },
-        {
-          "date": "2026-11-11",
-          "close": 141.41,
-          "ema9": 138.04,
-          "ema21": 152.78,
-          "sma50": 173.44,
-          "ema200": 179.99
-        },
-        {
-          "date": "2026-11-12",
-          "close": 139.81,
-          "ema9": 138.4,
-          "ema21": 151.6,
-          "sma50": 172.93,
-          "ema200": 179.59
-        },
-        {
-          "date": "2026-11-13",
-          "close": 131.51,
-          "ema9": 137.02,
-          "ema21": 149.77,
-          "sma50": 172.28,
-          "ema200": 179.11
-        },
-        {
-          "date": "2026-11-16",
-          "close": 120.71,
-          "ema9": 133.76,
-          "ema21": 147.13,
-          "sma50": 171.28,
-          "ema200": 178.53
-        },
-        {
-          "date": "2026-11-17",
-          "close": 123.95,
-          "ema9": 131.8,
-          "ema21": 145.02,
-          "sma50": 170.41,
-          "ema200": 177.99
-        },
-        {
-          "date": "2026-11-18",
-          "close": 122.94,
-          "ema9": 130.02,
-          "ema21": 143.02,
-          "sma50": 169.51,
-          "ema200": 177.44
-        },
-        {
-          "date": "2026-11-19",
-          "close": 117.76,
-          "ema9": 127.57,
-          "ema21": 140.72,
-          "sma50": 168.66,
-          "ema200": 176.85
-        },
-        {
-          "date": "2026-11-20",
-          "close": 99.86,
-          "ema9": 122.03,
-          "ema21": 137.01,
-          "sma50": 167.4,
-          "ema200": 176.08
-        },
-        {
-          "date": "2026-11-23",
-          "close": 122.46,
-          "ema9": 122.12,
-          "ema21": 135.68,
-          "sma50": 166.84,
-          "ema200": 175.55
-        },
-        {
-          "date": "2026-11-24",
-          "close": 106.46,
-          "ema9": 118.98,
-          "ema21": 133.03,
-          "sma50": 165.96,
-          "ema200": 174.86
-        },
-        {
-          "date": "2026-11-25",
-          "close": 106.79,
-          "ema9": 116.55,
-          "ema21": 130.64,
-          "sma50": 164.87,
-          "ema200": 174.18
-        },
-        {
-          "date": "2026-11-27",
-          "close": 115.57,
-          "ema9": 116.35,
-          "ema21": 129.27,
-          "sma50": 163.82,
-          "ema200": 173.6
-        },
-        {
-          "date": "2026-11-30",
-          "close": 120.43,
-          "ema9": 117.17,
-          "ema21": 128.47,
-          "sma50": 162.71,
-          "ema200": 173.07
-        },
-        {
-          "date": "2026-12-01",
-          "close": 117.02,
-          "ema9": 117.14,
-          "ema21": 127.43,
-          "sma50": 161.3,
-          "ema200": 172.51
-        },
-        {
-          "date": "2026-12-02",
-          "close": 113.02,
-          "ema9": 116.31,
-          "ema21": 126.12,
-          "sma50": 159.71,
-          "ema200": 171.92
-        },
-        {
-          "date": "2026-12-03",
-          "close": 113.55,
-          "ema9": 115.76,
-          "ema21": 124.98,
-          "sma50": 158.11,
-          "ema200": 171.34
-        },
-        {
-          "date": "2026-12-04",
-          "close": 102.25,
-          "ema9": 113.06,
-          "ema21": 122.91,
-          "sma50": 156.23,
-          "ema200": 170.65
-        },
-        {
-          "date": "2026-12-07",
-          "close": 94.99,
-          "ema9": 109.45,
-          "ema21": 120.37,
-          "sma50": 153.91,
-          "ema200": 169.9
-        },
-        {
-          "date": "2026-12-08",
-          "close": 90.85,
-          "ema9": 105.73,
-          "ema21": 117.69,
-          "sma50": 151.88,
-          "ema200": 169.11
-        },
-        {
-          "date": "2026-12-09",
-          "close": 94.24,
-          "ema9": 103.43,
-          "ema21": 115.56,
-          "sma50": 149.91,
-          "ema200": 168.37
-        },
-        {
-          "date": "2026-12-10",
-          "close": 86.78,
-          "ema9": 100.1,
-          "ema21": 112.94,
-          "sma50": 147.75,
-          "ema200": 167.56
-        },
-        {
-          "date": "2026-12-11",
-          "close": 88.39,
-          "ema9": 97.76,
-          "ema21": 110.71,
-          "sma50": 145.32,
-          "ema200": 166.77
-        },
-        {
-          "date": "2026-12-14",
-          "close": 83.7,
-          "ema9": 94.95,
-          "ema21": 108.25,
-          "sma50": 142.62,
-          "ema200": 165.94
-        },
-        {
-          "date": "2026-12-15",
-          "close": 85.93,
-          "ema9": 93.14,
-          "ema21": 106.22,
-          "sma50": 140.09,
-          "ema200": 165.15
-        }
-      ],
-      "score_cross_65": false,
-      "selective_score_25_30_30_15": 30,
-      "selective_setup": false,
-      "selective_setup_reason": null,
-      "selective_setup_reason_unavailable": null,
-      "eligible_for_new_entry": false,
-      "selective_setup_candidate": false,
-      "fundamentals": {
-        "ticker": "CRDO",
-        "status": "DATA UNAVAILABLE",
-        "source": "Finviz CSV export",
-        "reason": "Aún no se importó el CSV Finviz"
-      },
-      "valuation": {},
-      "fundamental_peers": {
-        "peer_group": null,
-        "peer_count": 0,
-        "averages": {},
-        "counts": {}
-      }
-    },
-    {
       "ticker": "GL",
       "sector_etf": "XLF",
       "date": "2026-12-15",
@@ -283157,6 +282604,559 @@
       "selective_setup_candidate": false,
       "fundamentals": {
         "ticker": "GL",
+        "status": "DATA UNAVAILABLE",
+        "source": "Finviz CSV export",
+        "reason": "Aún no se importó el CSV Finviz"
+      },
+      "valuation": {},
+      "fundamental_peers": {
+        "peer_group": null,
+        "peer_count": 0,
+        "averages": {},
+        "counts": {}
+      }
+    },
+    {
+      "ticker": "CRDO",
+      "sector_etf": "SMH",
+      "date": "2026-12-15",
+      "close": 85.93,
+      "score": 9.69,
+      "legacy_score": 0,
+      "opportunity_score": 0,
+      "presentation_penalty": 12,
+      "state": "NEUTRAL",
+      "ema9": 93.14,
+      "ema21": 106.22,
+      "sma50": 140.09,
+      "ema200": 165.15,
+      "atr14": 9.04,
+      "atr14_pct": 10.52,
+      "daily_return_pct": 2.66,
+      "distance_sma50_pct": -38.66,
+      "distance_ema200_pct": -47.97,
+      "relative_strength20_pct": -22.63,
+      "rs_composite_raw": -0.369722,
+      "rs_change_5d_pct": -0.37,
+      "rs_score": 0.7,
+      "technical_stage": "STAGE 4",
+      "ema200_slope20_pct": -7.5,
+      "setup_event": null,
+      "setup_age_sessions": null,
+      "fresh_setup": false,
+      "volume_ratio50": 0.2,
+      "volume_deviation_pct": -80.03,
+      "volume_direction": "ACCUMULATION",
+      "up_sessions_10": 4,
+      "volume_ratio10_50": 0.98,
+      "sessions_volume_score": 3.92,
+      "wma8": 88.31,
+      "wma21": 99.73,
+      "sma30": 114.11,
+      "d1_d2_spread_pct": -12.31,
+      "unusual_volume": false,
+      "alerts": [
+        "SMA50 RISK",
+        "WEAKENING"
+      ],
+      "detectors": [],
+      "pillars": {
+        "trend": 0,
+        "relative_strength": 0,
+        "contraction": 9.69,
+        "setup": 0
+      },
+      "trend_60": [
+        {
+          "date": "2026-09-22",
+          "close": 192.56,
+          "ema9": 176.52,
+          "ema21": 186.42,
+          "sma50": 211.36,
+          "ema200": 183.04
+        },
+        {
+          "date": "2026-09-23",
+          "close": 193.87,
+          "ema9": 179.99,
+          "ema21": 187.1,
+          "sma50": 210.51,
+          "ema200": 183.15
+        },
+        {
+          "date": "2026-09-24",
+          "close": 195.97,
+          "ema9": 183.19,
+          "ema21": 187.91,
+          "sma50": 209.9,
+          "ema200": 183.27
+        },
+        {
+          "date": "2026-09-25",
+          "close": 210.97,
+          "ema9": 188.74,
+          "ema21": 190.0,
+          "sma50": 209.96,
+          "ema200": 183.55
+        },
+        {
+          "date": "2026-09-28",
+          "close": 192.67,
+          "ema9": 189.53,
+          "ema21": 190.25,
+          "sma50": 209.76,
+          "ema200": 183.64
+        },
+        {
+          "date": "2026-09-29",
+          "close": 192.35,
+          "ema9": 190.09,
+          "ema21": 190.44,
+          "sma50": 209.36,
+          "ema200": 183.73
+        },
+        {
+          "date": "2026-09-30",
+          "close": 194.79,
+          "ema9": 191.03,
+          "ema21": 190.83,
+          "sma50": 208.78,
+          "ema200": 183.84
+        },
+        {
+          "date": "2026-10-01",
+          "close": 210.17,
+          "ema9": 194.86,
+          "ema21": 192.59,
+          "sma50": 208.42,
+          "ema200": 184.1
+        },
+        {
+          "date": "2026-10-02",
+          "close": 218.64,
+          "ema9": 199.62,
+          "ema21": 194.96,
+          "sma50": 208.06,
+          "ema200": 184.44
+        },
+        {
+          "date": "2026-10-05",
+          "close": 212.48,
+          "ema9": 202.19,
+          "ema21": 196.55,
+          "sma50": 208.05,
+          "ema200": 184.72
+        },
+        {
+          "date": "2026-10-06",
+          "close": 220.83,
+          "ema9": 205.92,
+          "ema21": 198.76,
+          "sma50": 208.3,
+          "ema200": 185.08
+        },
+        {
+          "date": "2026-10-07",
+          "close": 220.01,
+          "ema9": 208.74,
+          "ema21": 200.69,
+          "sma50": 208.86,
+          "ema200": 185.43
+        },
+        {
+          "date": "2026-10-08",
+          "close": 211.86,
+          "ema9": 209.36,
+          "ema21": 201.71,
+          "sma50": 209.55,
+          "ema200": 185.69
+        },
+        {
+          "date": "2026-10-09",
+          "close": 216.55,
+          "ema9": 210.8,
+          "ema21": 203.06,
+          "sma50": 209.86,
+          "ema200": 186.0
+        },
+        {
+          "date": "2026-10-12",
+          "close": 200.84,
+          "ema9": 208.81,
+          "ema21": 202.85,
+          "sma50": 209.73,
+          "ema200": 186.15
+        },
+        {
+          "date": "2026-10-13",
+          "close": 198.31,
+          "ema9": 206.71,
+          "ema21": 202.44,
+          "sma50": 209.33,
+          "ema200": 186.27
+        },
+        {
+          "date": "2026-10-14",
+          "close": 179.23,
+          "ema9": 201.21,
+          "ema21": 200.33,
+          "sma50": 208.16,
+          "ema200": 186.2
+        },
+        {
+          "date": "2026-10-15",
+          "close": 178.5,
+          "ema9": 196.67,
+          "ema21": 198.35,
+          "sma50": 207.24,
+          "ema200": 186.12
+        },
+        {
+          "date": "2026-10-16",
+          "close": 169.7,
+          "ema9": 191.27,
+          "ema21": 195.74,
+          "sma50": 206.02,
+          "ema200": 185.96
+        },
+        {
+          "date": "2026-10-19",
+          "close": 172.81,
+          "ema9": 187.58,
+          "ema21": 193.66,
+          "sma50": 204.48,
+          "ema200": 185.83
+        },
+        {
+          "date": "2026-10-20",
+          "close": 171.51,
+          "ema9": 184.37,
+          "ema21": 191.64,
+          "sma50": 203.11,
+          "ema200": 185.68
+        },
+        {
+          "date": "2026-10-21",
+          "close": 182.28,
+          "ema9": 183.95,
+          "ema21": 190.79,
+          "sma50": 201.8,
+          "ema200": 185.65
+        },
+        {
+          "date": "2026-10-22",
+          "close": 162.77,
+          "ema9": 179.71,
+          "ema21": 188.25,
+          "sma50": 199.7,
+          "ema200": 185.42
+        },
+        {
+          "date": "2026-10-23",
+          "close": 147.29,
+          "ema9": 173.23,
+          "ema21": 184.52,
+          "sma50": 197.32,
+          "ema200": 185.04
+        },
+        {
+          "date": "2026-10-26",
+          "close": 151.15,
+          "ema9": 168.81,
+          "ema21": 181.49,
+          "sma50": 195.15,
+          "ema200": 184.71
+        },
+        {
+          "date": "2026-10-27",
+          "close": 167.43,
+          "ema9": 168.54,
+          "ema21": 180.21,
+          "sma50": 192.84,
+          "ema200": 184.53
+        },
+        {
+          "date": "2026-10-28",
+          "close": 173.69,
+          "ema9": 169.57,
+          "ema21": 179.62,
+          "sma50": 191.39,
+          "ema200": 184.43
+        },
+        {
+          "date": "2026-10-29",
+          "close": 165.29,
+          "ema9": 168.71,
+          "ema21": 178.31,
+          "sma50": 190.0,
+          "ema200": 184.24
+        },
+        {
+          "date": "2026-10-30",
+          "close": 150.99,
+          "ema9": 165.17,
+          "ema21": 175.83,
+          "sma50": 188.4,
+          "ema200": 183.9
+        },
+        {
+          "date": "2026-11-02",
+          "close": 140.02,
+          "ema9": 160.14,
+          "ema21": 172.58,
+          "sma50": 186.58,
+          "ema200": 183.47
+        },
+        {
+          "date": "2026-11-03",
+          "close": 150.91,
+          "ema9": 158.29,
+          "ema21": 170.61,
+          "sma50": 185.15,
+          "ema200": 183.14
+        },
+        {
+          "date": "2026-11-04",
+          "close": 136.5,
+          "ema9": 153.93,
+          "ema21": 167.51,
+          "sma50": 183.35,
+          "ema200": 182.68
+        },
+        {
+          "date": "2026-11-05",
+          "close": 112.33,
+          "ema9": 145.61,
+          "ema21": 162.49,
+          "sma50": 181.07,
+          "ema200": 181.98
+        },
+        {
+          "date": "2026-11-06",
+          "close": 120.51,
+          "ema9": 140.59,
+          "ema21": 158.67,
+          "sma50": 178.67,
+          "ema200": 181.37
+        },
+        {
+          "date": "2026-11-09",
+          "close": 132.89,
+          "ema9": 139.05,
+          "ema21": 156.33,
+          "sma50": 176.68,
+          "ema200": 180.89
+        },
+        {
+          "date": "2026-11-10",
+          "close": 129.8,
+          "ema9": 137.2,
+          "ema21": 153.92,
+          "sma50": 174.75,
+          "ema200": 180.38
+        },
+        {
+          "date": "2026-11-11",
+          "close": 141.41,
+          "ema9": 138.04,
+          "ema21": 152.78,
+          "sma50": 173.44,
+          "ema200": 179.99
+        },
+        {
+          "date": "2026-11-12",
+          "close": 139.81,
+          "ema9": 138.4,
+          "ema21": 151.6,
+          "sma50": 172.93,
+          "ema200": 179.59
+        },
+        {
+          "date": "2026-11-13",
+          "close": 131.51,
+          "ema9": 137.02,
+          "ema21": 149.77,
+          "sma50": 172.28,
+          "ema200": 179.11
+        },
+        {
+          "date": "2026-11-16",
+          "close": 120.71,
+          "ema9": 133.76,
+          "ema21": 147.13,
+          "sma50": 171.28,
+          "ema200": 178.53
+        },
+        {
+          "date": "2026-11-17",
+          "close": 123.95,
+          "ema9": 131.8,
+          "ema21": 145.02,
+          "sma50": 170.41,
+          "ema200": 177.99
+        },
+        {
+          "date": "2026-11-18",
+          "close": 122.94,
+          "ema9": 130.02,
+          "ema21": 143.02,
+          "sma50": 169.51,
+          "ema200": 177.44
+        },
+        {
+          "date": "2026-11-19",
+          "close": 117.76,
+          "ema9": 127.57,
+          "ema21": 140.72,
+          "sma50": 168.66,
+          "ema200": 176.85
+        },
+        {
+          "date": "2026-11-20",
+          "close": 99.86,
+          "ema9": 122.03,
+          "ema21": 137.01,
+          "sma50": 167.4,
+          "ema200": 176.08
+        },
+        {
+          "date": "2026-11-23",
+          "close": 122.46,
+          "ema9": 122.12,
+          "ema21": 135.68,
+          "sma50": 166.84,
+          "ema200": 175.55
+        },
+        {
+          "date": "2026-11-24",
+          "close": 106.46,
+          "ema9": 118.98,
+          "ema21": 133.03,
+          "sma50": 165.96,
+          "ema200": 174.86
+        },
+        {
+          "date": "2026-11-25",
+          "close": 106.79,
+          "ema9": 116.55,
+          "ema21": 130.64,
+          "sma50": 164.87,
+          "ema200": 174.18
+        },
+        {
+          "date": "2026-11-27",
+          "close": 115.57,
+          "ema9": 116.35,
+          "ema21": 129.27,
+          "sma50": 163.82,
+          "ema200": 173.6
+        },
+        {
+          "date": "2026-11-30",
+          "close": 120.43,
+          "ema9": 117.17,
+          "ema21": 128.47,
+          "sma50": 162.71,
+          "ema200": 173.07
+        },
+        {
+          "date": "2026-12-01",
+          "close": 117.02,
+          "ema9": 117.14,
+          "ema21": 127.43,
+          "sma50": 161.3,
+          "ema200": 172.51
+        },
+        {
+          "date": "2026-12-02",
+          "close": 113.02,
+          "ema9": 116.31,
+          "ema21": 126.12,
+          "sma50": 159.71,
+          "ema200": 171.92
+        },
+        {
+          "date": "2026-12-03",
+          "close": 113.55,
+          "ema9": 115.76,
+          "ema21": 124.98,
+          "sma50": 158.11,
+          "ema200": 171.34
+        },
+        {
+          "date": "2026-12-04",
+          "close": 102.25,
+          "ema9": 113.06,
+          "ema21": 122.91,
+          "sma50": 156.23,
+          "ema200": 170.65
+        },
+        {
+          "date": "2026-12-07",
+          "close": 94.99,
+          "ema9": 109.45,
+          "ema21": 120.37,
+          "sma50": 153.91,
+          "ema200": 169.9
+        },
+        {
+          "date": "2026-12-08",
+          "close": 90.85,
+          "ema9": 105.73,
+          "ema21": 117.69,
+          "sma50": 151.88,
+          "ema200": 169.11
+        },
+        {
+          "date": "2026-12-09",
+          "close": 94.24,
+          "ema9": 103.43,
+          "ema21": 115.56,
+          "sma50": 149.91,
+          "ema200": 168.37
+        },
+        {
+          "date": "2026-12-10",
+          "close": 86.78,
+          "ema9": 100.1,
+          "ema21": 112.94,
+          "sma50": 147.75,
+          "ema200": 167.56
+        },
+        {
+          "date": "2026-12-11",
+          "close": 88.39,
+          "ema9": 97.76,
+          "ema21": 110.71,
+          "sma50": 145.32,
+          "ema200": 166.77
+        },
+        {
+          "date": "2026-12-14",
+          "close": 83.7,
+          "ema9": 94.95,
+          "ema21": 108.25,
+          "sma50": 142.62,
+          "ema200": 165.94
+        },
+        {
+          "date": "2026-12-15",
+          "close": 85.93,
+          "ema9": 93.14,
+          "ema21": 106.22,
+          "sma50": 140.09,
+          "ema200": 165.15
+        }
+      ],
+      "score_cross_65": false,
+      "selective_score_25_30_30_15": 30,
+      "selective_setup": false,
+      "selective_setup_reason": null,
+      "selective_setup_reason_unavailable": null,
+      "eligible_for_new_entry": false,
+      "selective_setup_candidate": false,
+      "fundamentals": {
+        "ticker": "CRDO",
         "status": "DATA UNAVAILABLE",
         "source": "Finviz CSV export",
         "reason": "Aún no se importó el CSV Finviz"
@@ -284286,7 +284286,7 @@
       "sector_etf": "XLF",
       "date": "2026-12-15",
       "close": 290.49,
-      "score": 9.61,
+      "score": 9.6,
       "legacy_score": 0,
       "opportunity_score": 0,
       "presentation_penalty": 12,
@@ -284328,7 +284328,7 @@
       "pillars": {
         "trend": 0,
         "relative_strength": 0,
-        "contraction": 9.61,
+        "contraction": 9.6,
         "setup": 0
       },
       "trend_60": [
@@ -285962,7 +285962,7 @@
       "relative_strength20_pct": -11.15,
       "rs_composite_raw": -0.015213,
       "rs_change_5d_pct": -2.5,
-      "rs_score": 33.0,
+      "rs_score": 33.2,
       "technical_stage": "STAGE 1",
       "ema200_slope20_pct": 0.02,
       "setup_event": null,
@@ -287627,7 +287627,7 @@
       "relative_strength20_pct": -6.37,
       "rs_composite_raw": -0.009029,
       "rs_change_5d_pct": -8.15,
-      "rs_score": 33.9,
+      "rs_score": 34.1,
       "technical_stage": "STAGE 1",
       "ema200_slope20_pct": 0.96,
       "setup_event": null,
@@ -290940,7 +290940,7 @@
       "sector_etf": "SMH",
       "date": "2026-12-15",
       "close": 84.5,
-      "score": 7.53,
+      "score": 7.52,
       "legacy_score": 0,
       "opportunity_score": 0,
       "presentation_penalty": 12,
@@ -290964,7 +290964,7 @@
       "setup_age_sessions": null,
       "fresh_setup": false,
       "volume_ratio50": 0.4,
-      "volume_deviation_pct": -60.02,
+      "volume_deviation_pct": -60.03,
       "volume_direction": "DISTRIBUTION",
       "up_sessions_10": 5,
       "volume_ratio10_50": 1.11,
@@ -291493,7 +291493,7 @@
       "sector_etf": "SMH",
       "date": "2026-12-15",
       "close": 121.37,
-      "score": 7.47,
+      "score": 7.46,
       "legacy_score": 0,
       "opportunity_score": 0,
       "presentation_penalty": 12,
@@ -291535,7 +291535,7 @@
       "pillars": {
         "trend": 0,
         "relative_strength": 0,
-        "contraction": 7.47,
+        "contraction": 7.46,
         "setup": 0
       },
       "trend_60": [
@@ -293741,7 +293741,7 @@
       "setup_age_sessions": null,
       "fresh_setup": false,
       "volume_ratio50": 0.34,
-      "volume_deviation_pct": -66.19,
+      "volume_deviation_pct": -66.2,
       "volume_direction": "DISTRIBUTION",
       "up_sessions_10": 3,
       "volume_ratio10_50": 1.23,
@@ -337236,7 +337236,7 @@
       "excess_return_pct": 3.49
     }
   ],
-  "top10_new_entries": 4,
+  "top10_new_entries": 0,
   "top10": [
     {
       "rank": 1,
@@ -338169,15 +338169,15 @@
   ],
   "watchlist": [],
   "refresh": {
-    "attempted_at": "2026-12-15T16:05:48.725897+00:00",
+    "attempted_at": "2026-12-16T09:54:34.975985+00:00",
     "downloaded_symbols": 565,
     "errors": [
       "AES: Insufficient valid daily bars for AES: 1 (minimum 252)",
-      "FDXF: Insufficient valid daily bars for FDXF: 141 (minimum 252)",
-      "HONA: Insufficient valid daily bars for HONA: 128 (minimum 252)",
+      "FDXF: Insufficient valid daily bars for FDXF: 140 (minimum 252)",
+      "HONA: Insufficient valid daily bars for HONA: 127 (minimum 252)",
       "KVUE: Insufficient valid daily bars for KVUE: 1 (minimum 252)",
       "TECH: Insufficient valid daily bars for TECH: 1 (minimum 252)",
-      "VYLR: Insufficient valid daily bars for VYLR: 53 (minimum 252)"
+      "VYLR: Insufficient valid daily bars for VYLR: 52 (minimum 252)"
     ]
   }
 }
