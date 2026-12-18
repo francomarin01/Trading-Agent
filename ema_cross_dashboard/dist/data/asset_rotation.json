@@ -1093630,7 +1093630,7 @@
       "rs_composite_raw": 0.22858,
       "acceleration_pct": -3.72,
       "state": "WEAKENING",
-      "rs_score": 97.2
+      "rs_score": 97.3
     },
     {
       "date": "2026-12-16",
@@ -1093660,7 +1093660,7 @@
       "rs_composite_raw": -0.007848,
       "acceleration_pct": -1.44,
       "state": "LAGGING",
-      "rs_score": 35.4
+      "rs_score": 35.3
     },
     {
       "date": "2026-12-16",
@@ -1093670,7 +1093670,7 @@
       "rs_composite_raw": 0.046257,
       "acceleration_pct": -5.01,
       "state": "WEAKENING",
-      "rs_score": 60.0
+      "rs_score": 60.1
     },
     {
       "date": "2026-12-16",
@@ -1093690,7 +1093690,7 @@
       "rs_composite_raw": 0.005596,
       "acceleration_pct": -4.59,
       "state": "WEAKENING",
-      "rs_score": 39.4
+      "rs_score": 39.6
     },
     {
       "date": "2026-12-16",
@@ -1093710,7 +1093710,7 @@
       "rs_composite_raw": -0.064705,
       "acceleration_pct": 5.36,
       "state": "RECOVERING",
-      "rs_score": 20.2
+      "rs_score": 20.1
     },
     {
       "date": "2026-12-16",
@@ -1093760,7 +1093760,7 @@
       "rs_composite_raw": 0.008911,
       "acceleration_pct": 4.87,
       "state": "IMPROVING",
-      "rs_score": 40.9
+      "rs_score": 41.0
     },
     {
       "date": "2026-12-16",
@@ -1093790,7 +1093790,7 @@
       "rs_composite_raw": 0.290365,
       "acceleration_pct": 13.48,
       "state": "LEADING",
-      "rs_score": 98.3
+      "rs_score": 98.4
     },
     {
       "date": "2026-12-16",
@@ -1093820,7 +1093820,7 @@
       "rs_composite_raw": -0.053877,
       "acceleration_pct": 14.35,
       "state": "RECOVERING",
-      "rs_score": 23.7
+      "rs_score": 23.6
     },
     {
       "date": "2026-12-16",
@@ -1093840,7 +1093840,7 @@
       "rs_composite_raw": 0.079458,
       "acceleration_pct": -2.37,
       "state": "WEAKENING",
-      "rs_score": 70.8
+      "rs_score": 70.9
     },
     {
       "date": "2026-12-16",
@@ -1093850,7 +1093850,7 @@
       "rs_composite_raw": 0.160422,
       "acceleration_pct": -0.32,
       "state": "WEAKENING",
-      "rs_score": 89.5
+      "rs_score": 89.6
     },
     {
       "date": "2026-12-16",
@@ -1093860,7 +1093860,7 @@
       "rs_composite_raw": 0.090491,
       "acceleration_pct": 3.94,
       "state": "IMPROVING",
-      "rs_score": 75.0
+      "rs_score": 75.1
     },
     {
       "date": "2026-12-16",
@@ -1093900,7 +1093900,7 @@
       "rs_composite_raw": -0.037021,
       "acceleration_pct": 3.74,
       "state": "RECOVERING",
-      "rs_score": 27.2
+      "rs_score": 27.1
     },
     {
       "date": "2026-12-16",
@@ -1093930,7 +1093930,7 @@
       "rs_composite_raw": -0.038335,
       "acceleration_pct": -2.1,
       "state": "LAGGING",
-      "rs_score": 26.8
+      "rs_score": 26.7
     },
     {
       "date": "2026-12-16",
@@ -1093950,7 +1093950,7 @@
       "rs_composite_raw": 0.086218,
       "acceleration_pct": 2.48,
       "state": "IMPROVING",
-      "rs_score": 72.8
+      "rs_score": 72.9
     },
     {
       "date": "2026-12-16",
@@ -1093960,7 +1093960,7 @@
       "rs_composite_raw": -0.070054,
       "acceleration_pct": 15.31,
       "state": "RECOVERING",
-      "rs_score": 19.3
+      "rs_score": 19.2
     },
     {
       "date": "2026-12-16",
@@ -1094030,7 +1094030,7 @@
       "rs_composite_raw": -0.062405,
       "acceleration_pct": 5.62,
       "state": "RECOVERING",
-      "rs_score": 21.3
+      "rs_score": 21.2
     },
     {
       "date": "2026-12-16",
@@ -1094060,7 +1094060,7 @@
       "rs_composite_raw": 0.04013,
       "acceleration_pct": 1.65,
       "state": "IMPROVING",
-      "rs_score": 56.3
+      "rs_score": 56.4
     },
     {
       "date": "2026-12-16",
@@ -1094120,7 +1094120,7 @@
       "rs_composite_raw": 0.020705,
       "acceleration_pct": 12.64,
       "state": "LEADING",
-      "rs_score": 46.2
+      "rs_score": 46.3
     },
     {
       "date": "2026-12-16",
@@ -1094130,7 +1094130,7 @@
       "rs_composite_raw": 0.015854,
       "acceleration_pct": -4.13,
       "state": "WEAKENING",
-      "rs_score": 42.6
+      "rs_score": 42.7
     },
     {
       "date": "2026-12-16",
@@ -1094140,7 +1094140,7 @@
       "rs_composite_raw": 0.065974,
       "acceleration_pct": -3.07,
       "state": "WEAKENING",
-      "rs_score": 66.2
+      "rs_score": 66.3
     },
     {
       "date": "2026-12-16",
@@ -1094160,7 +1094160,7 @@
       "rs_composite_raw": 0.095945,
       "acceleration_pct": -3.75,
       "state": "WEAKENING",
-      "rs_score": 76.5
+      "rs_score": 76.6
     },
     {
       "date": "2026-12-16",
@@ -1094180,7 +1094180,7 @@
       "rs_composite_raw": -0.062315,
       "acceleration_pct": -2.24,
       "state": "LAGGING",
-      "rs_score": 21.5
+      "rs_score": 21.4
     },
     {
       "date": "2026-12-16",
@@ -1094240,7 +1094240,7 @@
       "rs_composite_raw": -0.05704,
       "acceleration_pct": -11.35,
       "state": "LAGGING",
-      "rs_score": 22.8
+      "rs_score": 22.7
     },
     {
       "date": "2026-12-16",
@@ -1094260,7 +1094260,7 @@
       "rs_composite_raw": 0.139738,
       "acceleration_pct": -0.99,
       "state": "WEAKENING",
-      "rs_score": 85.1
+      "rs_score": 85.2
     },
     {
       "date": "2026-12-16",
@@ -1094300,7 +1094300,7 @@
       "rs_composite_raw": 0.033552,
       "acceleration_pct": -1.26,
       "state": "WEAKENING",
-      "rs_score": 52.8
+      "rs_score": 52.9
     },
     {
       "date": "2026-12-16",
@@ -1094340,7 +1094340,7 @@
       "rs_composite_raw": 0.021298,
       "acceleration_pct": 1.35,
       "state": "IMPROVING",
-      "rs_score": 47.0
+      "rs_score": 47.1
     },
     {
       "date": "2026-12-16",
@@ -1094370,7 +1094370,7 @@
       "rs_composite_raw": 0.119392,
       "acceleration_pct": -3.61,
       "state": "WEAKENING",
-      "rs_score": 82.0
+      "rs_score": 82.1
     },
     {
       "date": "2026-12-16",
@@ -1094390,7 +1094390,7 @@
       "rs_composite_raw": 0.114118,
       "acceleration_pct": 1.59,
       "state": "LEADING",
-      "rs_score": 80.9
+      "rs_score": 81.0
     },
     {
       "date": "2026-12-16",
@@ -1094410,7 +1094410,7 @@
       "rs_composite_raw": 0.109431,
       "acceleration_pct": 3.4,
       "state": "LEADING",
-      "rs_score": 79.6
+      "rs_score": 79.7
     },
     {
       "date": "2026-12-16",
@@ -1094440,7 +1094440,7 @@
       "rs_composite_raw": 0.03122,
       "acceleration_pct": -3.28,
       "state": "WEAKENING",
-      "rs_score": 51.2
+      "rs_score": 51.3
     },
     {
       "date": "2026-12-16",
@@ -1094450,7 +1094450,7 @@
       "rs_composite_raw": 0.016167,
       "acceleration_pct": 3.31,
       "state": "IMPROVING",
-      "rs_score": 42.9
+      "rs_score": 43.0
     },
     {
       "date": "2026-12-16",
@@ -1094480,7 +1094480,7 @@
       "rs_composite_raw": 0.000134,
       "acceleration_pct": -4.29,
       "state": "WEAKENING",
-      "rs_score": 38.3
+      "rs_score": 38.5
     },
     {
       "date": "2026-12-16",
@@ -1094500,7 +1094500,7 @@
       "rs_composite_raw": 0.095545,
       "acceleration_pct": -5.95,
       "state": "WEAKENING",
-      "rs_score": 76.1
+      "rs_score": 76.2
     },
     {
       "date": "2026-12-16",
@@ -1094530,7 +1094530,7 @@
       "rs_composite_raw": 0.007646,
       "acceleration_pct": -5.25,
       "state": "WEAKENING",
-      "rs_score": 39.8
+      "rs_score": 39.9
     },
     {
       "date": "2026-12-16",
@@ -1094600,7 +1094600,7 @@
       "rs_composite_raw": 0.195299,
       "acceleration_pct": 5.61,
       "state": "LEADING",
-      "rs_score": 95.0
+      "rs_score": 95.1
     },
     {
       "date": "2026-12-16",
@@ -1094610,7 +1094610,7 @@
       "rs_composite_raw": 0.080434,
       "acceleration_pct": 4.36,
       "state": "LEADING",
-      "rs_score": 71.0
+      "rs_score": 71.1
     },
     {
       "date": "2026-12-16",
@@ -1094630,7 +1094630,7 @@
       "rs_composite_raw": 0.014882,
       "acceleration_pct": -1.7,
       "state": "WEAKENING",
-      "rs_score": 42.2
+      "rs_score": 42.3
     },
     {
       "date": "2026-12-16",
@@ -1094650,7 +1094650,7 @@
       "rs_composite_raw": -0.07045,
       "acceleration_pct": -1.64,
       "state": "LAGGING",
-      "rs_score": 19.1
+      "rs_score": 19.0
     },
     {
       "date": "2026-12-16",
@@ -1094680,7 +1094680,7 @@
       "rs_composite_raw": 0.059143,
       "acceleration_pct": -2.53,
       "state": "WEAKENING",
-      "rs_score": 64.2
+      "rs_score": 64.3
     },
     {
       "date": "2026-12-16",
@@ -1094690,7 +1094690,7 @@
       "rs_composite_raw": 0.108477,
       "acceleration_pct": -3.78,
       "state": "WEAKENING",
-      "rs_score": 79.4
+      "rs_score": 79.5
     },
     {
       "date": "2026-12-16",
@@ -1094710,7 +1094710,7 @@
       "rs_composite_raw": 0.050399,
       "acceleration_pct": 6.2,
       "state": "IMPROVING",
-      "rs_score": 60.9
+      "rs_score": 61.0
     },
     {
       "date": "2026-12-16",
@@ -1094750,7 +1094750,7 @@
       "rs_composite_raw": 0.041005,
       "acceleration_pct": -5.13,
       "state": "WEAKENING",
-      "rs_score": 56.5
+      "rs_score": 56.6
     },
     {
       "date": "2026-12-16",
@@ -1094760,7 +1094760,7 @@
       "rs_composite_raw": -0.024424,
       "acceleration_pct": -1.46,
       "state": "LAGGING",
-      "rs_score": 30.3
+      "rs_score": 30.2
     },
     {
       "date": "2026-12-16",
@@ -1094770,7 +1094770,7 @@
       "rs_composite_raw": 0.001125,
       "acceleration_pct": -3.7,
       "state": "WEAKENING",
-      "rs_score": 39.1
+      "rs_score": 39.2
     },
     {
       "date": "2026-12-16",
@@ -1094780,7 +1094780,7 @@
       "rs_composite_raw": -0.018408,
       "acceleration_pct": 0.21,
       "state": "RECOVERING",
-      "rs_score": 32.3
+      "rs_score": 32.2
     },
     {
       "date": "2026-12-16",
@@ -1094800,7 +1094800,7 @@
       "rs_composite_raw": -0.048403,
       "acceleration_pct": -2.38,
       "state": "LAGGING",
-      "rs_score": 24.6
+      "rs_score": 24.5
     },
     {
       "date": "2026-12-16",
@@ -1094840,7 +1094840,7 @@
       "rs_composite_raw": 0.075826,
       "acceleration_pct": -1.54,
       "state": "WEAKENING",
-      "rs_score": 69.7
+      "rs_score": 69.8
     },
     {
       "date": "2026-12-16",
@@ -1094860,7 +1094860,7 @@
       "rs_composite_raw": 0.095827,
       "acceleration_pct": 0.51,
       "state": "IMPROVING",
-      "rs_score": 76.3
+      "rs_score": 76.4
     },
     {
       "date": "2026-12-16",
@@ -1094870,7 +1094870,7 @@
       "rs_composite_raw": 0.051133,
       "acceleration_pct": 0.94,
       "state": "IMPROVING",
-      "rs_score": 62.2
+      "rs_score": 62.3
     },
     {
       "date": "2026-12-16",
@@ -1094890,7 +1094890,7 @@
       "rs_composite_raw": -0.009014,
       "acceleration_pct": -0.18,
       "state": "LAGGING",
-      "rs_score": 34.9
+      "rs_score": 34.8
     },
     {
       "date": "2026-12-16",
@@ -1094900,7 +1094900,7 @@
       "rs_composite_raw": -0.025302,
       "acceleration_pct": -0.67,
       "state": "LAGGING",
-      "rs_score": 30.1
+      "rs_score": 30.0
     },
     {
       "date": "2026-12-16",
@@ -1094910,7 +1094910,7 @@
       "rs_composite_raw": 0.126385,
       "acceleration_pct": -1.64,
       "state": "WEAKENING",
-      "rs_score": 83.1
+      "rs_score": 83.2
     },
     {
       "date": "2026-12-16",
@@ -1094940,7 +1094940,7 @@
       "rs_composite_raw": 0.016197,
       "acceleration_pct": 1.48,
       "state": "IMPROVING",
-      "rs_score": 43.1
+      "rs_score": 43.2
     },
     {
       "date": "2026-12-16",
@@ -1094950,7 +1094950,7 @@
       "rs_composite_raw": 0.043069,
       "acceleration_pct": -5.33,
       "state": "WEAKENING",
-      "rs_score": 57.6
+      "rs_score": 57.7
     },
     {
       "date": "2026-12-16",
@@ -1094960,7 +1094960,7 @@
       "rs_composite_raw": 0.020434,
       "acceleration_pct": -4.59,
       "state": "WEAKENING",
-      "rs_score": 46.1
+      "rs_score": 46.2
     },
     {
       "date": "2026-12-16",
@@ -1095020,7 +1095020,7 @@
       "rs_composite_raw": 0.050943,
       "acceleration_pct": -6.57,
       "state": "WEAKENING",
-      "rs_score": 61.8
+      "rs_score": 61.9
     },
     {
       "date": "2026-12-16",
@@ -1095030,7 +1095030,7 @@
       "rs_composite_raw": 0.044039,
       "acceleration_pct": -5.25,
       "state": "WEAKENING",
-      "rs_score": 58.3
+      "rs_score": 58.4
     },
     {
       "date": "2026-12-16",
@@ -1095060,7 +1095060,7 @@
       "rs_composite_raw": -0.089532,
       "acceleration_pct": -2.94,
       "state": "LAGGING",
-      "rs_score": 14.9
+      "rs_score": 14.8
     },
     {
       "date": "2026-12-16",
@@ -1095070,7 +1095070,7 @@
       "rs_composite_raw": -0.060935,
       "acceleration_pct": -2.87,
       "state": "LAGGING",
-      "rs_score": 21.7
+      "rs_score": 21.6
     },
     {
       "date": "2026-12-16",
@@ -1095100,7 +1095100,7 @@
       "rs_composite_raw": -0.08463,
       "acceleration_pct": -4.11,
       "state": "LAGGING",
-      "rs_score": 16.0
+      "rs_score": 15.9
     },
     {
       "date": "2026-12-16",
@@ -1095120,7 +1095120,7 @@
       "rs_composite_raw": -0.014779,
       "acceleration_pct": -3.64,
       "state": "LAGGING",
-      "rs_score": 33.4
+      "rs_score": 33.3
     },
     {
       "date": "2026-12-16",
@@ -1095150,7 +1095150,7 @@
       "rs_composite_raw": 0.188547,
       "acceleration_pct": 0.4,
       "state": "LEADING",
-      "rs_score": 93.9
+      "rs_score": 94.0
     },
     {
       "date": "2026-12-16",
@@ -1095160,7 +1095160,7 @@
       "rs_composite_raw": -0.002872,
       "acceleration_pct": -2.95,
       "state": "LAGGING",
-      "rs_score": 37.1
+      "rs_score": 37.2
     },
     {
       "date": "2026-12-16",
@@ -1095170,7 +1095170,7 @@
       "rs_composite_raw": 0.004836,
       "acceleration_pct": -6.59,
       "state": "WEAKENING",
-      "rs_score": 39.3
+      "rs_score": 39.4
     },
     {
       "date": "2026-12-16",
@@ -1095200,7 +1095200,7 @@
       "rs_composite_raw": -0.028625,
       "acceleration_pct": 0.51,
       "state": "RECOVERING",
-      "rs_score": 29.2
+      "rs_score": 29.1
     },
     {
       "date": "2026-12-16",
@@ -1095210,7 +1095210,7 @@
       "rs_composite_raw": -0.002306,
       "acceleration_pct": -3.26,
       "state": "LAGGING",
-      "rs_score": 37.2
+      "rs_score": 37.4
     },
     {
       "date": "2026-12-16",
@@ -1095250,7 +1095250,7 @@
       "rs_composite_raw": -0.043627,
       "acceleration_pct": -9.67,
       "state": "LAGGING",
-      "rs_score": 25.7
+      "rs_score": 25.6
     },
     {
       "date": "2026-12-16",
@@ -1095260,7 +1095260,7 @@
       "rs_composite_raw": 0.045557,
       "acceleration_pct": -1.94,
       "state": "WEAKENING",
-      "rs_score": 59.4
+      "rs_score": 59.5
     },
     {
       "date": "2026-12-16",
@@ -1095270,7 +1095270,7 @@
       "rs_composite_raw": -0.10263,
       "acceleration_pct": 1.68,
       "state": "RECOVERING",
-      "rs_score": 11.6
+      "rs_score": 11.5
     },
     {
       "date": "2026-12-16",
@@ -1095300,7 +1095300,7 @@
       "rs_composite_raw": -0.063894,
       "acceleration_pct": 0.6,
       "state": "RECOVERING",
-      "rs_score": 20.6
+      "rs_score": 20.5
     },
     {
       "date": "2026-12-16",
@@ -1095310,7 +1095310,7 @@
       "rs_composite_raw": 0.072319,
       "acceleration_pct": -3.05,
       "state": "WEAKENING",
-      "rs_score": 68.8
+      "rs_score": 68.9
     },
     {
       "date": "2026-12-16",
@@ -1095340,7 +1095340,7 @@
       "rs_composite_raw": 0.061724,
       "acceleration_pct": -1.03,
       "state": "WEAKENING",
-      "rs_score": 65.1
+      "rs_score": 65.2
     },
     {
       "date": "2026-12-16",
@@ -1095350,7 +1095350,7 @@
       "rs_composite_raw": -0.053301,
       "acceleration_pct": -8.27,
       "state": "LAGGING",
-      "rs_score": 23.9
+      "rs_score": 23.8
     },
     {
       "date": "2026-12-16",
@@ -1095390,7 +1095390,7 @@
       "rs_composite_raw": 0.125451,
       "acceleration_pct": -0.16,
       "state": "WEAKENING",
-      "rs_score": 82.9
+      "rs_score": 83.0
     },
     {
       "date": "2026-12-16",
@@ -1095430,7 +1095430,7 @@
       "rs_composite_raw": 0.067035,
       "acceleration_pct": -6.16,
       "state": "WEAKENING",
-      "rs_score": 66.6
+      "rs_score": 66.7
     },
     {
       "date": "2026-12-16",
@@ -1095470,7 +1095470,7 @@
       "rs_composite_raw": 0.041963,
       "acceleration_pct": -4.12,
       "state": "WEAKENING",
-      "rs_score": 57.2
+      "rs_score": 57.3
     },
     {
       "date": "2026-12-16",
@@ -1095480,7 +1095480,7 @@
       "rs_composite_raw": -0.042443,
       "acceleration_pct": 0.07,
       "state": "RECOVERING",
-      "rs_score": 26.1
+      "rs_score": 26.0
     },
     {
       "date": "2026-12-16",
@@ -1095490,7 +1095490,7 @@
       "rs_composite_raw": 0.178154,
       "acceleration_pct": -0.16,
       "state": "WEAKENING",
-      "rs_score": 92.8
+      "rs_score": 92.9
     },
     {
       "date": "2026-12-16",
@@ -1095510,7 +1095510,7 @@
       "rs_composite_raw": 0.058615,
       "acceleration_pct": 2.58,
       "state": "IMPROVING",
-      "rs_score": 64.0
+      "rs_score": 64.1
     },
     {
       "date": "2026-12-16",
@@ -1095520,7 +1095520,7 @@
       "rs_composite_raw": -0.124015,
       "acceleration_pct": 0.75,
       "state": "RECOVERING",
-      "rs_score": 8.3
+      "rs_score": 8.2
     },
     {
       "date": "2026-12-16",
@@ -1095530,7 +1095530,7 @@
       "rs_composite_raw": 0.000507,
       "acceleration_pct": -3.8,
       "state": "WEAKENING",
-      "rs_score": 38.5
+      "rs_score": 38.6
     },
     {
       "date": "2026-12-16",
@@ -1095620,7 +1095620,7 @@
       "rs_composite_raw": 0.00781,
       "acceleration_pct": 2.84,
       "state": "IMPROVING",
-      "rs_score": 40.4
+      "rs_score": 40.5
     },
     {
       "date": "2026-12-16",
@@ -1095630,7 +1095630,7 @@
       "rs_composite_raw": -0.037903,
       "acceleration_pct": -7.42,
       "state": "LAGGING",
-      "rs_score": 27.0
+      "rs_score": 26.9
     },
     {
       "date": "2026-12-16",
@@ -1095650,7 +1095650,7 @@
       "rs_composite_raw": -0.042933,
       "acceleration_pct": -7.13,
       "state": "LAGGING",
-      "rs_score": 25.9
+      "rs_score": 25.8
     },
     {
       "date": "2026-12-16",
@@ -1095680,7 +1095680,7 @@
       "rs_composite_raw": 0.062978,
       "acceleration_pct": 5.75,
       "state": "IMPROVING",
-      "rs_score": 65.3
+      "rs_score": 65.4
     },
     {
       "date": "2026-12-16",
@@ -1095690,7 +1095690,7 @@
       "rs_composite_raw": -0.014735,
       "acceleration_pct": -8.09,
       "state": "LAGGING",
-      "rs_score": 33.6
+      "rs_score": 33.5
     },
     {
       "date": "2026-12-16",
@@ -1095710,7 +1095710,7 @@
       "rs_composite_raw": 0.087607,
       "acceleration_pct": -1.36,
       "state": "WEAKENING",
-      "rs_score": 73.2
+      "rs_score": 73.3
     },
     {
       "date": "2026-12-16",
@@ -1095720,7 +1095720,7 @@
       "rs_composite_raw": 0.059433,
       "acceleration_pct": -2.97,
       "state": "WEAKENING",
-      "rs_score": 64.4
+      "rs_score": 64.5
     },
     {
       "date": "2026-12-16",
@@ -1095770,7 +1095770,7 @@
       "rs_composite_raw": 0.082749,
       "acceleration_pct": -4.51,
       "state": "WEAKENING",
-      "rs_score": 71.9
+      "rs_score": 72.0
     },
     {
       "date": "2026-12-16",
@@ -1095790,7 +1095790,7 @@
       "rs_composite_raw": -0.064613,
       "acceleration_pct": -0.07,
       "state": "LAGGING",
-      "rs_score": 20.4
+      "rs_score": 20.3
     },
     {
       "date": "2026-12-16",
@@ -1095830,7 +1095830,7 @@
       "rs_composite_raw": 0.019575,
       "acceleration_pct": -5.68,
       "state": "WEAKENING",
-      "rs_score": 45.3
+      "rs_score": 45.4
     },
     {
       "date": "2026-12-16",
@@ -1095840,7 +1095840,7 @@
       "rs_composite_raw": -0.027718,
       "acceleration_pct": -7.68,
       "state": "LAGGING",
-      "rs_score": 29.4
+      "rs_score": 29.3
     },
     {
       "date": "2026-12-16",
@@ -1095850,7 +1095850,7 @@
       "rs_composite_raw": 0.089456,
       "acceleration_pct": 2.3,
       "state": "IMPROVING",
-      "rs_score": 74.3
+      "rs_score": 74.4
     },
     {
       "date": "2026-12-16",
@@ -1095860,7 +1095860,7 @@
       "rs_composite_raw": -0.046061,
       "acceleration_pct": 8.43,
       "state": "RECOVERING",
-      "rs_score": 25.0
+      "rs_score": 24.9
     },
     {
       "date": "2026-12-16",
@@ -1095880,7 +1095880,7 @@
       "rs_composite_raw": 0.041457,
       "acceleration_pct": -3.61,
       "state": "WEAKENING",
-      "rs_score": 56.9
+      "rs_score": 57.0
     },
     {
       "date": "2026-12-16",
@@ -1095890,7 +1095890,7 @@
       "rs_composite_raw": 0.01235,
       "acceleration_pct": 1.1,
       "state": "IMPROVING",
-      "rs_score": 41.7
+      "rs_score": 41.8
     },
     {
       "date": "2026-12-16",
@@ -1095900,7 +1095900,7 @@
       "rs_composite_raw": 0.021319,
       "acceleration_pct": 5.83,
       "state": "IMPROVING",
-      "rs_score": 47.2
+      "rs_score": 47.3
     },
     {
       "date": "2026-12-16",
@@ -1095920,7 +1095920,7 @@
       "rs_composite_raw": 0.049584,
       "acceleration_pct": -0.47,
       "state": "WEAKENING",
-      "rs_score": 60.7
+      "rs_score": 60.8
     },
     {
       "date": "2026-12-16",
@@ -1095940,7 +1095940,7 @@
       "rs_composite_raw": -0.184267,
       "acceleration_pct": -0.54,
       "state": "LAGGING",
-      "rs_score": 3.9
+      "rs_score": 3.8
     },
     {
       "date": "2026-12-16",
@@ -1095950,7 +1095950,7 @@
       "rs_composite_raw": -0.003302,
       "acceleration_pct": 2.31,
       "state": "RECOVERING",
-      "rs_score": 36.9
+      "rs_score": 37.0
     },
     {
       "date": "2026-12-16",
@@ -1095990,7 +1095990,7 @@
       "rs_composite_raw": 0.029612,
       "acceleration_pct": -2.47,
       "state": "WEAKENING",
-      "rs_score": 49.9
+      "rs_score": 50.0
     },
     {
       "date": "2026-12-16",
@@ -1096010,7 +1096010,7 @@
       "rs_composite_raw": 0.164818,
       "acceleration_pct": 4.87,
       "state": "LEADING",
-      "rs_score": 90.6
+      "rs_score": 90.7
     },
     {
       "date": "2026-12-16",
@@ -1096040,7 +1096040,7 @@
       "rs_composite_raw": 0.075921,
       "acceleration_pct": -2.24,
       "state": "WEAKENING",
-      "rs_score": 69.9
+      "rs_score": 70.0
     },
     {
       "date": "2026-12-16",
@@ -1096050,7 +1096050,7 @@
       "rs_composite_raw": 0.066385,
       "acceleration_pct": -4.16,
       "state": "WEAKENING",
-      "rs_score": 66.4
+      "rs_score": 66.5
     },
     {
       "date": "2026-12-16",
@@ -1096060,7 +1096060,7 @@
       "rs_composite_raw": 0.082642,
       "acceleration_pct": -0.96,
       "state": "WEAKENING",
-      "rs_score": 71.7
+      "rs_score": 71.8
     },
     {
       "date": "2026-12-16",
@@ -1096080,7 +1096080,7 @@
       "rs_composite_raw": 0.143282,
       "acceleration_pct": 5.59,
       "state": "LEADING",
-      "rs_score": 86.2
+      "rs_score": 86.3
     },
     {
       "date": "2026-12-16",
@@ -1096110,7 +1096110,7 @@
       "rs_composite_raw": -0.074988,
       "acceleration_pct": -2.84,
       "state": "LAGGING",
-      "rs_score": 18.2
+      "rs_score": 18.1
     },
     {
       "date": "2026-12-16",
@@ -1096120,7 +1096120,7 @@
       "rs_composite_raw": 0.029922,
       "acceleration_pct": -3.85,
       "state": "WEAKENING",
-      "rs_score": 50.3
+      "rs_score": 50.4
     },
     {
       "date": "2026-12-16",
@@ -1096140,7 +1096140,7 @@
       "rs_composite_raw": 0.029786,
       "acceleration_pct": -0.83,
       "state": "WEAKENING",
-      "rs_score": 50.1
+      "rs_score": 50.2
     },
     {
       "date": "2026-12-16",
@@ -1096150,7 +1096150,7 @@
       "rs_composite_raw": 0.034808,
       "acceleration_pct": -1.72,
       "state": "WEAKENING",
-      "rs_score": 53.2
+      "rs_score": 53.3
     },
     {
       "date": "2026-12-16",
@@ -1096160,7 +1096160,7 @@
       "rs_composite_raw": 0.015983,
       "acceleration_pct": -4.23,
       "state": "WEAKENING",
-      "rs_score": 42.8
+      "rs_score": 42.9
     },
     {
       "date": "2026-12-16",
@@ -1096170,7 +1096170,7 @@
       "rs_composite_raw": 0.117198,
       "acceleration_pct": 1.61,
       "state": "LEADING",
-      "rs_score": 81.8
+      "rs_score": 81.9
     },
     {
       "date": "2026-12-16",
@@ -1096190,7 +1096190,7 @@
       "rs_composite_raw": 0.045919,
       "acceleration_pct": -3.19,
       "state": "WEAKENING",
-      "rs_score": 59.6
+      "rs_score": 59.7
     },
     {
       "date": "2026-12-16",
@@ -1096200,7 +1096200,7 @@
       "rs_composite_raw": 0.038241,
       "acceleration_pct": 2.68,
       "state": "IMPROVING",
-      "rs_score": 55.4
+      "rs_score": 55.5
     },
     {
       "date": "2026-12-16",
@@ -1096210,7 +1096210,7 @@
       "rs_composite_raw": 0.046644,
       "acceleration_pct": 4.16,
       "state": "IMPROVING",
-      "rs_score": 60.2
+      "rs_score": 60.3
     },
     {
       "date": "2026-12-16",
@@ -1096220,7 +1096220,7 @@
       "rs_composite_raw": -0.005422,
       "acceleration_pct": -2.35,
       "state": "LAGGING",
-      "rs_score": 35.6
+      "rs_score": 35.5
     },
     {
       "date": "2026-12-16",
@@ -1096230,7 +1096230,7 @@
       "rs_composite_raw": 0.148426,
       "acceleration_pct": -0.64,
       "state": "WEAKENING",
-      "rs_score": 87.3
+      "rs_score": 87.4
     },
     {
       "date": "2026-12-16",
@@ -1096250,7 +1096250,7 @@
       "rs_composite_raw": 0.020161,
       "acceleration_pct": -3.73,
       "state": "WEAKENING",
-      "rs_score": 45.7
+      "rs_score": 45.8
     },
     {
       "date": "2026-12-16",
@@ -1096260,7 +1096260,7 @@
       "rs_composite_raw": 0.110275,
       "acceleration_pct": -5.27,
       "state": "WEAKENING",
-      "rs_score": 79.8
+      "rs_score": 79.9
     },
     {
       "date": "2026-12-16",
@@ -1096280,7 +1096280,7 @@
       "rs_composite_raw": 0.063849,
       "acceleration_pct": -4.02,
       "state": "WEAKENING",
-      "rs_score": 65.5
+      "rs_score": 65.6
     },
     {
       "date": "2026-12-16",
@@ -1096290,7 +1096290,7 @@
       "rs_composite_raw": -0.030041,
       "acceleration_pct": -11.9,
       "state": "LAGGING",
-      "rs_score": 29.0
+      "rs_score": 28.9
     },
     {
       "date": "2026-12-16",
@@ -1096310,7 +1096310,7 @@
       "rs_composite_raw": 0.020993,
       "acceleration_pct": -5.45,
       "state": "WEAKENING",
-      "rs_score": 46.4
+      "rs_score": 46.5
     },
     {
       "date": "2026-12-16",
@@ -1096320,7 +1096320,7 @@
       "rs_composite_raw": 0.03564,
       "acceleration_pct": -4.38,
       "state": "WEAKENING",
-      "rs_score": 53.9
+      "rs_score": 54.0
     },
     {
       "date": "2026-12-16",
@@ -1096350,7 +1096350,7 @@
       "rs_composite_raw": -0.011786,
       "acceleration_pct": -6.67,
       "state": "LAGGING",
-      "rs_score": 34.3
+      "rs_score": 34.2
     },
     {
       "date": "2026-12-16",
@@ -1096370,7 +1096370,7 @@
       "rs_composite_raw": -0.005118,
       "acceleration_pct": 1.23,
       "state": "RECOVERING",
-      "rs_score": 36.0
+      "rs_score": 35.9
     },
     {
       "date": "2026-12-16",
@@ -1096380,7 +1096380,7 @@
       "rs_composite_raw": -0.00414,
       "acceleration_pct": -6.26,
       "state": "LAGGING",
-      "rs_score": 36.5
+      "rs_score": 36.4
     },
     {
       "date": "2026-12-16",
@@ -1096400,7 +1096400,7 @@
       "rs_composite_raw": 0.034402,
       "acceleration_pct": -5.8,
       "state": "WEAKENING",
-      "rs_score": 53.0
+      "rs_score": 53.1
     },
     {
       "date": "2026-12-16",
@@ -1096410,7 +1096410,7 @@
       "rs_composite_raw": 0.02419,
       "acceleration_pct": -4.95,
       "state": "WEAKENING",
-      "rs_score": 48.3
+      "rs_score": 48.4
     },
     {
       "date": "2026-12-16",
@@ -1096420,7 +1096420,7 @@
       "rs_composite_raw": -0.057685,
       "acceleration_pct": -3.82,
       "state": "LAGGING",
-      "rs_score": 22.6
+      "rs_score": 22.5
     },
     {
       "date": "2026-12-16",
@@ -1096430,7 +1096430,7 @@
       "rs_composite_raw": 0.02312,
       "acceleration_pct": -6.04,
       "state": "WEAKENING",
-      "rs_score": 47.9
+      "rs_score": 48.0
     },
     {
       "date": "2026-12-16",
@@ -1096440,7 +1096440,7 @@
       "rs_composite_raw": 0.069346,
       "acceleration_pct": -4.75,
       "state": "WEAKENING",
-      "rs_score": 67.5
+      "rs_score": 67.6
     },
     {
       "date": "2026-12-16",
@@ -1096460,7 +1096460,7 @@
       "rs_composite_raw": 0.084286,
       "acceleration_pct": -7.69,
       "state": "WEAKENING",
-      "rs_score": 72.1
+      "rs_score": 72.2
     },
     {
       "date": "2026-12-16",
@@ -1096470,7 +1096470,7 @@
       "rs_composite_raw": -0.132185,
       "acceleration_pct": -4.42,
       "state": "LAGGING",
-      "rs_score": 7.2
+      "rs_score": 7.1
     },
     {
       "date": "2026-12-16",
@@ -1096480,7 +1096480,7 @@
       "rs_composite_raw": 0.044524,
       "acceleration_pct": -4.34,
       "state": "WEAKENING",
-      "rs_score": 58.9
+      "rs_score": 59.0
     },
     {
       "date": "2026-12-16",
@@ -1096490,7 +1096490,7 @@
       "rs_composite_raw": 0.041051,
       "acceleration_pct": -4.59,
       "state": "WEAKENING",
-      "rs_score": 56.7
+      "rs_score": 56.8
     },
     {
       "date": "2026-12-16",
@@ -1096500,7 +1096500,7 @@
       "rs_composite_raw": 0.091998,
       "acceleration_pct": -4.36,
       "state": "WEAKENING",
-      "rs_score": 75.2
+      "rs_score": 75.3
     },
     {
       "date": "2026-12-16",
@@ -1096510,7 +1096510,7 @@
       "rs_composite_raw": 0.036048,
       "acceleration_pct": -7.63,
       "state": "WEAKENING",
-      "rs_score": 54.7
+      "rs_score": 54.8
     },
     {
       "date": "2026-12-16",
@@ -1096530,7 +1096530,7 @@
       "rs_composite_raw": 0.031831,
       "acceleration_pct": -0.37,
       "state": "WEAKENING",
-      "rs_score": 51.7
+      "rs_score": 51.8
     },
     {
       "date": "2026-12-16",
@@ -1096540,7 +1096540,7 @@
       "rs_composite_raw": 0.170217,
       "acceleration_pct": -3.63,
       "state": "WEAKENING",
-      "rs_score": 91.7
+      "rs_score": 91.8
     },
     {
       "date": "2026-12-16",
@@ -1096560,7 +1096560,7 @@
       "rs_composite_raw": -0.022057,
       "acceleration_pct": 7.87,
       "state": "RECOVERING",
-      "rs_score": 31.4
+      "rs_score": 31.3
     },
     {
       "date": "2026-12-16",
@@ -1096590,7 +1096590,7 @@
       "rs_composite_raw": -0.003875,
       "acceleration_pct": -4.46,
       "state": "LAGGING",
-      "rs_score": 36.7
+      "rs_score": 36.8
     },
     {
       "date": "2026-12-16",
@@ -1096600,7 +1096600,7 @@
       "rs_composite_raw": -0.058067,
       "acceleration_pct": -4.81,
       "state": "LAGGING",
-      "rs_score": 22.4
+      "rs_score": 22.3
     },
     {
       "date": "2026-12-16",
@@ -1096610,7 +1096610,7 @@
       "rs_composite_raw": -0.147761,
       "acceleration_pct": -1.18,
       "state": "LAGGING",
-      "rs_score": 6.1
+      "rs_score": 6.0
     },
     {
       "date": "2026-12-16",
@@ -1096650,7 +1096650,7 @@
       "rs_composite_raw": 0.01946,
       "acceleration_pct": -2.69,
       "state": "WEAKENING",
-      "rs_score": 45.1
+      "rs_score": 45.2
     },
     {
       "date": "2026-12-16",
@@ -1096680,7 +1096680,7 @@
       "rs_composite_raw": -0.009934,
       "acceleration_pct": 0.15,
       "state": "RECOVERING",
-      "rs_score": 34.7
+      "rs_score": 34.6
     },
     {
       "date": "2026-12-16",
@@ -1096690,7 +1096690,7 @@
       "rs_composite_raw": 0.01567,
       "acceleration_pct": -2.49,
       "state": "WEAKENING",
-      "rs_score": 42.4
+      "rs_score": 42.5
     },
     {
       "date": "2026-12-16",
@@ -1096740,7 +1096740,7 @@
       "rs_composite_raw": 0.053709,
       "acceleration_pct": -1.87,
       "state": "WEAKENING",
-      "rs_score": 63.1
+      "rs_score": 63.2
     },
     {
       "date": "2026-12-16",
@@ -1096760,7 +1096760,7 @@
       "rs_composite_raw": 0.059659,
       "acceleration_pct": -2.06,
       "state": "WEAKENING",
-      "rs_score": 64.6
+      "rs_score": 64.7
     },
     {
       "date": "2026-12-16",
@@ -1096770,7 +1096770,7 @@
       "rs_composite_raw": 6.6e-05,
       "acceleration_pct": -0.35,
       "state": "WEAKENING",
-      "rs_score": 38.2
+      "rs_score": 38.3
     },
     {
       "date": "2026-12-16",
@@ -1096780,7 +1096780,7 @@
       "rs_composite_raw": 0.053606,
       "acceleration_pct": -6.31,
       "state": "WEAKENING",
-      "rs_score": 62.9
+      "rs_score": 63.0
     },
     {
       "date": "2026-12-16",
@@ -1096790,7 +1096790,7 @@
       "rs_composite_raw": 0.079371,
       "acceleration_pct": -2.52,
       "state": "WEAKENING",
-      "rs_score": 70.6
+      "rs_score": 70.7
     },
     {
       "date": "2026-12-16",
@@ -1096800,7 +1096800,7 @@
       "rs_composite_raw": 0.028715,
       "acceleration_pct": -5.08,
       "state": "WEAKENING",
-      "rs_score": 49.0
+      "rs_score": 49.1
     },
     {
       "date": "2026-12-16",
@@ -1096830,7 +1096830,7 @@
       "rs_composite_raw": 0.089149,
       "acceleration_pct": 0.3,
       "state": "LEADING",
-      "rs_score": 74.1
+      "rs_score": 74.2
     },
     {
       "date": "2026-12-16",
@@ -1096854,6 +1096854,16 @@
     },
     {
       "date": "2026-12-16",
+      "ticker": "HUBB",
+      "sector_etf": "XLI",
+      "relative_strength20_pct": 3.92,
+      "rs_composite_raw": -0.003897,
+      "acceleration_pct": -1.65,
+      "state": "LAGGING",
+      "rs_score": 36.6
+    },
+    {
+      "date": "2026-12-16",
       "ticker": "HII",
       "sector_etf": "XLI",
       "relative_strength20_pct": 3.5,
@@ -1096870,7 +1096880,7 @@
       "rs_composite_raw": 0.044144,
       "acceleration_pct": -1.02,
       "state": "WEAKENING",
-      "rs_score": 58.7
+      "rs_score": 58.8
     },
     {
       "date": "2026-12-16",
@@ -1096890,7 +1096900,7 @@
       "rs_composite_raw": 0.104403,
       "acceleration_pct": -3.79,
       "state": "WEAKENING",
-      "rs_score": 78.3
+      "rs_score": 78.4
     },
     {
       "date": "2026-12-16",
@@ -1096910,7 +1096920,7 @@
       "rs_composite_raw": 0.037567,
       "acceleration_pct": -4.84,
       "state": "WEAKENING",
-      "rs_score": 55.2
+      "rs_score": 55.3
     },
     {
       "date": "2026-12-16",
@@ -1096930,7 +1096940,7 @@
       "rs_composite_raw": 0.052211,
       "acceleration_pct": 4.38,
       "state": "IMPROVING",
-      "rs_score": 62.4
+      "rs_score": 62.5
     },
     {
       "date": "2026-12-16",
@@ -1096950,7 +1096960,7 @@
       "rs_composite_raw": -0.021969,
       "acceleration_pct": -3.3,
       "state": "LAGGING",
-      "rs_score": 31.6
+      "rs_score": 31.5
     },
     {
       "date": "2026-12-16",
@@ -1096960,7 +1096970,7 @@
       "rs_composite_raw": 0.11363,
       "acceleration_pct": -3.05,
       "state": "WEAKENING",
-      "rs_score": 80.7
+      "rs_score": 80.8
     },
     {
       "date": "2026-12-16",
@@ -1096990,7 +1097000,7 @@
       "rs_composite_raw": 0.038988,
       "acceleration_pct": -2.82,
       "state": "WEAKENING",
-      "rs_score": 55.8
+      "rs_score": 55.9
     },
     {
       "date": "2026-12-16",
@@ -1097020,7 +1097030,7 @@
       "rs_composite_raw": -0.000295,
       "acceleration_pct": -3.23,
       "state": "LAGGING",
-      "rs_score": 38.0
+      "rs_score": 38.1
     },
     {
       "date": "2026-12-16",
@@ -1097030,7 +1097040,7 @@
       "rs_composite_raw": -0.001329,
       "acceleration_pct": -2.01,
       "state": "LAGGING",
-      "rs_score": 37.8
+      "rs_score": 37.9
     },
     {
       "date": "2026-12-16",
@@ -1097040,7 +1097050,7 @@
       "rs_composite_raw": 0.031056,
       "acceleration_pct": -2.08,
       "state": "WEAKENING",
-      "rs_score": 51.0
+      "rs_score": 51.1
     },
     {
       "date": "2026-12-16",
@@ -1097050,7 +1097060,7 @@
       "rs_composite_raw": 0.028289,
       "acceleration_pct": -3.15,
       "state": "WEAKENING",
-      "rs_score": 48.8
+      "rs_score": 48.9
     },
     {
       "date": "2026-12-16",
@@ -1097070,7 +1097080,7 @@
       "rs_composite_raw": 0.029093,
       "acceleration_pct": -5.11,
       "state": "WEAKENING",
-      "rs_score": 49.4
+      "rs_score": 49.5
     },
     {
       "date": "2026-12-16",
@@ -1097110,7 +1097120,7 @@
       "rs_composite_raw": 0.036497,
       "acceleration_pct": 1.63,
       "state": "LEADING",
-      "rs_score": 55.0
+      "rs_score": 55.1
     },
     {
       "date": "2026-12-16",
@@ -1097120,7 +1097130,7 @@
       "rs_composite_raw": -0.03259,
       "acceleration_pct": -1.05,
       "state": "LAGGING",
-      "rs_score": 28.3
+      "rs_score": 28.2
     },
     {
       "date": "2026-12-16",
@@ -1097140,7 +1097150,7 @@
       "rs_composite_raw": 0.032636,
       "acceleration_pct": -7.13,
       "state": "WEAKENING",
-      "rs_score": 52.3
+      "rs_score": 52.4
     },
     {
       "date": "2026-12-16",
@@ -1097150,7 +1097160,7 @@
       "rs_composite_raw": -0.005392,
       "acceleration_pct": -0.53,
       "state": "LAGGING",
-      "rs_score": 35.8
+      "rs_score": 35.7
     },
     {
       "date": "2026-12-16",
@@ -1097170,7 +1097180,7 @@
       "rs_composite_raw": 0.104713,
       "acceleration_pct": 0.19,
       "state": "LEADING",
-      "rs_score": 78.5
+      "rs_score": 78.6
     },
     {
       "date": "2026-12-16",
@@ -1097180,7 +1097190,7 @@
       "rs_composite_raw": -0.10936,
       "acceleration_pct": -1.49,
       "state": "LAGGING",
-      "rs_score": 10.5
+      "rs_score": 10.4
     },
     {
       "date": "2026-12-16",
@@ -1097190,7 +1097200,7 @@
       "rs_composite_raw": 0.0349,
       "acceleration_pct": -2.58,
       "state": "WEAKENING",
-      "rs_score": 53.6
+      "rs_score": 53.7
     },
     {
       "date": "2026-12-16",
@@ -1097200,7 +1097210,7 @@
       "rs_composite_raw": -0.017099,
       "acceleration_pct": 2.83,
       "state": "RECOVERING",
-      "rs_score": 32.7
+      "rs_score": 32.6
     },
     {
       "date": "2026-12-16",
@@ -1097220,7 +1097230,7 @@
       "rs_composite_raw": 0.024362,
       "acceleration_pct": -11.14,
       "state": "WEAKENING",
-      "rs_score": 48.4
+      "rs_score": 48.5
     },
     {
       "date": "2026-12-16",
@@ -1097270,7 +1097280,7 @@
       "rs_composite_raw": 0.035974,
       "acceleration_pct": -1.31,
       "state": "WEAKENING",
-      "rs_score": 54.5
+      "rs_score": 54.6
     },
     {
       "date": "2026-12-16",
@@ -1097280,7 +1097290,7 @@
       "rs_composite_raw": 0.092774,
       "acceleration_pct": -2.18,
       "state": "WEAKENING",
-      "rs_score": 75.4
+      "rs_score": 75.5
     },
     {
       "date": "2026-12-16",
@@ -1097290,7 +1097300,7 @@
       "rs_composite_raw": -0.048175,
       "acceleration_pct": -5.06,
       "state": "LAGGING",
-      "rs_score": 24.8
+      "rs_score": 24.7
     },
     {
       "date": "2026-12-16",
@@ -1097300,7 +1097310,7 @@
       "rs_composite_raw": 0.044525,
       "acceleration_pct": -1.41,
       "state": "WEAKENING",
-      "rs_score": 59.1
+      "rs_score": 59.2
     },
     {
       "date": "2026-12-16",
@@ -1097310,7 +1097320,7 @@
       "rs_composite_raw": 0.018444,
       "acceleration_pct": -2.88,
       "state": "WEAKENING",
-      "rs_score": 44.8
+      "rs_score": 44.9
     },
     {
       "date": "2026-12-16",
@@ -1097320,7 +1097330,7 @@
       "rs_composite_raw": 0.024515,
       "acceleration_pct": -2.79,
       "state": "WEAKENING",
-      "rs_score": 48.6
+      "rs_score": 48.7
     },
     {
       "date": "2026-12-16",
@@ -1097340,7 +1097350,7 @@
       "rs_composite_raw": 0.022214,
       "acceleration_pct": -1.04,
       "state": "WEAKENING",
-      "rs_score": 47.5
+      "rs_score": 47.6
     },
     {
       "date": "2026-12-16",
@@ -1097350,7 +1097360,7 @@
       "rs_composite_raw": 0.029504,
       "acceleration_pct": -3.66,
       "state": "WEAKENING",
-      "rs_score": 49.7
+      "rs_score": 49.8
     },
     {
       "date": "2026-12-16",
@@ -1097360,7 +1097370,7 @@
       "rs_composite_raw": 0.041977,
       "acceleration_pct": -1.06,
       "state": "WEAKENING",
-      "rs_score": 57.4
+      "rs_score": 57.5
     },
     {
       "date": "2026-12-16",
@@ -1097370,7 +1097380,7 @@
       "rs_composite_raw": 0.070456,
       "acceleration_pct": -2.6,
       "state": "WEAKENING",
-      "rs_score": 67.7
+      "rs_score": 67.8
     },
     {
       "date": "2026-12-16",
@@ -1097380,7 +1097390,7 @@
       "rs_composite_raw": 0.011613,
       "acceleration_pct": 6.7,
       "state": "IMPROVING",
-      "rs_score": 41.3
+      "rs_score": 41.4
     },
     {
       "date": "2026-12-16",
@@ -1097390,7 +1097400,7 @@
       "rs_composite_raw": 0.022454,
       "acceleration_pct": -1.74,
       "state": "WEAKENING",
-      "rs_score": 47.7
+      "rs_score": 47.8
     },
     {
       "date": "2026-12-16",
@@ -1097400,7 +1097410,7 @@
       "rs_composite_raw": 0.035763,
       "acceleration_pct": 0.65,
       "state": "IMPROVING",
-      "rs_score": 54.1
+      "rs_score": 54.2
     },
     {
       "date": "2026-12-16",
@@ -1097420,7 +1097430,7 @@
       "rs_composite_raw": 0.071218,
       "acceleration_pct": -2.14,
       "state": "WEAKENING",
-      "rs_score": 68.4
+      "rs_score": 68.5
     },
     {
       "date": "2026-12-16",
@@ -1097430,7 +1097440,7 @@
       "rs_composite_raw": 0.007655,
       "acceleration_pct": -1.15,
       "state": "WEAKENING",
-      "rs_score": 40.0
+      "rs_score": 40.1
     },
     {
       "date": "2026-12-16",
@@ -1097440,7 +1097450,7 @@
       "rs_composite_raw": 0.017094,
       "acceleration_pct": -2.85,
       "state": "WEAKENING",
-      "rs_score": 43.5
+      "rs_score": 43.6
     },
     {
       "date": "2026-12-16",
@@ -1097450,7 +1097460,7 @@
       "rs_composite_raw": 0.038387,
       "acceleration_pct": -3.07,
       "state": "WEAKENING",
-      "rs_score": 55.6
+      "rs_score": 55.7
     },
     {
       "date": "2026-12-16",
@@ -1097460,7 +1097470,7 @@
       "rs_composite_raw": 0.017924,
       "acceleration_pct": -3.18,
       "state": "WEAKENING",
-      "rs_score": 44.2
+      "rs_score": 44.3
     },
     {
       "date": "2026-12-16",
@@ -1097470,7 +1097480,7 @@
       "rs_composite_raw": 0.011751,
       "acceleration_pct": -3.03,
       "state": "WEAKENING",
-      "rs_score": 41.5
+      "rs_score": 41.6
     },
     {
       "date": "2026-12-16",
@@ -1097480,7 +1097490,7 @@
       "rs_composite_raw": 0.022109,
       "acceleration_pct": -1.56,
       "state": "WEAKENING",
-      "rs_score": 47.3
+      "rs_score": 47.4
     },
     {
       "date": "2026-12-16",
@@ -1097490,7 +1097500,7 @@
       "rs_composite_raw": 0.017271,
       "acceleration_pct": -2.93,
       "state": "WEAKENING",
-      "rs_score": 43.7
+      "rs_score": 43.8
     },
     {
       "date": "2026-12-16",
@@ -1097500,7 +1097510,7 @@
       "rs_composite_raw": 0.071406,
       "acceleration_pct": 7.61,
       "state": "LEADING",
-      "rs_score": 68.6
+      "rs_score": 68.7
     },
     {
       "date": "2026-12-16",
@@ -1097510,7 +1097520,7 @@
       "rs_composite_raw": 0.098762,
       "acceleration_pct": 2.08,
       "state": "LEADING",
-      "rs_score": 77.2
+      "rs_score": 77.3
     },
     {
       "date": "2026-12-16",
@@ -1097520,7 +1097530,7 @@
       "rs_composite_raw": 0.044055,
       "acceleration_pct": 0.96,
       "state": "IMPROVING",
-      "rs_score": 58.5
+      "rs_score": 58.6
     },
     {
       "date": "2026-12-16",
@@ -1097540,7 +1097550,7 @@
       "rs_composite_raw": 0.029229,
       "acceleration_pct": -2.47,
       "state": "WEAKENING",
-      "rs_score": 49.5
+      "rs_score": 49.6
     },
     {
       "date": "2026-12-16",
@@ -1097550,7 +1097560,7 @@
       "rs_composite_raw": 0.013733,
       "acceleration_pct": -3.1,
       "state": "WEAKENING",
-      "rs_score": 42.0
+      "rs_score": 42.1
     },
     {
       "date": "2026-12-16",
@@ -1097560,7 +1097570,7 @@
       "rs_composite_raw": 0.054943,
       "acceleration_pct": -1.85,
       "state": "WEAKENING",
-      "rs_score": 63.5
+      "rs_score": 63.6
     },
     {
       "date": "2026-12-16",
@@ -1097570,7 +1097580,7 @@
       "rs_composite_raw": 0.013706,
       "acceleration_pct": -0.21,
       "state": "WEAKENING",
-      "rs_score": 41.8
+      "rs_score": 41.9
     },
     {
       "date": "2026-12-16",
@@ -1097580,7 +1097590,7 @@
       "rs_composite_raw": 0.069244,
       "acceleration_pct": -2.38,
       "state": "WEAKENING",
-      "rs_score": 67.3
+      "rs_score": 67.4
     },
     {
       "date": "2026-12-16",
@@ -1097600,7 +1097610,7 @@
       "rs_composite_raw": -0.07667,
       "acceleration_pct": -0.31,
       "state": "LAGGING",
-      "rs_score": 18.0
+      "rs_score": 17.9
     },
     {
       "date": "2026-12-16",
@@ -1097630,7 +1097640,7 @@
       "rs_composite_raw": 0.032416,
       "acceleration_pct": 3.43,
       "state": "LEADING",
-      "rs_score": 52.1
+      "rs_score": 52.2
     },
     {
       "date": "2026-12-16",
@@ -1097640,7 +1097650,7 @@
       "rs_composite_raw": 0.384818,
       "acceleration_pct": -0.52,
       "state": "WEAKENING",
-      "rs_score": 99.4
+      "rs_score": 99.5
     },
     {
       "date": "2026-12-16",
@@ -1097650,7 +1097660,7 @@
       "rs_composite_raw": 0.132579,
       "acceleration_pct": -2.8,
       "state": "WEAKENING",
-      "rs_score": 84.0
+      "rs_score": 84.1
     },
     {
       "date": "2026-12-16",
@@ -1097660,7 +1097670,7 @@
       "rs_composite_raw": 0.034851,
       "acceleration_pct": 4.56,
       "state": "LEADING",
-      "rs_score": 53.4
+      "rs_score": 53.5
     },
     {
       "date": "2026-12-16",
@@ -1097720,7 +1097730,7 @@
       "rs_composite_raw": 0.017651,
       "acceleration_pct": -0.28,
       "state": "WEAKENING",
-      "rs_score": 44.0
+      "rs_score": 44.1
     },
     {
       "date": "2026-12-16",
@@ -1097730,7 +1097740,7 @@
       "rs_composite_raw": 0.030909,
       "acceleration_pct": 0.36,
       "state": "IMPROVING",
-      "rs_score": 50.6
+      "rs_score": 50.7
     },
     {
       "date": "2026-12-16",
@@ -1097750,7 +1097760,7 @@
       "rs_composite_raw": -0.112709,
       "acceleration_pct": 7.27,
       "state": "RECOVERING",
-      "rs_score": 9.4
+      "rs_score": 9.3
     },
     {
       "date": "2026-12-16",
@@ -1097760,7 +1097770,7 @@
       "rs_composite_raw": 0.000977,
       "acceleration_pct": 25.87,
       "state": "LEADING",
-      "rs_score": 38.7
+      "rs_score": 38.8
     },
     {
       "date": "2026-12-16",
@@ -1097770,7 +1097780,7 @@
       "rs_composite_raw": -0.024172,
       "acceleration_pct": 0.69,
       "state": "RECOVERING",
-      "rs_score": 30.5
+      "rs_score": 30.4
     },
     {
       "date": "2026-12-16",
@@ -1097780,7 +1097790,7 @@
       "rs_composite_raw": 0.021232,
       "acceleration_pct": -9.12,
       "state": "WEAKENING",
-      "rs_score": 46.8
+      "rs_score": 46.9
     },
     {
       "date": "2026-12-16",
@@ -1097790,7 +1097800,7 @@
       "rs_composite_raw": 0.20888,
       "acceleration_pct": 8.69,
       "state": "LEADING",
-      "rs_score": 96.1
+      "rs_score": 96.2
     },
     {
       "date": "2026-12-16",
@@ -1097800,7 +1097810,7 @@
       "rs_composite_raw": 0.098881,
       "acceleration_pct": 4.51,
       "state": "LEADING",
-      "rs_score": 77.4
+      "rs_score": 77.5
     },
     {
       "date": "2026-12-16",
@@ -1097820,7 +1097830,7 @@
       "rs_composite_raw": 0.019695,
       "acceleration_pct": -5.04,
       "state": "WEAKENING",
-      "rs_score": 45.5
+      "rs_score": 45.6
     },
     {
       "date": "2026-12-16",
@@ -1097840,7 +1097850,7 @@
       "rs_composite_raw": -0.010444,
       "acceleration_pct": -5.48,
       "state": "LAGGING",
-      "rs_score": 34.5
+      "rs_score": 34.4
     },
     {
       "date": "2026-12-16",
@@ -1097850,7 +1097860,7 @@
       "rs_composite_raw": 0.032338,
       "acceleration_pct": -4.75,
       "state": "WEAKENING",
-      "rs_score": 51.9
+      "rs_score": 52.0
     },
     {
       "date": "2026-12-16",
@@ -1097860,7 +1097870,7 @@
       "rs_composite_raw": 0.063947,
       "acceleration_pct": -1.17,
       "state": "WEAKENING",
-      "rs_score": 65.7
+      "rs_score": 65.8
     },
     {
       "date": "2026-12-16",
@@ -1097870,7 +1097880,7 @@
       "rs_composite_raw": -0.032849,
       "acceleration_pct": -3.42,
       "state": "LAGGING",
-      "rs_score": 28.1
+      "rs_score": 28.0
     },
     {
       "date": "2026-12-16",
@@ -1097880,7 +1097890,7 @@
       "rs_composite_raw": -0.03366,
       "acceleration_pct": -6.39,
       "state": "LAGGING",
-      "rs_score": 27.9
+      "rs_score": 27.8
     },
     {
       "date": "2026-12-16",
@@ -1097890,7 +1097900,7 @@
       "rs_composite_raw": -0.098651,
       "acceleration_pct": -4.36,
       "state": "LAGGING",
-      "rs_score": 12.7
+      "rs_score": 12.6
     },
     {
       "date": "2026-12-16",
@@ -1097940,7 +1097950,7 @@
       "rs_composite_raw": 0.039976,
       "acceleration_pct": -3.39,
       "state": "WEAKENING",
-      "rs_score": 56.1
+      "rs_score": 56.2
     },
     {
       "date": "2026-12-16",
@@ -1097970,7 +1097980,7 @@
       "rs_composite_raw": 0.007007,
       "acceleration_pct": 8.09,
       "state": "LEADING",
-      "rs_score": 39.6
+      "rs_score": 39.7
     },
     {
       "date": "2026-12-16",
@@ -1097980,7 +1097990,7 @@
       "rs_composite_raw": -0.017526,
       "acceleration_pct": -2.83,
       "state": "LAGGING",
-      "rs_score": 32.5
+      "rs_score": 32.4
     },
     {
       "date": "2026-12-16",
@@ -1098000,7 +1098010,7 @@
       "rs_composite_raw": 0.024052,
       "acceleration_pct": -2.65,
       "state": "WEAKENING",
-      "rs_score": 48.1
+      "rs_score": 48.2
     },
     {
       "date": "2026-12-16",
@@ -1098010,7 +1098020,7 @@
       "rs_composite_raw": 0.031029,
       "acceleration_pct": -5.99,
       "state": "WEAKENING",
-      "rs_score": 50.8
+      "rs_score": 50.9
     },
     {
       "date": "2026-12-16",
@@ -1098020,7 +1098030,7 @@
       "rs_composite_raw": 0.051104,
       "acceleration_pct": -4.71,
       "state": "WEAKENING",
-      "rs_score": 62.0
+      "rs_score": 62.1
     },
     {
       "date": "2026-12-16",
@@ -1098070,7 +1098080,7 @@
       "rs_composite_raw": 0.155326,
       "acceleration_pct": 8.06,
       "state": "LEADING",
-      "rs_score": 88.4
+      "rs_score": 88.5
     },
     {
       "date": "2026-12-16",
@@ -1098080,7 +1098090,7 @@
       "rs_composite_raw": 0.018096,
       "acceleration_pct": -0.81,
       "state": "WEAKENING",
-      "rs_score": 44.4
+      "rs_score": 44.5
     },
     {
       "date": "2026-12-16",
@@ -1098090,7 +1098100,7 @@
       "rs_composite_raw": 0.016241,
       "acceleration_pct": 3.49,
       "state": "IMPROVING",
-      "rs_score": 43.3
+      "rs_score": 43.4
     },
     {
       "date": "2026-12-16",
@@ -1098100,7 +1098110,7 @@
       "rs_composite_raw": 0.035937,
       "acceleration_pct": -3.51,
       "state": "WEAKENING",
-      "rs_score": 54.3
+      "rs_score": 54.4
     },
     {
       "date": "2026-12-16",
@@ -1098140,7 +1098150,7 @@
       "rs_composite_raw": 0.046065,
       "acceleration_pct": 3.83,
       "state": "LEADING",
-      "rs_score": 59.8
+      "rs_score": 59.9
     },
     {
       "date": "2026-12-16",
@@ -1098150,7 +1098160,7 @@
       "rs_composite_raw": 0.043298,
       "acceleration_pct": 3.08,
       "state": "IMPROVING",
-      "rs_score": 58.0
+      "rs_score": 58.1
     },
     {
       "date": "2026-12-16",
@@ -1098170,7 +1098180,7 @@
       "rs_composite_raw": 0.008073,
       "acceleration_pct": 0.01,
       "state": "IMPROVING",
-      "rs_score": 40.6
+      "rs_score": 40.7
     },
     {
       "date": "2026-12-16",
@@ -1098180,7 +1098190,7 @@
       "rs_composite_raw": 0.043099,
       "acceleration_pct": 0.55,
       "state": "LEADING",
-      "rs_score": 57.8
+      "rs_score": 57.9
     },
     {
       "date": "2026-12-16",
@@ -1098190,7 +1098200,7 @@
       "rs_composite_raw": 0.033308,
       "acceleration_pct": -5.01,
       "state": "WEAKENING",
-      "rs_score": 52.5
+      "rs_score": 52.6
     },
     {
       "date": "2026-12-16",
@@ -1098210,7 +1098220,7 @@
       "rs_composite_raw": -0.001696,
       "acceleration_pct": 2.85,
       "state": "RECOVERING",
-      "rs_score": 37.4
+      "rs_score": 37.5
     },
     {
       "date": "2026-12-16",
@@ -1098220,7 +1098230,7 @@
       "rs_composite_raw": 0.050566,
       "acceleration_pct": -0.92,
       "state": "WEAKENING",
-      "rs_score": 61.3
+      "rs_score": 61.4
     },
     {
       "date": "2026-12-16",
@@ -1098240,7 +1098250,7 @@
       "rs_composite_raw": 0.021128,
       "acceleration_pct": 3.4,
       "state": "IMPROVING",
-      "rs_score": 46.6
+      "rs_score": 46.7
     },
     {
       "date": "2026-12-16",
@@ -1098250,7 +1098260,7 @@
       "rs_composite_raw": 0.08661,
       "acceleration_pct": 0.01,
       "state": "LEADING",
-      "rs_score": 73.0
+      "rs_score": 73.1
     },
     {
       "date": "2026-12-16",
@@ -1098260,7 +1098270,7 @@
       "rs_composite_raw": 0.054633,
       "acceleration_pct": 2.12,
       "state": "LEADING",
-      "rs_score": 63.3
+      "rs_score": 63.4
     },
     {
       "date": "2026-12-16",
@@ -1098270,7 +1098280,7 @@
       "rs_composite_raw": 0.020183,
       "acceleration_pct": -0.83,
       "state": "WEAKENING",
-      "rs_score": 45.9
+      "rs_score": 46.0
     },
     {
       "date": "2026-12-16",
@@ -1098280,7 +1098290,7 @@
       "rs_composite_raw": 0.105133,
       "acceleration_pct": 8.32,
       "state": "LEADING",
-      "rs_score": 78.7
+      "rs_score": 78.8
     },
     {
       "date": "2026-12-16",
@@ -1098290,7 +1098300,7 @@
       "rs_composite_raw": 0.050439,
       "acceleration_pct": -3.98,
       "state": "WEAKENING",
-      "rs_score": 61.1
+      "rs_score": 61.2
     },
     {
       "date": "2026-12-16",
@@ -1098300,7 +1098310,7 @@
       "rs_composite_raw": 0.088898,
       "acceleration_pct": 4.88,
       "state": "LEADING",
-      "rs_score": 73.9
+      "rs_score": 74.0
     },
     {
       "date": "2026-12-16",
@@ -1098320,7 +1098330,7 @@
       "rs_composite_raw": 0.001006,
       "acceleration_pct": -0.09,
       "state": "WEAKENING",
-      "rs_score": 38.9
+      "rs_score": 39.0
     },
     {
       "date": "2026-12-16",
@@ -1098470,7 +1098480,7 @@
       "rs_composite_raw": -0.079312,
       "acceleration_pct": 6.85,
       "state": "RECOVERING",
-      "rs_score": 16.9
+      "rs_score": 16.8
     },
     {
       "date": "2026-12-16",
@@ -1098480,7 +1098490,7 @@
       "rs_composite_raw": 0.019065,
       "acceleration_pct": 0.98,
       "state": "IMPROVING",
-      "rs_score": 45.0
+      "rs_score": 45.1
     },
     {
       "date": "2026-12-16",
@@ -1098510,7 +1098520,7 @@
       "rs_composite_raw": 0.031273,
       "acceleration_pct": 2.3,
       "state": "IMPROVING",
-      "rs_score": 51.4
+      "rs_score": 51.5
     },
     {
       "date": "2026-12-16",
@@ -1098530,7 +1098540,7 @@
       "rs_composite_raw": 0.099524,
       "acceleration_pct": 3.36,
       "state": "LEADING",
-      "rs_score": 77.6
+      "rs_score": 77.7
     },
     {
       "date": "2026-12-16",
@@ -1098550,7 +1098560,7 @@
       "rs_composite_raw": -0.214653,
       "acceleration_pct": 3.26,
       "state": "RECOVERING",
-      "rs_score": 2.8
+      "rs_score": 2.7
     },
     {
       "date": "2026-12-16",
@@ -1098590,7 +1098600,7 @@
       "rs_composite_raw": -0.054246,
       "acceleration_pct": 7.66,
       "state": "RECOVERING",
-      "rs_score": 23.5
+      "rs_score": 23.4
     },
     {
       "date": "2026-12-16",
@@ -1098610,7 +1098620,7 @@
       "rs_composite_raw": 0.018253,
       "acceleration_pct": 3.19,
       "state": "IMPROVING",
-      "rs_score": 44.6
+      "rs_score": 44.7
     },
     {
       "date": "2026-12-16",
@@ -1098700,7 +1098710,7 @@
       "rs_composite_raw": -0.096691,
       "acceleration_pct": 3.26,
       "state": "RECOVERING",
-      "rs_score": 13.8
+      "rs_score": 13.7
     },
     {
       "date": "2026-12-16",
@@ -1098710,7 +1098720,7 @@
       "rs_composite_raw": 0.00873,
       "acceleration_pct": 6.31,
       "state": "LEADING",
-      "rs_score": 40.7
+      "rs_score": 40.8
     },
     {
       "date": "2026-12-16",
@@ -1098740,7 +1098750,7 @@
       "rs_composite_raw": -0.158425,
       "acceleration_pct": 1.72,
       "state": "RECOVERING",
-      "rs_score": 5.0
+      "rs_score": 4.9
     },
     {
       "date": "2026-12-16",
@@ -1098770,7 +1098780,7 @@
       "rs_composite_raw": 0.011444,
       "acceleration_pct": -4.4,
       "state": "WEAKENING",
-      "rs_score": 41.1
+      "rs_score": 41.2
     },
     {
       "date": "2026-12-16",
@@ -1098790,7 +1098800,7 @@
       "rs_composite_raw": -0.022584,
       "acceleration_pct": -1.09,
       "state": "LAGGING",
-      "rs_score": 31.2
+      "rs_score": 31.1
     },
     {
       "date": "2026-12-16",
@@ -1098810,7 +1098820,7 @@
       "rs_composite_raw": 0.007711,
       "acceleration_pct": -0.79,
       "state": "WEAKENING",
-      "rs_score": 40.2
+      "rs_score": 40.3
     },
     {
       "date": "2026-12-16",
@@ -1098820,7 +1098830,7 @@
       "rs_composite_raw": -0.013969,
       "acceleration_pct": -1.52,
       "state": "LAGGING",
-      "rs_score": 33.8
+      "rs_score": 33.7
     },
     {
       "date": "2026-12-16",
@@ -1098850,7 +1098860,7 @@
       "rs_composite_raw": 0.029043,
       "acceleration_pct": 7.88,
       "state": "IMPROVING",
-      "rs_score": 49.2
+      "rs_score": 49.3
     },
     {
       "date": "2026-12-16",
@@ -1098920,7 +1098930,7 @@
       "rs_composite_raw": -0.00162,
       "acceleration_pct": 11.43,
       "state": "RECOVERING",
-      "rs_score": 37.6
+      "rs_score": 37.7
     },
     {
       "date": "2026-12-16",
@@ -1098930,7 +1098940,7 @@
       "rs_composite_raw": 0.075792,
       "acceleration_pct": 3.6,
       "state": "LEADING",
-      "rs_score": 69.5
+      "rs_score": 69.6
     },
     {
       "date": "2026-12-16",
@@ -1098940,7 +1098950,7 @@
       "rs_composite_raw": 0.017427,
       "acceleration_pct": 10.13,
       "state": "LEADING",
-      "rs_score": 43.9
+      "rs_score": 44.0
     },
     {
       "date": "2026-12-16",
@@ -1098980,7 +1098990,7 @@
       "rs_composite_raw": -0.079243,
       "acceleration_pct": 6.8,
       "state": "RECOVERING",
-      "rs_score": 17.1
+      "rs_score": 17.0
     },
     {
       "date": "2026-12-16",
@@ -1099040,7 +1099050,7 @@
       "rs_composite_raw": -0.377673,
       "acceleration_pct": -2.76,
       "state": "LAGGING",
-      "rs_score": 0.6
+      "rs_score": 0.5
     },
     {
       "date": "2026-12-16",
@@ -1099050,7 +1099060,7 @@
       "rs_composite_raw": -0.268647,
       "acceleration_pct": -8.42,
       "state": "LAGGING",
-      "rs_score": 1.7
+      "rs_score": 1.6
     },
     {
       "date": "2026-12-16",
