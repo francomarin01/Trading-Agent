@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T02:42:06.870644+00:00",
+  "generated_at": "2026-12-26T02:27:23.966625+00:00",
   "as_of": "2026-12-24",
   "source": "Yahoo Finance Chart API",
   "market": {
@@ -337314,7 +337314,7 @@
       "excess_return_pct": -1.4
     }
   ],
-  "top10_new_entries": 2,
+  "top10_new_entries": 0,
   "top10": [
     {
       "rank": 1,
@@ -338247,7 +338247,7 @@
   ],
   "watchlist": [],
   "refresh": {
-    "attempted_at": "2026-12-25T02:42:02.249824+00:00",
+    "attempted_at": "2026-12-26T02:27:18.523379+00:00",
     "downloaded_symbols": 565,
     "errors": [
       "AES: Insufficient valid daily bars for AES: 1 (minimum 252)",
