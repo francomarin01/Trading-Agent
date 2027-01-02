@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:55:12.445362+00:00",
+  "generated_at": "2027-01-02T02:47:52.838479+00:00",
   "as_of": "2026-12-31",
   "source": "Yahoo Finance Chart API",
   "market": {
@@ -146051,8 +146051,8 @@
       "setup_event": "EMA9/21 CROSS",
       "setup_age_sessions": 5,
       "fresh_setup": true,
-      "volume_ratio50": 0.7,
-      "volume_deviation_pct": -29.59,
+      "volume_ratio50": 0.71,
+      "volume_deviation_pct": -29.49,
       "volume_direction": "DISTRIBUTION",
       "up_sessions_10": 6,
       "volume_ratio10_50": 0.58,
@@ -337224,7 +337224,7 @@
       "excess_return_pct": -1.5
     }
   ],
-  "top10_new_entries": 4,
+  "top10_new_entries": 0,
   "top10": [
     {
       "rank": 1,
@@ -338157,7 +338157,7 @@
   ],
   "watchlist": [],
   "refresh": {
-    "attempted_at": "2027-01-01T02:55:03.587877+00:00",
+    "attempted_at": "2027-01-02T02:47:44.840632+00:00",
     "downloaded_symbols": 565,
     "errors": [
       "AES: Insufficient valid daily bars for AES: 1 (minimum 252)",
